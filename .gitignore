@@ -218,3 +218,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# VS Code
+.vscode/
+
+# Data science project folders
+data/processed/
+
+# Generated outputs
+outputs/
+
+# MacOS
+.DS_Store
