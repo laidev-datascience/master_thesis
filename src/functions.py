@@ -1,8 +1,7 @@
 import pandas as pd
 from src.config import RAW_DATA
+from pathlib import Path
 
-import pandas as pd
-from src.config import RAW_DATA
 
 def load_data(filename, **kwargs):
     """
@@ -50,3 +49,38 @@ def rename_columns(df, column_mapping):
     """
     return df.rename(columns=column_mapping)
 
+
+
+def load_births_by_years(
+    start_year: int = 2015,
+    end_year: int = 2025,
+    data_dir: str | Path = "data/raw"
+) -> pd.DataFrame:
+    """
+    Load and concatenate all birth files from start_year to end_year.
+
+    Parameters
+    ----------
+    start_year : int
+        First year to load.
+    end_year : int
+        Last year to load.
+    data_dir : str | Path
+        Directory containing the files.
+
+    Returns
+    -------
+    pd.DataFrame
+        Combined dataframe containing all years.
+    """
+    
+    data_dir = Path(data_dir)
+    dfs = []
+
+    for year in range(start_year, end_year + 1):
+        file_path = data_dir / f"{year}_pad_nai_mdbas.csv"
+
+        df = pd.read_csv(file_path)
+        dfs.append(df)
+
+    return pd.concat(dfs, ignore_index=True)
