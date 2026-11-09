@@ -223,7 +223,7 @@ __marimo__/
 .vscode/
 
 # Data science project folders
-data/processed/
+#data/processed/
 
 # Generated outputs
 outputs/
