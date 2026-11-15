@@ -1,13 +1,10 @@
 neighbourhood,birth rate (‰),births,first_births,mafm,població amb estudis baixos (%),població estrangera de països de renda baixa o mitjana (%),població jove sense estudis postobligatoris (%),població ocupada (%),registered population,renda mitjana per persona (€),socioeconomic territorial index,treballadors de baixa qualificació (%)
-Barcelona,1,0,0,0,0,0,0,0,1,0,0,0
 Baró de Viver,1,1,1,1,1,1,1,1,1,1,1,1
 Can Baró,1,1,1,1,1,1,1,1,1,1,1,1
 Can Peguera,1,1,1,1,1,1,1,1,1,1,1,1
 Canyelles,1,1,1,1,1,1,1,1,1,1,1,1
 Ciutat Meridiana,1,1,1,1,1,1,1,1,1,1,1,1
-Ciutat Vella,1,0,0,0,0,0,0,0,1,0,0,0
 Diagonal Mar i el Front Marítim del Poblenou,1,1,1,1,1,1,1,1,1,1,1,1
-Eixample,1,0,0,0,0,0,0,0,1,0,0,0
 El Baix Guinardó,0,0,1,1,0,0,0,0,0,0,0,0
 El Barri Gòtic,0,0,1,1,0,0,0,0,0,0,0,0
 El Besós i el Maresme,0,0,1,1,0,0,0,0,0,0,0,0
@@ -26,9 +23,7 @@ El Poblesec,0,0,1,1,0,0,0,0,0,0,0,0
 El Putxet i el Farró,0,0,1,1,0,0,0,0,0,0,0,0
 El Raval,0,0,1,1,0,0,0,0,0,0,0,0
 El Turó de la Peira,0,0,1,1,0,0,0,0,0,0,0,0
-Gràcia,1,0,0,0,0,0,0,0,1,0,0,0
 Horta,1,1,1,1,1,1,1,1,1,1,1,1
-Horta-Guinardó,1,0,0,0,0,0,0,0,1,0,0,0
 Hostafrancs,1,1,1,1,1,1,1,1,1,1,1,1
 L'Antiga Esquerra de l'Eixample,0,0,1,1,0,0,0,0,0,0,0,0
 La Barceloneta,0,0,1,1,0,0,0,0,0,0,0,0
@@ -52,18 +47,15 @@ La Vall d'Hebron,0,0,1,1,0,0,0,0,0,0,0,0
 La Verneda i la Pau,0,0,1,1,0,0,0,0,0,0,0,0
 La Vila Olímpica del Poblenou,0,0,1,1,0,0,0,0,0,0,0,0
 La Vila de Gràcia,0,0,1,1,0,0,0,0,0,0,0,0
-Les Corts,1,0,1,1,0,0,0,0,1,0,0,0
+Les Corts,0,0,1,1,0,0,0,0,0,0,0,0
 Les Roquetes,0,0,1,1,0,0,0,0,0,0,0,0
 Les Tres Torres,0,0,1,1,0,0,0,0,0,0,0,0
 Montbau,1,1,1,1,1,1,1,1,1,1,1,1
 Navas,1,1,1,1,1,1,1,1,1,1,1,1
-Nou Barris,1,0,0,0,0,0,0,0,1,0,0,0
 Pedralbes,1,1,1,1,1,1,1,1,1,1,1,1
 Porta,1,1,1,1,1,1,1,1,1,1,1,1
 Provençals del Poblenou,1,1,1,1,1,1,1,1,1,1,1,1
-Sant Andreu,0,1,1,1,1,1,1,1,0,1,1,1
-Sant Andreu (Barri),1,0,0,0,0,0,0,0,1,0,0,0
-Sant Andreu (Districte),1,0,0,0,0,0,0,0,1,0,0,0
+Sant Andreu,1,1,1,1,1,1,1,1,1,1,1,1
 Sant Antoni,1,1,1,1,1,1,1,1,1,1,1,1
 Sant Genís dels Agudells,1,1,1,1,1,1,1,1,1,1,1,1
 Sant Gervasi - Galvany,1,1,0,0,0,0,0,0,1,0,0,0
@@ -71,15 +63,12 @@ Sant Gervasi - la Bonanova,1,1,0,0,0,0,0,0,1,0,0,0
 Sant Gervasi-Galvany,0,0,1,1,1,1,1,1,0,1,1,1
 Sant Gervasi-La Bonanova,0,0,1,1,0,0,0,0,0,0,0,0
 Sant Gervasi-la Bonanova,0,0,0,0,1,1,1,1,0,1,1,1
-Sant Martí,1,0,0,0,0,0,0,0,1,0,0,0
 Sant Martí de Provençals,1,1,1,1,1,1,1,1,1,1,1,1
 "Sant Pere, Santa Caterina i la Ribera",1,1,1,1,1,1,1,1,1,1,1,1
 Sants,1,1,1,1,1,1,1,1,1,1,1,1
 Sants - Badal,1,1,0,0,0,0,0,0,1,0,0,0
 Sants-Badal,0,0,1,1,1,1,1,1,0,1,1,1
-Sants-Montjuïc,1,0,0,0,0,0,0,0,1,0,0,0
 Sarrià,1,1,1,1,1,1,1,1,1,1,1,1
-Sarrià-Sant Gervasi,1,0,0,0,0,0,0,0,1,0,0,0
 Torre Baró,1,1,1,1,1,1,1,1,1,1,1,1
 Vallbona,1,1,1,1,1,1,1,1,1,1,1,1
 Vallcarca i els Penitents,1,1,1,1,1,1,1,1,1,1,1,1
