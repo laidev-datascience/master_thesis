@@ -84,3 +84,46 @@ def load_births_by_years(
         dfs.append(df)
 
     return pd.concat(dfs, ignore_index=True)
+
+def load_births_by_years_aggregated(
+    start_year: int = 2015,
+    end_year: int = 2025,
+    data_dir: str | Path = "data/raw"
+) -> pd.DataFrame:
+    """
+    Load all birth files and aggregate births by neighbourhood for each year.
+
+    Returns
+    -------
+    pd.DataFrame
+        Columns:
+        - year
+        - neighbourhood
+        - births
+    """
+
+    data_dir = Path(data_dir)
+    dfs = []
+
+    for year in range(start_year, end_year + 1):
+        file_path = data_dir / f"{year}_pad_nai_mdbas.csv"
+
+        df = pd.read_csv(file_path)
+
+        # Sum births by neighbourhood
+        df_agg = (
+            df.groupby("Nom_Barri", as_index=False)["Valor"]
+            .sum()
+            .rename(
+                columns={
+                    "Nom_Barri": "neighbourhood",
+                    "Valor": "births"
+                }
+            )
+        )
+
+        df_agg["year"] = year
+
+        dfs.append(df_agg)
+
+    return pd.concat(dfs, ignore_index=True)
