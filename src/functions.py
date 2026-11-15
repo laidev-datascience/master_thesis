@@ -110,17 +110,19 @@ def load_births_by_years_aggregated(
 
         df = pd.read_csv(file_path)
 
-        # Sum births by neighbourhood
+        # Convert births column to numeric
+        df["Valor"] = pd.to_numeric(df["Valor"], errors="coerce")
+
+        # Aggregate births by neighbourhood
         df_agg = (
-            df.groupby("Nom_Barri", as_index=False)["Valor"]
-            .sum()
-            .rename(
-                columns={
-                    "Nom_Barri": "neighbourhood",
-                    "Valor": "births"
-                }
-            )
+            df.groupby("Nom_Barri", as_index=False)
+              .agg({"Valor": "sum"})
+              .rename(columns={
+                  "Nom_Barri": "neighbourhood",
+                  "Valor": "value"
+              })
         )
+
 
         df_agg["year"] = year
 

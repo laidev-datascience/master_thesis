@@ -1,134 +1,134 @@
-neighbourhood,average income per person,birth rate (‰),births,employed population,first_births,foreign population from low- and middle-income countries,low-skilled workers,mafm,population with low educational attainment,registered population,socioeconomic territorial index,young population without post-compulsory education
-Barcelona,0,1,0,0,0,0,0,0,0,1,0,0
+neighbourhood,birth rate (‰),births,first_births,mafm,població amb estudis baixos (%),població estrangera de països de renda baixa o mitjana (%),població jove sense estudis postobligatoris (%),població ocupada (%),registered population,renda mitjana per persona (€),socioeconomic territorial index,treballadors de baixa qualificació (%)
+Barcelona,1,0,0,0,0,0,0,0,1,0,0,0
 Baró de Viver,1,1,1,1,1,1,1,1,1,1,1,1
 Can Baró,1,1,1,1,1,1,1,1,1,1,1,1
 Can Peguera,1,1,1,1,1,1,1,1,1,1,1,1
 Canyelles,1,1,1,1,1,1,1,1,1,1,1,1
 Ciutat Meridiana,1,1,1,1,1,1,1,1,1,1,1,1
-Ciutat Vella,0,1,0,0,0,0,0,0,0,1,0,0
+Ciutat Vella,1,0,0,0,0,0,0,0,1,0,0,0
 Diagonal Mar i el Front Marítim del Poblenou,1,1,1,1,1,1,1,1,1,1,1,1
-Eixample,0,1,0,0,0,0,0,0,0,1,0,0
-El Baix Guinardó,0,0,0,0,1,0,0,1,0,0,0,0
-El Barri Gòtic,0,0,0,0,1,0,0,1,0,0,0,0
-El Besós i el Maresme,0,0,0,0,1,0,0,1,0,0,0,0
-El Bon Pastor,0,0,0,0,1,0,0,1,0,0,0,0
-El Camp d'en Grassot i Gràcia Nova,0,0,0,0,1,0,0,1,0,0,0,0
-El Camp de l'Arpa del Clot,0,0,0,0,1,0,0,1,0,0,0,0
-El Carmel,0,0,0,0,1,0,0,1,0,0,0,0
-El Clot,0,0,0,0,1,0,0,1,0,0,0,0
-El Coll,0,0,0,0,1,0,0,1,0,0,0,0
-El Congrés i els Indians,0,0,0,0,1,0,0,1,0,0,0,0
-El Fort Pienc,0,0,0,0,1,0,0,1,0,0,0,0
-El Guinardó,0,0,0,0,1,0,0,1,0,0,0,0
-El Parc i la Llacuna del Poblenou,0,0,0,0,1,0,0,1,0,0,0,0
-El Poblenou,0,0,0,0,1,0,0,1,0,0,0,0
-El Poblesec,0,0,0,0,1,0,0,1,0,0,0,0
-El Putxet i el Farró,0,0,0,0,1,0,0,1,0,0,0,0
-El Raval,0,0,0,0,1,0,0,1,0,0,0,0
-El Turó de la Peira,0,0,0,0,1,0,0,1,0,0,0,0
-Gràcia,0,1,0,0,0,0,0,0,0,1,0,0
+Eixample,1,0,0,0,0,0,0,0,1,0,0,0
+El Baix Guinardó,0,0,1,1,0,0,0,0,0,0,0,0
+El Barri Gòtic,0,0,1,1,0,0,0,0,0,0,0,0
+El Besós i el Maresme,0,0,1,1,0,0,0,0,0,0,0,0
+El Bon Pastor,0,0,1,1,0,0,0,0,0,0,0,0
+El Camp d'en Grassot i Gràcia Nova,0,0,1,1,0,0,0,0,0,0,0,0
+El Camp de l'Arpa del Clot,0,0,1,1,0,0,0,0,0,0,0,0
+El Carmel,0,0,1,1,0,0,0,0,0,0,0,0
+El Clot,0,0,1,1,0,0,0,0,0,0,0,0
+El Coll,0,0,1,1,0,0,0,0,0,0,0,0
+El Congrés i els Indians,0,0,1,1,0,0,0,0,0,0,0,0
+El Fort Pienc,0,0,1,1,0,0,0,0,0,0,0,0
+El Guinardó,0,0,1,1,0,0,0,0,0,0,0,0
+El Parc i la Llacuna del Poblenou,0,0,1,1,0,0,0,0,0,0,0,0
+El Poblenou,0,0,1,1,0,0,0,0,0,0,0,0
+El Poblesec,0,0,1,1,0,0,0,0,0,0,0,0
+El Putxet i el Farró,0,0,1,1,0,0,0,0,0,0,0,0
+El Raval,0,0,1,1,0,0,0,0,0,0,0,0
+El Turó de la Peira,0,0,1,1,0,0,0,0,0,0,0,0
+Gràcia,1,0,0,0,0,0,0,0,1,0,0,0
 Horta,1,1,1,1,1,1,1,1,1,1,1,1
-Horta-Guinardó,0,1,0,0,0,0,0,0,0,1,0,0
+Horta-Guinardó,1,0,0,0,0,0,0,0,1,0,0,0
 Hostafrancs,1,1,1,1,1,1,1,1,1,1,1,1
-L'Antiga Esquerra de l'Eixample,0,0,0,0,1,0,0,1,0,0,0,0
-La Barceloneta,0,0,0,0,1,0,0,1,0,0,0,0
-La Bordeta,0,0,0,0,1,0,0,1,0,0,0,0
-La Clota,0,0,0,0,1,0,0,1,0,0,0,0
-La Dreta de l'Eixample,0,0,0,0,1,0,0,1,0,0,0,0
-La Font d'en Fargues,0,0,0,0,1,0,0,1,0,0,0,0
-La Font de la Guatlla,0,0,0,0,1,0,0,1,0,0,0,0
-La Guineueta,0,0,0,0,1,0,0,1,0,0,0,0
-La Marina del Port,0,0,0,0,1,0,0,1,0,0,0,0
-La Marina del Prat Vermell,0,0,0,0,1,0,0,1,0,0,0,0
-La Maternitat i Sant Ramón,0,0,0,0,1,0,0,1,0,0,0,0
-La Prosperitat,0,0,0,0,1,0,0,1,0,0,0,0
-La Sagrada Família,0,0,0,0,1,0,0,1,0,0,0,0
-La Sagrera,0,0,0,0,1,0,0,1,0,0,0,0
-La Salut,0,0,0,0,1,0,0,1,0,0,0,0
-La Teixonera,0,0,0,0,1,0,0,1,0,0,0,0
-La Trinitat Nova,0,0,0,0,1,0,0,1,0,0,0,0
-La Trinitat Vella,0,0,0,0,1,0,0,1,0,0,0,0
-La Vall d'Hebron,0,0,0,0,1,0,0,1,0,0,0,0
-La Verneda i la Pau,0,0,0,0,1,0,0,1,0,0,0,0
-La Vila Olímpica del Poblenou,0,0,0,0,1,0,0,1,0,0,0,0
-La Vila de Gràcia,0,0,0,0,1,0,0,1,0,0,0,0
-Les Corts,0,1,0,0,1,0,0,1,0,1,0,0
-Les Roquetes,0,0,0,0,1,0,0,1,0,0,0,0
-Les Tres Torres,0,0,0,0,1,0,0,1,0,0,0,0
+L'Antiga Esquerra de l'Eixample,0,0,1,1,0,0,0,0,0,0,0,0
+La Barceloneta,0,0,1,1,0,0,0,0,0,0,0,0
+La Bordeta,0,0,1,1,0,0,0,0,0,0,0,0
+La Clota,0,0,1,1,0,0,0,0,0,0,0,0
+La Dreta de l'Eixample,0,0,1,1,0,0,0,0,0,0,0,0
+La Font d'en Fargues,0,0,1,1,0,0,0,0,0,0,0,0
+La Font de la Guatlla,0,0,1,1,0,0,0,0,0,0,0,0
+La Guineueta,0,0,1,1,0,0,0,0,0,0,0,0
+La Marina del Port,0,0,1,1,0,0,0,0,0,0,0,0
+La Marina del Prat Vermell,0,0,1,1,0,0,0,0,0,0,0,0
+La Maternitat i Sant Ramón,0,0,1,1,0,0,0,0,0,0,0,0
+La Prosperitat,0,0,1,1,0,0,0,0,0,0,0,0
+La Sagrada Família,0,0,1,1,0,0,0,0,0,0,0,0
+La Sagrera,0,0,1,1,0,0,0,0,0,0,0,0
+La Salut,0,0,1,1,0,0,0,0,0,0,0,0
+La Teixonera,0,0,1,1,0,0,0,0,0,0,0,0
+La Trinitat Nova,0,0,1,1,0,0,0,0,0,0,0,0
+La Trinitat Vella,0,0,1,1,0,0,0,0,0,0,0,0
+La Vall d'Hebron,0,0,1,1,0,0,0,0,0,0,0,0
+La Verneda i la Pau,0,0,1,1,0,0,0,0,0,0,0,0
+La Vila Olímpica del Poblenou,0,0,1,1,0,0,0,0,0,0,0,0
+La Vila de Gràcia,0,0,1,1,0,0,0,0,0,0,0,0
+Les Corts,1,0,1,1,0,0,0,0,1,0,0,0
+Les Roquetes,0,0,1,1,0,0,0,0,0,0,0,0
+Les Tres Torres,0,0,1,1,0,0,0,0,0,0,0,0
 Montbau,1,1,1,1,1,1,1,1,1,1,1,1
 Navas,1,1,1,1,1,1,1,1,1,1,1,1
-Nou Barris,0,1,0,0,0,0,0,0,0,1,0,0
+Nou Barris,1,0,0,0,0,0,0,0,1,0,0,0
 Pedralbes,1,1,1,1,1,1,1,1,1,1,1,1
 Porta,1,1,1,1,1,1,1,1,1,1,1,1
 Provençals del Poblenou,1,1,1,1,1,1,1,1,1,1,1,1
-Sant Andreu,1,0,1,1,1,1,1,1,1,0,1,1
-Sant Andreu (Barri),0,1,0,0,0,0,0,0,0,1,0,0
-Sant Andreu (Districte),0,1,0,0,0,0,0,0,0,1,0,0
+Sant Andreu,0,1,1,1,1,1,1,1,0,1,1,1
+Sant Andreu (Barri),1,0,0,0,0,0,0,0,1,0,0,0
+Sant Andreu (Districte),1,0,0,0,0,0,0,0,1,0,0,0
 Sant Antoni,1,1,1,1,1,1,1,1,1,1,1,1
 Sant Genís dels Agudells,1,1,1,1,1,1,1,1,1,1,1,1
-Sant Gervasi - Galvany,0,1,1,0,0,0,0,0,0,1,0,0
-Sant Gervasi - la Bonanova,0,1,1,0,0,0,0,0,0,1,0,0
-Sant Gervasi-Galvany,1,0,0,1,1,1,1,1,1,0,1,1
-Sant Gervasi-La Bonanova,0,0,0,0,1,0,0,1,0,0,0,0
-Sant Gervasi-la Bonanova,1,0,0,1,0,1,1,0,1,0,1,1
-Sant Martí,0,1,0,0,0,0,0,0,0,1,0,0
+Sant Gervasi - Galvany,1,1,0,0,0,0,0,0,1,0,0,0
+Sant Gervasi - la Bonanova,1,1,0,0,0,0,0,0,1,0,0,0
+Sant Gervasi-Galvany,0,0,1,1,1,1,1,1,0,1,1,1
+Sant Gervasi-La Bonanova,0,0,1,1,0,0,0,0,0,0,0,0
+Sant Gervasi-la Bonanova,0,0,0,0,1,1,1,1,0,1,1,1
+Sant Martí,1,0,0,0,0,0,0,0,1,0,0,0
 Sant Martí de Provençals,1,1,1,1,1,1,1,1,1,1,1,1
 "Sant Pere, Santa Caterina i la Ribera",1,1,1,1,1,1,1,1,1,1,1,1
 Sants,1,1,1,1,1,1,1,1,1,1,1,1
-Sants - Badal,0,1,1,0,0,0,0,0,0,1,0,0
-Sants-Badal,1,0,0,1,1,1,1,1,1,0,1,1
-Sants-Montjuïc,0,1,0,0,0,0,0,0,0,1,0,0
+Sants - Badal,1,1,0,0,0,0,0,0,1,0,0,0
+Sants-Badal,0,0,1,1,1,1,1,1,0,1,1,1
+Sants-Montjuïc,1,0,0,0,0,0,0,0,1,0,0,0
 Sarrià,1,1,1,1,1,1,1,1,1,1,1,1
-Sarrià-Sant Gervasi,0,1,0,0,0,0,0,0,0,1,0,0
+Sarrià-Sant Gervasi,1,0,0,0,0,0,0,0,1,0,0,0
 Torre Baró,1,1,1,1,1,1,1,1,1,1,1,1
 Vallbona,1,1,1,1,1,1,1,1,1,1,1,1
 Vallcarca i els Penitents,1,1,1,1,1,1,1,1,1,1,1,1
 "Vallvidrera, el Tibidabo i les Planes",1,1,1,1,1,1,1,1,1,1,1,1
 Verdun,1,1,1,1,1,1,1,1,1,1,1,1
 Vilapicina i la Torre Llobeta,1,1,1,1,1,1,1,1,1,1,1,1
-el Baix Guinardó,1,1,1,1,0,1,1,0,1,1,1,1
-el Barri Gòtic,1,1,1,1,0,1,1,0,1,1,1,1
-el Besòs i el Maresme,1,1,1,1,0,1,1,0,1,1,1,1
-el Bon Pastor,1,1,1,1,0,1,1,0,1,1,1,1
-el Camp d'en Grassot i Gràcia Nova,1,1,1,1,0,1,1,0,1,1,1,1
-el Camp de l'Arpa del Clot,1,1,1,1,0,1,1,0,1,1,1,1
-el Carmel,1,1,1,1,0,1,1,0,1,1,1,1
-el Clot,1,1,1,1,0,1,1,0,1,1,1,1
-el Coll,1,1,1,1,0,1,1,0,1,1,1,1
-el Congrés i els Indians,1,1,1,1,0,1,1,0,1,1,1,1
-el Fort Pienc,1,1,1,1,0,1,1,0,1,1,1,1
-el Guinardó,1,1,1,1,0,1,1,0,1,1,1,1
-el Parc i la Llacuna del Poblenou,1,1,1,1,0,1,1,0,1,1,1,1
-el Poble Sec,1,0,0,1,0,1,1,0,1,0,1,1
-el Poble-sec,0,1,1,0,0,0,0,0,0,1,0,0
-el Poblenou,1,1,1,1,0,1,1,0,1,1,1,1
-el Putxet i el Farró,1,1,1,1,0,1,1,0,1,1,1,1
-el Raval,1,1,1,1,0,1,1,0,1,1,1,1
-el Turó de la Peira,1,1,1,1,0,1,1,0,1,1,1,1
-l'Antiga Esquerra de l'Eixample,1,1,1,1,0,1,1,0,1,1,1,1
-la Barceloneta,1,1,1,1,0,1,1,0,1,1,1,1
-la Bordeta,1,1,1,1,0,1,1,0,1,1,1,1
-la Clota,1,1,1,1,0,1,1,0,1,1,1,1
-la Dreta de l'Eixample,1,1,1,1,0,1,1,0,1,1,1,1
-la Font d'en Fargues,1,1,1,1,0,1,1,0,1,1,1,1
-la Font de la Guatlla,1,1,1,1,0,1,1,0,1,1,1,1
-la Guineueta,1,1,1,1,0,1,1,0,1,1,1,1
-la Marina de Port,1,1,1,1,0,1,1,0,1,1,1,1
-la Marina del Prat Vermell,1,1,1,1,0,1,1,0,1,1,1,1
-la Maternitat i Sant Ramon,1,1,1,1,0,1,1,0,1,1,1,1
+el Baix Guinardó,1,1,0,0,1,1,1,1,1,1,1,1
+el Barri Gòtic,1,1,0,0,1,1,1,1,1,1,1,1
+el Besòs i el Maresme,1,1,0,0,1,1,1,1,1,1,1,1
+el Bon Pastor,1,1,0,0,1,1,1,1,1,1,1,1
+el Camp d'en Grassot i Gràcia Nova,1,1,0,0,1,1,1,1,1,1,1,1
+el Camp de l'Arpa del Clot,1,1,0,0,1,1,1,1,1,1,1,1
+el Carmel,1,1,0,0,1,1,1,1,1,1,1,1
+el Clot,1,1,0,0,1,1,1,1,1,1,1,1
+el Coll,1,1,0,0,1,1,1,1,1,1,1,1
+el Congrés i els Indians,1,1,0,0,1,1,1,1,1,1,1,1
+el Fort Pienc,1,1,0,0,1,1,1,1,1,1,1,1
+el Guinardó,1,1,0,0,1,1,1,1,1,1,1,1
+el Parc i la Llacuna del Poblenou,1,1,0,0,1,1,1,1,1,1,1,1
+el Poble Sec,0,0,0,0,1,1,1,1,0,1,1,1
+el Poble-sec,1,1,0,0,0,0,0,0,1,0,0,0
+el Poblenou,1,1,0,0,1,1,1,1,1,1,1,1
+el Putxet i el Farró,1,1,0,0,1,1,1,1,1,1,1,1
+el Raval,1,1,0,0,1,1,1,1,1,1,1,1
+el Turó de la Peira,1,1,0,0,1,1,1,1,1,1,1,1
+l'Antiga Esquerra de l'Eixample,1,1,0,0,1,1,1,1,1,1,1,1
+la Barceloneta,1,1,0,0,1,1,1,1,1,1,1,1
+la Bordeta,1,1,0,0,1,1,1,1,1,1,1,1
+la Clota,1,1,0,0,1,1,1,1,1,1,1,1
+la Dreta de l'Eixample,1,1,0,0,1,1,1,1,1,1,1,1
+la Font d'en Fargues,1,1,0,0,1,1,1,1,1,1,1,1
+la Font de la Guatlla,1,1,0,0,1,1,1,1,1,1,1,1
+la Guineueta,1,1,0,0,1,1,1,1,1,1,1,1
+la Marina de Port,1,1,0,0,1,1,1,1,1,1,1,1
+la Marina del Prat Vermell,1,1,0,0,1,1,1,1,1,1,1,1
+la Maternitat i Sant Ramon,1,1,0,0,1,1,1,1,1,1,1,1
 la Nova Esquerra de l'Eixample,1,1,1,1,1,1,1,1,1,1,1,1
-la Prosperitat,1,1,1,1,0,1,1,0,1,1,1,1
-la Sagrada Família,1,1,1,1,0,1,1,0,1,1,1,1
-la Sagrera,1,1,1,1,0,1,1,0,1,1,1,1
-la Salut,1,1,1,1,0,1,1,0,1,1,1,1
-la Teixonera,1,1,1,1,0,1,1,0,1,1,1,1
-la Trinitat Nova,1,1,1,1,0,1,1,0,1,1,1,1
-la Trinitat Vella,1,1,1,1,0,1,1,0,1,1,1,1
-la Vall d'Hebron,1,1,1,1,0,1,1,0,1,1,1,1
-la Verneda i la Pau,1,1,1,1,0,1,1,0,1,1,1,1
-la Vila Olímpica del Poblenou,1,1,1,1,0,1,1,0,1,1,1,1
-la Vila de Gràcia,1,1,1,1,0,1,1,0,1,1,1,1
-les Corts,1,1,1,1,0,1,1,0,1,1,1,1
-les Roquetes,1,1,1,1,0,1,1,0,1,1,1,1
-les Tres Torres,1,1,1,1,0,1,1,0,1,1,1,1
-total,1,0,0,1,0,1,1,0,1,0,1,1
+la Prosperitat,1,1,0,0,1,1,1,1,1,1,1,1
+la Sagrada Família,1,1,0,0,1,1,1,1,1,1,1,1
+la Sagrera,1,1,0,0,1,1,1,1,1,1,1,1
+la Salut,1,1,0,0,1,1,1,1,1,1,1,1
+la Teixonera,1,1,0,0,1,1,1,1,1,1,1,1
+la Trinitat Nova,1,1,0,0,1,1,1,1,1,1,1,1
+la Trinitat Vella,1,1,0,0,1,1,1,1,1,1,1,1
+la Vall d'Hebron,1,1,0,0,1,1,1,1,1,1,1,1
+la Verneda i la Pau,1,1,0,0,1,1,1,1,1,1,1,1
+la Vila Olímpica del Poblenou,1,1,0,0,1,1,1,1,1,1,1,1
+la Vila de Gràcia,1,1,0,0,1,1,1,1,1,1,1,1
+les Corts,1,1,0,0,1,1,1,1,1,1,1,1
+les Roquetes,1,1,0,0,1,1,1,1,1,1,1,1
+les Tres Torres,1,1,0,0,1,1,1,1,1,1,1,1
+total,0,0,0,0,1,1,1,1,0,1,1,1
