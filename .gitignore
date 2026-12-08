@@ -226,7 +226,7 @@ __marimo__/
 #data/processed/
 
 # Generated outputs
-outputs/
+#outputs/
 
 # MacOS
 .DS_Store

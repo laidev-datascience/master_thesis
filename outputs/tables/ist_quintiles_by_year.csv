@@ -1,0 +1,731 @@
+year,neighbourhood,value_imputed,ist_quintile,ist_quintile_num
+2015,Baró De Viver,75.5,Q1,1
+2016,Baró De Viver,74.7,Q1,1
+2017,Baró De Viver,74.3,Q1,1
+2018,Baró De Viver,75.8,Q1,1
+2019,Baró De Viver,76.3,Q1,1
+2020,Baró De Viver,77.1,Q1,1
+2021,Baró De Viver,77.0,Q1,1
+2022,Baró De Viver,77.5,Q1,1
+2023,Baró De Viver,77.9,Q1,1
+2024,Baró De Viver,78.0,Q1,1
+2015,Can Baró,107.0,Q3,3
+2016,Can Baró,106.8,Q3,3
+2017,Can Baró,106.9,Q3,3
+2018,Can Baró,107.6,Q3,3
+2019,Can Baró,107.6,Q3,3
+2020,Can Baró,107.4,Q3,3
+2021,Can Baró,107.7,Q3,3
+2022,Can Baró,108.1,Q3,3
+2023,Can Baró,107.3,Q3,3
+2024,Can Baró,108.1,Q3,3
+2015,Can Peguera,82.3,Q1,1
+2016,Can Peguera,81.8,Q1,1
+2017,Can Peguera,82.6,Q1,1
+2018,Can Peguera,81.3,Q1,1
+2019,Can Peguera,81.0,Q1,1
+2020,Can Peguera,81.4,Q1,1
+2021,Can Peguera,84.2,Q1,1
+2022,Can Peguera,83.3,Q1,1
+2023,Can Peguera,83.0,Q1,1
+2024,Can Peguera,83.8,Q1,1
+2015,Canyelles,99.2,Q2,2
+2016,Canyelles,99.3,Q2,2
+2017,Canyelles,98.6,Q2,2
+2018,Canyelles,98.4,Q2,2
+2019,Canyelles,97.9,Q2,2
+2020,Canyelles,97.3,Q2,2
+2021,Canyelles,98.4,Q2,2
+2022,Canyelles,98.2,Q2,2
+2023,Canyelles,98.8,Q2,2
+2024,Canyelles,97.7,Q2,2
+2015,Ciutat Meridiana,67.0,Q1,1
+2016,Ciutat Meridiana,67.3,Q1,1
+2017,Ciutat Meridiana,66.3,Q1,1
+2018,Ciutat Meridiana,66.5,Q1,1
+2019,Ciutat Meridiana,66.6,Q1,1
+2020,Ciutat Meridiana,66.1,Q1,1
+2021,Ciutat Meridiana,65.6,Q1,1
+2022,Ciutat Meridiana,66.5,Q1,1
+2023,Ciutat Meridiana,68.3,Q1,1
+2024,Ciutat Meridiana,68.1,Q1,1
+2015,Diagonal Mar I El Front Marítim Del Poblenou,119.0,Q4,4
+2016,Diagonal Mar I El Front Marítim Del Poblenou,118.8,Q4,4
+2017,Diagonal Mar I El Front Marítim Del Poblenou,117.7,Q4,4
+2018,Diagonal Mar I El Front Marítim Del Poblenou,116.3,Q4,4
+2019,Diagonal Mar I El Front Marítim Del Poblenou,116.5,Q4,4
+2020,Diagonal Mar I El Front Marítim Del Poblenou,116.6,Q4,4
+2021,Diagonal Mar I El Front Marítim Del Poblenou,116.3,Q4,4
+2022,Diagonal Mar I El Front Marítim Del Poblenou,115.8,Q4,4
+2023,Diagonal Mar I El Front Marítim Del Poblenou,115.1,Q4,4
+2024,Diagonal Mar I El Front Marítim Del Poblenou,115.1,Q4,4
+2015,El Baix Guinardó,114.0,Q4,4
+2016,El Baix Guinardó,113.6,Q4,4
+2017,El Baix Guinardó,113.5,Q4,4
+2018,El Baix Guinardó,113.0,Q4,4
+2019,El Baix Guinardó,113.3,Q4,4
+2020,El Baix Guinardó,112.6,Q4,4
+2021,El Baix Guinardó,112.5,Q4,4
+2022,El Baix Guinardó,112.4,Q4,4
+2023,El Baix Guinardó,112.5,Q4,4
+2024,El Baix Guinardó,112.2,Q4,4
+2015,El Barri Gòtic,98.0,Q2,2
+2016,El Barri Gòtic,97.2,Q2,2
+2017,El Barri Gòtic,95.5,Q2,2
+2018,El Barri Gòtic,90.0,Q1,1
+2019,El Barri Gòtic,84.2,Q1,1
+2020,El Barri Gòtic,75.6,Q1,1
+2021,El Barri Gòtic,79.0,Q1,1
+2022,El Barri Gòtic,79.3,Q1,1
+2023,El Barri Gòtic,75.8,Q1,1
+2024,El Barri Gòtic,74.2,Q1,1
+2015,El Besós I El Maresme,78.4,Q1,1
+2016,El Besós I El Maresme,78.3,Q1,1
+2017,El Besós I El Maresme,77.7,Q1,1
+2018,El Besós I El Maresme,76.6,Q1,1
+2019,El Besós I El Maresme,74.9,Q1,1
+2020,El Besós I El Maresme,72.4,Q1,1
+2021,El Besós I El Maresme,74.0,Q1,1
+2022,El Besós I El Maresme,73.6,Q1,1
+2023,El Besós I El Maresme,73.4,Q1,1
+2024,El Besós I El Maresme,72.9,Q1,1
+2015,El Bon Pastor,90.9,Q1,1
+2016,El Bon Pastor,90.4,Q1,1
+2017,El Bon Pastor,90.0,Q1,1
+2018,El Bon Pastor,88.9,Q1,1
+2019,El Bon Pastor,87.5,Q1,1
+2020,El Bon Pastor,84.7,Q1,1
+2021,El Bon Pastor,86.1,Q1,1
+2022,El Bon Pastor,86.1,Q1,1
+2023,El Bon Pastor,84.6,Q1,1
+2024,El Bon Pastor,82.8,Q1,1
+2015,El Camp D'En Grassot I Gràcia Nova,120.3,Q5,5
+2016,El Camp D'En Grassot I Gràcia Nova,119.9,Q5,5
+2017,El Camp D'En Grassot I Gràcia Nova,119.9,Q5,5
+2018,El Camp D'En Grassot I Gràcia Nova,118.9,Q5,5
+2019,El Camp D'En Grassot I Gràcia Nova,118.6,Q5,5
+2020,El Camp D'En Grassot I Gràcia Nova,117.7,Q4,4
+2021,El Camp D'En Grassot I Gràcia Nova,117.8,Q5,5
+2022,El Camp D'En Grassot I Gràcia Nova,117.7,Q5,5
+2023,El Camp D'En Grassot I Gràcia Nova,116.8,Q4,4
+2024,El Camp D'En Grassot I Gràcia Nova,116.3,Q4,4
+2015,El Camp De L'Arpa Del Clot,110.5,Q3,3
+2016,El Camp De L'Arpa Del Clot,110.6,Q3,3
+2017,El Camp De L'Arpa Del Clot,110.4,Q3,3
+2018,El Camp De L'Arpa Del Clot,110.7,Q4,4
+2019,El Camp De L'Arpa Del Clot,110.3,Q3,3
+2020,El Camp De L'Arpa Del Clot,109.9,Q4,4
+2021,El Camp De L'Arpa Del Clot,110.1,Q3,3
+2022,El Camp De L'Arpa Del Clot,110.9,Q4,4
+2023,El Camp De L'Arpa Del Clot,110.5,Q4,4
+2024,El Camp De L'Arpa Del Clot,110.1,Q4,4
+2015,El Carmel,93.8,Q2,2
+2016,El Carmel,93.9,Q2,2
+2017,El Carmel,93.8,Q2,2
+2018,El Carmel,93.3,Q2,2
+2019,El Carmel,93.4,Q2,2
+2020,El Carmel,92.6,Q2,2
+2021,El Carmel,92.4,Q2,2
+2022,El Carmel,93.3,Q2,2
+2023,El Carmel,92.7,Q2,2
+2024,El Carmel,93.1,Q2,2
+2015,El Clot,110.1,Q3,3
+2016,El Clot,110.2,Q3,3
+2017,El Clot,110.0,Q3,3
+2018,El Clot,110.5,Q3,3
+2019,El Clot,110.2,Q3,3
+2020,El Clot,109.8,Q3,3
+2021,El Clot,111.0,Q4,4
+2022,El Clot,111.5,Q4,4
+2023,El Clot,111.3,Q4,4
+2024,El Clot,111.5,Q4,4
+2015,El Coll,111.2,Q4,4
+2016,El Coll,110.9,Q4,4
+2017,El Coll,111.2,Q4,4
+2018,El Coll,110.5,Q3,3
+2019,El Coll,110.6,Q4,4
+2020,El Coll,108.9,Q3,3
+2021,El Coll,108.4,Q3,3
+2022,El Coll,109.7,Q3,3
+2023,El Coll,107.9,Q3,3
+2024,El Coll,108.4,Q3,3
+2015,El Congrés I Els Indians,107.4,Q3,3
+2016,El Congrés I Els Indians,107.4,Q3,3
+2017,El Congrés I Els Indians,107.2,Q3,3
+2018,El Congrés I Els Indians,107.3,Q3,3
+2019,El Congrés I Els Indians,107.0,Q3,3
+2020,El Congrés I Els Indians,106.7,Q3,3
+2021,El Congrés I Els Indians,106.7,Q3,3
+2022,El Congrés I Els Indians,107.6,Q3,3
+2023,El Congrés I Els Indians,107.4,Q3,3
+2024,El Congrés I Els Indians,107.7,Q3,3
+2015,El Fort Pienc,114.3,Q4,4
+2016,El Fort Pienc,113.8,Q4,4
+2017,El Fort Pienc,113.1,Q4,4
+2018,El Fort Pienc,112.9,Q4,4
+2019,El Fort Pienc,112.2,Q4,4
+2020,El Fort Pienc,111.0,Q4,4
+2021,El Fort Pienc,111.4,Q4,4
+2022,El Fort Pienc,110.8,Q4,4
+2023,El Fort Pienc,109.4,Q3,3
+2024,El Fort Pienc,107.8,Q3,3
+2015,El Guinardó,111.0,Q4,4
+2016,El Guinardó,110.7,Q4,4
+2017,El Guinardó,110.7,Q4,4
+2018,El Guinardó,110.5,Q3,3
+2019,El Guinardó,110.6,Q4,4
+2020,El Guinardó,110.3,Q4,4
+2021,El Guinardó,110.1,Q3,3
+2022,El Guinardó,110.2,Q3,3
+2023,El Guinardó,109.6,Q3,3
+2024,El Guinardó,109.4,Q3,3
+2015,El Parc I La Llacuna Del Poblenou,111.2,Q4,4
+2016,El Parc I La Llacuna Del Poblenou,111.2,Q4,4
+2017,El Parc I La Llacuna Del Poblenou,111.1,Q4,4
+2018,El Parc I La Llacuna Del Poblenou,110.7,Q4,4
+2019,El Parc I La Llacuna Del Poblenou,111.1,Q4,4
+2020,El Parc I La Llacuna Del Poblenou,111.4,Q4,4
+2021,El Parc I La Llacuna Del Poblenou,112.1,Q4,4
+2022,El Parc I La Llacuna Del Poblenou,112.4,Q4,4
+2023,El Parc I La Llacuna Del Poblenou,112.1,Q4,4
+2024,El Parc I La Llacuna Del Poblenou,111.3,Q4,4
+2015,El Poble Sec,92.8,Q1,1
+2016,El Poble Sec,92.8,Q1,1
+2017,El Poble Sec,93.1,Q2,2
+2018,El Poble Sec,94.7,Q2,2
+2019,El Poble Sec,95.1,Q2,2
+2020,El Poble Sec,95.7,Q2,2
+2021,El Poble Sec,95.9,Q2,2
+2022,El Poble Sec,97.2,Q2,2
+2023,El Poble Sec,97.8,Q2,2
+2024,El Poble Sec,97.9,Q2,2
+2015,El Poblenou,113.1,Q4,4
+2016,El Poblenou,113.0,Q4,4
+2017,El Poblenou,113.4,Q4,4
+2018,El Poblenou,113.6,Q4,4
+2019,El Poblenou,114.3,Q4,4
+2020,El Poblenou,114.2,Q4,4
+2021,El Poblenou,114.6,Q4,4
+2022,El Poblenou,115.1,Q4,4
+2023,El Poblenou,115.2,Q4,4
+2024,El Poblenou,115.0,Q4,4
+2015,El Putxet I El Farró,126.8,Q5,5
+2016,El Putxet I El Farró,127.1,Q5,5
+2017,El Putxet I El Farró,127.2,Q5,5
+2018,El Putxet I El Farró,126.9,Q5,5
+2019,El Putxet I El Farró,126.9,Q5,5
+2020,El Putxet I El Farró,125.1,Q5,5
+2021,El Putxet I El Farró,125.5,Q5,5
+2022,El Putxet I El Farró,125.2,Q5,5
+2023,El Putxet I El Farró,125.0,Q5,5
+2024,El Putxet I El Farró,124.9,Q5,5
+2015,El Raval,74.3,Q1,1
+2016,El Raval,74.4,Q1,1
+2017,El Raval,75.0,Q1,1
+2018,El Raval,77.7,Q1,1
+2019,El Raval,78.3,Q1,1
+2020,El Raval,78.2,Q1,1
+2021,El Raval,76.5,Q1,1
+2022,El Raval,78.3,Q1,1
+2023,El Raval,79.5,Q1,1
+2024,El Raval,79.8,Q1,1
+2015,El Turó De La Peira,85.6,Q1,1
+2016,El Turó De La Peira,85.6,Q1,1
+2017,El Turó De La Peira,85.2,Q1,1
+2018,El Turó De La Peira,85.5,Q1,1
+2019,El Turó De La Peira,86.3,Q1,1
+2020,El Turó De La Peira,85.1,Q1,1
+2021,El Turó De La Peira,85.4,Q1,1
+2022,El Turó De La Peira,86.5,Q1,1
+2023,El Turó De La Peira,86.6,Q1,1
+2024,El Turó De La Peira,86.6,Q1,1
+2015,Horta,107.5,Q3,3
+2016,Horta,107.1,Q3,3
+2017,Horta,107.0,Q3,3
+2018,Horta,106.4,Q3,3
+2019,Horta,105.1,Q3,3
+2020,Horta,102.9,Q2,2
+2021,Horta,104.0,Q3,3
+2022,Horta,102.8,Q2,2
+2023,Horta,101.3,Q2,2
+2024,Horta,99.9,Q2,2
+2015,Hostafrancs,104.1,Q2,2
+2016,Hostafrancs,103.8,Q2,2
+2017,Hostafrancs,103.8,Q2,2
+2018,Hostafrancs,104.3,Q2,2
+2019,Hostafrancs,104.2,Q3,3
+2020,Hostafrancs,104.1,Q3,3
+2021,Hostafrancs,103.4,Q2,2
+2022,Hostafrancs,104.1,Q3,3
+2023,Hostafrancs,104.1,Q3,3
+2024,Hostafrancs,104.1,Q3,3
+2015,L'Antiga Esquerra De L'Eixample,120.7,Q5,5
+2016,L'Antiga Esquerra De L'Eixample,120.2,Q5,5
+2017,L'Antiga Esquerra De L'Eixample,119.9,Q5,5
+2018,L'Antiga Esquerra De L'Eixample,119.4,Q5,5
+2019,L'Antiga Esquerra De L'Eixample,118.5,Q5,5
+2020,L'Antiga Esquerra De L'Eixample,117.9,Q5,5
+2021,L'Antiga Esquerra De L'Eixample,118.5,Q5,5
+2022,L'Antiga Esquerra De L'Eixample,118.8,Q5,5
+2023,L'Antiga Esquerra De L'Eixample,118.0,Q5,5
+2024,L'Antiga Esquerra De L'Eixample,117.8,Q5,5
+2015,La Barceloneta,94.8,Q2,2
+2016,La Barceloneta,95.1,Q2,2
+2017,La Barceloneta,95.1,Q2,2
+2018,La Barceloneta,95.7,Q2,2
+2019,La Barceloneta,96.1,Q2,2
+2020,La Barceloneta,95.8,Q2,2
+2021,La Barceloneta,95.6,Q2,2
+2022,La Barceloneta,96.3,Q2,2
+2023,La Barceloneta,96.9,Q2,2
+2024,La Barceloneta,96.8,Q2,2
+2015,La Bordeta,107.1,Q3,3
+2016,La Bordeta,106.8,Q3,3
+2017,La Bordeta,107.0,Q3,3
+2018,La Bordeta,107.2,Q3,3
+2019,La Bordeta,106.9,Q3,3
+2020,La Bordeta,106.9,Q3,3
+2021,La Bordeta,107.7,Q3,3
+2022,La Bordeta,108.0,Q3,3
+2023,La Bordeta,107.4,Q3,3
+2024,La Bordeta,106.8,Q3,3
+2015,La Clota,105.9,Q3,3
+2016,La Clota,107.9,Q3,3
+2017,La Clota,107.3,Q3,3
+2018,La Clota,107.1,Q3,3
+2019,La Clota,104.3,Q3,3
+2020,La Clota,104.7,Q3,3
+2021,La Clota,104.8,Q3,3
+2022,La Clota,105.1,Q3,3
+2023,La Clota,101.5,Q2,2
+2024,La Clota,114.3,Q4,4
+2015,La Dreta De L'Eixample,124.0,Q5,5
+2016,La Dreta De L'Eixample,123.9,Q5,5
+2017,La Dreta De L'Eixample,123.1,Q5,5
+2018,La Dreta De L'Eixample,123.1,Q5,5
+2019,La Dreta De L'Eixample,122.4,Q5,5
+2020,La Dreta De L'Eixample,120.9,Q5,5
+2021,La Dreta De L'Eixample,121.1,Q5,5
+2022,La Dreta De L'Eixample,120.9,Q5,5
+2023,La Dreta De L'Eixample,120.8,Q5,5
+2024,La Dreta De L'Eixample,120.0,Q5,5
+2015,La Font D'En Fargues,119.9,Q5,5
+2016,La Font D'En Fargues,120.4,Q5,5
+2017,La Font D'En Fargues,120.7,Q5,5
+2018,La Font D'En Fargues,119.8,Q5,5
+2019,La Font D'En Fargues,119.5,Q5,5
+2020,La Font D'En Fargues,118.7,Q5,5
+2021,La Font D'En Fargues,118.1,Q5,5
+2022,La Font D'En Fargues,119.8,Q5,5
+2023,La Font D'En Fargues,119.4,Q5,5
+2024,La Font D'En Fargues,119.1,Q5,5
+2015,La Font De La Guatlla,107.6,Q3,3
+2016,La Font De La Guatlla,106.9,Q3,3
+2017,La Font De La Guatlla,106.6,Q3,3
+2018,La Font De La Guatlla,107.5,Q3,3
+2019,La Font De La Guatlla,107.6,Q3,3
+2020,La Font De La Guatlla,107.2,Q3,3
+2021,La Font De La Guatlla,106.3,Q3,3
+2022,La Font De La Guatlla,104.6,Q3,3
+2023,La Font De La Guatlla,104.1,Q3,3
+2024,La Font De La Guatlla,104.5,Q3,3
+2015,La Guineueta,106.7,Q3,3
+2016,La Guineueta,106.6,Q3,3
+2017,La Guineueta,105.6,Q3,3
+2018,La Guineueta,104.9,Q3,3
+2019,La Guineueta,104.1,Q2,2
+2020,La Guineueta,104.0,Q3,3
+2021,La Guineueta,104.4,Q3,3
+2022,La Guineueta,104.8,Q3,3
+2023,La Guineueta,104.7,Q3,3
+2024,La Guineueta,104.6,Q3,3
+2015,La Marina Del Port,96.1,Q2,2
+2016,La Marina Del Port,95.7,Q2,2
+2017,La Marina Del Port,95.1,Q2,2
+2018,La Marina Del Port,95.4,Q2,2
+2019,La Marina Del Port,95.3,Q2,2
+2020,La Marina Del Port,95.3,Q2,2
+2021,La Marina Del Port,95.8,Q2,2
+2022,La Marina Del Port,96.1,Q2,2
+2023,La Marina Del Port,96.0,Q2,2
+2024,La Marina Del Port,95.8,Q2,2
+2015,La Marina Del Prat Vermell,74.0,Q1,1
+2016,La Marina Del Prat Vermell,74.7,Q1,1
+2017,La Marina Del Prat Vermell,74.4,Q1,1
+2018,La Marina Del Prat Vermell,72.7,Q1,1
+2019,La Marina Del Prat Vermell,72.6,Q1,1
+2020,La Marina Del Prat Vermell,73.7,Q1,1
+2021,La Marina Del Prat Vermell,79.7,Q1,1
+2022,La Marina Del Prat Vermell,81.0,Q1,1
+2023,La Marina Del Prat Vermell,85.1,Q1,1
+2024,La Marina Del Prat Vermell,88.0,Q2,2
+2015,La Maternitat I Sant Ramón,119.4,Q4,4
+2016,La Maternitat I Sant Ramón,119.4,Q4,4
+2017,La Maternitat I Sant Ramón,119.1,Q4,4
+2018,La Maternitat I Sant Ramón,118.7,Q5,5
+2019,La Maternitat I Sant Ramón,118.4,Q4,4
+2020,La Maternitat I Sant Ramón,118.0,Q5,5
+2021,La Maternitat I Sant Ramón,117.7,Q4,4
+2022,La Maternitat I Sant Ramón,116.7,Q4,4
+2023,La Maternitat I Sant Ramón,116.1,Q4,4
+2024,La Maternitat I Sant Ramón,116.0,Q4,4
+2015,La Nova Esquerra De L'Eixample,117.5,Q4,4
+2016,La Nova Esquerra De L'Eixample,117.3,Q4,4
+2017,La Nova Esquerra De L'Eixample,117.1,Q4,4
+2018,La Nova Esquerra De L'Eixample,117.1,Q4,4
+2019,La Nova Esquerra De L'Eixample,116.8,Q4,4
+2020,La Nova Esquerra De L'Eixample,116.7,Q4,4
+2021,La Nova Esquerra De L'Eixample,116.9,Q4,4
+2022,La Nova Esquerra De L'Eixample,116.9,Q4,4
+2023,La Nova Esquerra De L'Eixample,116.4,Q4,4
+2024,La Nova Esquerra De L'Eixample,116.3,Q4,4
+2015,La Prosperitat,93.4,Q2,2
+2016,La Prosperitat,93.2,Q2,2
+2017,La Prosperitat,92.3,Q1,1
+2018,La Prosperitat,91.7,Q2,2
+2019,La Prosperitat,92.2,Q2,2
+2020,La Prosperitat,91.8,Q2,2
+2021,La Prosperitat,91.4,Q2,2
+2022,La Prosperitat,92.2,Q2,2
+2023,La Prosperitat,92.0,Q2,2
+2024,La Prosperitat,91.7,Q2,2
+2015,La Sagrada Família,113.8,Q4,4
+2016,La Sagrada Família,113.2,Q4,4
+2017,La Sagrada Família,113.0,Q4,4
+2018,La Sagrada Família,112.5,Q4,4
+2019,La Sagrada Família,112.5,Q4,4
+2020,La Sagrada Família,111.8,Q4,4
+2021,La Sagrada Família,111.7,Q4,4
+2022,La Sagrada Família,112.1,Q4,4
+2023,La Sagrada Família,111.4,Q4,4
+2024,La Sagrada Família,110.8,Q4,4
+2015,La Sagrera,107.7,Q3,3
+2016,La Sagrera,108.2,Q3,3
+2017,La Sagrera,107.9,Q3,3
+2018,La Sagrera,107.7,Q3,3
+2019,La Sagrera,107.5,Q3,3
+2020,La Sagrera,107.7,Q3,3
+2021,La Sagrera,107.2,Q3,3
+2022,La Sagrera,106.7,Q3,3
+2023,La Sagrera,106.2,Q3,3
+2024,La Sagrera,106.1,Q3,3
+2015,La Salut,120.0,Q5,5
+2016,La Salut,119.7,Q5,5
+2017,La Salut,119.6,Q5,5
+2018,La Salut,118.6,Q4,4
+2019,La Salut,118.8,Q5,5
+2020,La Salut,118.1,Q5,5
+2021,La Salut,119.0,Q5,5
+2022,La Salut,118.7,Q5,5
+2023,La Salut,117.7,Q5,5
+2024,La Salut,117.3,Q5,5
+2015,La Teixonera,99.7,Q2,2
+2016,La Teixonera,100.3,Q2,2
+2017,La Teixonera,99.6,Q2,2
+2018,La Teixonera,100.4,Q2,2
+2019,La Teixonera,100.0,Q2,2
+2020,La Teixonera,99.1,Q2,2
+2021,La Teixonera,99.1,Q2,2
+2022,La Teixonera,99.4,Q2,2
+2023,La Teixonera,99.3,Q2,2
+2024,La Teixonera,99.0,Q2,2
+2015,La Trinitat Nova,75.7,Q1,1
+2016,La Trinitat Nova,75.7,Q1,1
+2017,La Trinitat Nova,75.8,Q1,1
+2018,La Trinitat Nova,76.0,Q1,1
+2019,La Trinitat Nova,76.3,Q1,1
+2020,La Trinitat Nova,76.5,Q1,1
+2021,La Trinitat Nova,76.7,Q1,1
+2022,La Trinitat Nova,77.5,Q1,1
+2023,La Trinitat Nova,77.5,Q1,1
+2024,La Trinitat Nova,78.8,Q1,1
+2015,La Trinitat Vella,73.1,Q1,1
+2016,La Trinitat Vella,73.4,Q1,1
+2017,La Trinitat Vella,73.1,Q1,1
+2018,La Trinitat Vella,73.1,Q1,1
+2019,La Trinitat Vella,73.3,Q1,1
+2020,La Trinitat Vella,73.0,Q1,1
+2021,La Trinitat Vella,73.6,Q1,1
+2022,La Trinitat Vella,74.5,Q1,1
+2023,La Trinitat Vella,75.3,Q1,1
+2024,La Trinitat Vella,76.5,Q1,1
+2015,La Vall D'Hebron,117.9,Q4,4
+2016,La Vall D'Hebron,117.9,Q4,4
+2017,La Vall D'Hebron,116.7,Q4,4
+2018,La Vall D'Hebron,116.3,Q4,4
+2019,La Vall D'Hebron,115.6,Q4,4
+2020,La Vall D'Hebron,115.2,Q4,4
+2021,La Vall D'Hebron,114.2,Q4,4
+2022,La Vall D'Hebron,114.2,Q4,4
+2023,La Vall D'Hebron,113.9,Q4,4
+2024,La Vall D'Hebron,113.3,Q4,4
+2015,La Verneda I La Pau,97.6,Q2,2
+2016,La Verneda I La Pau,97.2,Q2,2
+2017,La Verneda I La Pau,97.0,Q2,2
+2018,La Verneda I La Pau,96.2,Q2,2
+2019,La Verneda I La Pau,96.0,Q2,2
+2020,La Verneda I La Pau,96.0,Q2,2
+2021,La Verneda I La Pau,96.6,Q2,2
+2022,La Verneda I La Pau,96.5,Q2,2
+2023,La Verneda I La Pau,95.8,Q2,2
+2024,La Verneda I La Pau,95.5,Q2,2
+2015,La Vila De Gràcia,116.8,Q4,4
+2016,La Vila De Gràcia,116.7,Q4,4
+2017,La Vila De Gràcia,116.8,Q4,4
+2018,La Vila De Gràcia,117.2,Q4,4
+2019,La Vila De Gràcia,117.7,Q4,4
+2020,La Vila De Gràcia,117.4,Q4,4
+2021,La Vila De Gràcia,117.4,Q4,4
+2022,La Vila De Gràcia,117.4,Q4,4
+2023,La Vila De Gràcia,117.2,Q5,5
+2024,La Vila De Gràcia,117.1,Q5,5
+2015,La Vila Olímpica Del Poblenou,129.3,Q5,5
+2016,La Vila Olímpica Del Poblenou,128.8,Q5,5
+2017,La Vila Olímpica Del Poblenou,128.5,Q5,5
+2018,La Vila Olímpica Del Poblenou,127.5,Q5,5
+2019,La Vila Olímpica Del Poblenou,127.2,Q5,5
+2020,La Vila Olímpica Del Poblenou,126.1,Q5,5
+2021,La Vila Olímpica Del Poblenou,125.7,Q5,5
+2022,La Vila Olímpica Del Poblenou,125.8,Q5,5
+2023,La Vila Olímpica Del Poblenou,125.6,Q5,5
+2024,La Vila Olímpica Del Poblenou,125.3,Q5,5
+2015,Les Corts,123.3,Q5,5
+2016,Les Corts,123.4,Q5,5
+2017,Les Corts,123.1,Q5,5
+2018,Les Corts,122.9,Q5,5
+2019,Les Corts,122.4,Q5,5
+2020,Les Corts,121.7,Q5,5
+2021,Les Corts,122.1,Q5,5
+2022,Les Corts,121.7,Q5,5
+2023,Les Corts,120.9,Q5,5
+2024,Les Corts,120.3,Q5,5
+2015,Les Roquetes,78.9,Q1,1
+2016,Les Roquetes,78.8,Q1,1
+2017,Les Roquetes,78.5,Q1,1
+2018,Les Roquetes,78.0,Q1,1
+2019,Les Roquetes,77.7,Q1,1
+2020,Les Roquetes,76.9,Q1,1
+2021,Les Roquetes,77.4,Q1,1
+2022,Les Roquetes,78.1,Q1,1
+2023,Les Roquetes,78.0,Q1,1
+2024,Les Roquetes,78.2,Q1,1
+2015,Les Tres Torres,137.0,Q5,5
+2016,Les Tres Torres,137.1,Q5,5
+2017,Les Tres Torres,136.9,Q5,5
+2018,Les Tres Torres,137.1,Q5,5
+2019,Les Tres Torres,136.5,Q5,5
+2020,Les Tres Torres,135.9,Q5,5
+2021,Les Tres Torres,134.4,Q5,5
+2022,Les Tres Torres,134.3,Q5,5
+2023,Les Tres Torres,133.7,Q5,5
+2024,Les Tres Torres,133.4,Q5,5
+2015,Montbau,109.8,Q3,3
+2016,Montbau,109.1,Q3,3
+2017,Montbau,107.7,Q3,3
+2018,Montbau,106.7,Q3,3
+2019,Montbau,107.9,Q3,3
+2020,Montbau,106.9,Q3,3
+2021,Montbau,106.2,Q3,3
+2022,Montbau,106.0,Q3,3
+2023,Montbau,106.1,Q3,3
+2024,Montbau,106.0,Q3,3
+2015,Navas,108.8,Q3,3
+2016,Navas,108.6,Q3,3
+2017,Navas,108.7,Q3,3
+2018,Navas,108.9,Q3,3
+2019,Navas,108.9,Q3,3
+2020,Navas,109.0,Q3,3
+2021,Navas,109.3,Q3,3
+2022,Navas,109.9,Q3,3
+2023,Navas,109.8,Q4,4
+2024,Navas,109.6,Q3,3
+2015,Pedralbes,132.6,Q5,5
+2016,Pedralbes,131.7,Q5,5
+2017,Pedralbes,130.1,Q5,5
+2018,Pedralbes,130.3,Q5,5
+2019,Pedralbes,129.7,Q5,5
+2020,Pedralbes,129.6,Q5,5
+2021,Pedralbes,128.4,Q5,5
+2022,Pedralbes,128.4,Q5,5
+2023,Pedralbes,127.6,Q5,5
+2024,Pedralbes,127.4,Q5,5
+2015,Porta,99.2,Q2,2
+2016,Porta,98.8,Q2,2
+2017,Porta,97.6,Q2,2
+2018,Porta,96.4,Q2,2
+2019,Porta,93.3,Q2,2
+2020,Porta,89.6,Q2,2
+2021,Porta,90.7,Q2,2
+2022,Porta,91.2,Q2,2
+2023,Porta,89.9,Q2,2
+2024,Porta,87.6,Q1,1
+2015,Provençals Del Poblenou,107.5,Q3,3
+2016,Provençals Del Poblenou,107.2,Q3,3
+2017,Provençals Del Poblenou,107.2,Q3,3
+2018,Provençals Del Poblenou,107.5,Q3,3
+2019,Provençals Del Poblenou,107.5,Q3,3
+2020,Provençals Del Poblenou,107.0,Q3,3
+2021,Provençals Del Poblenou,107.5,Q3,3
+2022,Provençals Del Poblenou,107.6,Q3,3
+2023,Provençals Del Poblenou,107.5,Q3,3
+2024,Provençals Del Poblenou,107.5,Q3,3
+2015,Sant Andreu,113.5,Q4,4
+2016,Sant Andreu,113.3,Q4,4
+2017,Sant Andreu,113.1,Q4,4
+2018,Sant Andreu,112.9,Q4,4
+2019,Sant Andreu,112.8,Q4,4
+2020,Sant Andreu,112.3,Q4,4
+2021,Sant Andreu,112.3,Q4,4
+2022,Sant Andreu,110.4,Q4,4
+2023,Sant Andreu,111.8,Q4,4
+2024,Sant Andreu,112.0,Q4,4
+2015,Sant Antoni,111.5,Q4,4
+2016,Sant Antoni,111.4,Q4,4
+2017,Sant Antoni,110.9,Q4,4
+2018,Sant Antoni,111.0,Q4,4
+2019,Sant Antoni,111.4,Q4,4
+2020,Sant Antoni,110.6,Q4,4
+2021,Sant Antoni,111.1,Q4,4
+2022,Sant Antoni,111.2,Q4,4
+2023,Sant Antoni,111.1,Q4,4
+2024,Sant Antoni,111.0,Q4,4
+2015,Sant Genís Dels Agudells,103.0,Q2,2
+2016,Sant Genís Dels Agudells,102.2,Q2,2
+2017,Sant Genís Dels Agudells,101.7,Q2,2
+2018,Sant Genís Dels Agudells,101.2,Q2,2
+2019,Sant Genís Dels Agudells,100.1,Q2,2
+2020,Sant Genís Dels Agudells,100.0,Q2,2
+2021,Sant Genís Dels Agudells,100.4,Q2,2
+2022,Sant Genís Dels Agudells,99.4,Q2,2
+2023,Sant Genís Dels Agudells,99.0,Q2,2
+2024,Sant Genís Dels Agudells,98.7,Q2,2
+2015,Sant Gervasi-Galvany,132.8,Q5,5
+2016,Sant Gervasi-Galvany,132.2,Q5,5
+2017,Sant Gervasi-Galvany,132.3,Q5,5
+2018,Sant Gervasi-Galvany,132.4,Q5,5
+2019,Sant Gervasi-Galvany,131.4,Q5,5
+2020,Sant Gervasi-Galvany,131.3,Q5,5
+2021,Sant Gervasi-Galvany,130.6,Q5,5
+2022,Sant Gervasi-Galvany,130.1,Q5,5
+2023,Sant Gervasi-Galvany,129.8,Q5,5
+2024,Sant Gervasi-Galvany,129.1,Q5,5
+2015,Sant Gervasi-La Bonanova,130.3,Q5,5
+2016,Sant Gervasi-La Bonanova,130.0,Q5,5
+2017,Sant Gervasi-La Bonanova,130.4,Q5,5
+2018,Sant Gervasi-La Bonanova,130.8,Q5,5
+2019,Sant Gervasi-La Bonanova,130.5,Q5,5
+2020,Sant Gervasi-La Bonanova,129.5,Q5,5
+2021,Sant Gervasi-La Bonanova,128.9,Q5,5
+2022,Sant Gervasi-La Bonanova,128.8,Q5,5
+2023,Sant Gervasi-La Bonanova,128.4,Q5,5
+2024,Sant Gervasi-La Bonanova,127.9,Q5,5
+2015,Sant Martí De Provençals,104.1,Q2,2
+2016,Sant Martí De Provençals,103.9,Q2,2
+2017,Sant Martí De Provençals,103.3,Q2,2
+2018,Sant Martí De Provençals,103.2,Q2,2
+2019,Sant Martí De Provençals,103.2,Q2,2
+2020,Sant Martí De Provençals,102.9,Q2,2
+2021,Sant Martí De Provençals,103.2,Q2,2
+2022,Sant Martí De Provençals,103.3,Q2,2
+2023,Sant Martí De Provençals,103.3,Q2,2
+2024,Sant Martí De Provençals,103.0,Q2,2
+2015,"Sant Pere, Santa Caterina I La Ribera",99.5,Q2,2
+2016,"Sant Pere, Santa Caterina I La Ribera",99.8,Q2,2
+2017,"Sant Pere, Santa Caterina I La Ribera",100.1,Q2,2
+2018,"Sant Pere, Santa Caterina I La Ribera",101.1,Q2,2
+2019,"Sant Pere, Santa Caterina I La Ribera",101.7,Q2,2
+2020,"Sant Pere, Santa Caterina I La Ribera",100.8,Q2,2
+2021,"Sant Pere, Santa Caterina I La Ribera",101.6,Q2,2
+2022,"Sant Pere, Santa Caterina I La Ribera",102.5,Q2,2
+2023,"Sant Pere, Santa Caterina I La Ribera",102.4,Q2,2
+2024,"Sant Pere, Santa Caterina I La Ribera",101.8,Q2,2
+2015,Sants,109.8,Q3,3
+2016,Sants,109.6,Q3,3
+2017,Sants,109.6,Q3,3
+2018,Sants,109.6,Q3,3
+2019,Sants,107.5,Q3,3
+2020,Sants,104.8,Q3,3
+2021,Sants,106.1,Q3,3
+2022,Sants,108.5,Q3,3
+2023,Sants,106.0,Q3,3
+2024,Sants,103.5,Q3,3
+2015,Sants-Badal,104.2,Q2,2
+2016,Sants-Badal,103.9,Q2,2
+2017,Sants-Badal,103.5,Q2,2
+2018,Sants-Badal,104.3,Q2,2
+2019,Sants-Badal,103.7,Q2,2
+2020,Sants-Badal,102.4,Q2,2
+2021,Sants-Badal,102.7,Q2,2
+2022,Sants-Badal,103.6,Q2,2
+2023,Sants-Badal,103.3,Q2,2
+2024,Sants-Badal,102.8,Q2,2
+2015,Sarrià,131.2,Q5,5
+2016,Sarrià,130.5,Q5,5
+2017,Sarrià,130.6,Q5,5
+2018,Sarrià,130.5,Q5,5
+2019,Sarrià,130.1,Q5,5
+2020,Sarrià,129.4,Q5,5
+2021,Sarrià,129.2,Q5,5
+2022,Sarrià,129.0,Q5,5
+2023,Sarrià,128.7,Q5,5
+2024,Sarrià,128.2,Q5,5
+2015,Torre Baró,74.3,Q1,1
+2016,Torre Baró,73.9,Q1,1
+2017,Torre Baró,73.5,Q1,1
+2018,Torre Baró,74.6,Q1,1
+2019,Torre Baró,75.2,Q1,1
+2020,Torre Baró,75.9,Q1,1
+2021,Torre Baró,77.1,Q1,1
+2022,Torre Baró,75.8,Q1,1
+2023,Torre Baró,76.9,Q1,1
+2024,Torre Baró,77.6,Q1,1
+2015,Vallbona,77.7,Q1,1
+2016,Vallbona,76.6,Q1,1
+2017,Vallbona,75.6,Q1,1
+2018,Vallbona,75.6,Q1,1
+2019,Vallbona,75.1,Q1,1
+2020,Vallbona,74.7,Q1,1
+2021,Vallbona,75.5,Q1,1
+2022,Vallbona,78.6,Q1,1
+2023,Vallbona,79.0,Q1,1
+2024,Vallbona,80.2,Q1,1
+2015,Vallcarca I Els Penitents,121.0,Q5,5
+2016,Vallcarca I Els Penitents,120.5,Q5,5
+2017,Vallcarca I Els Penitents,120.0,Q5,5
+2018,Vallcarca I Els Penitents,119.7,Q5,5
+2019,Vallcarca I Els Penitents,119.3,Q5,5
+2020,Vallcarca I Els Penitents,118.6,Q5,5
+2021,Vallcarca I Els Penitents,118.0,Q5,5
+2022,Vallcarca I Els Penitents,118.2,Q5,5
+2023,Vallcarca I Els Penitents,118.0,Q5,5
+2024,Vallcarca I Els Penitents,117.5,Q5,5
+2015,"Vallvidrera, El Tibidabo I Les Planes",120.1,Q5,5
+2016,"Vallvidrera, El Tibidabo I Les Planes",120.6,Q5,5
+2017,"Vallvidrera, El Tibidabo I Les Planes",119.4,Q5,5
+2018,"Vallvidrera, El Tibidabo I Les Planes",120.4,Q5,5
+2019,"Vallvidrera, El Tibidabo I Les Planes",120.8,Q5,5
+2020,"Vallvidrera, El Tibidabo I Les Planes",119.4,Q5,5
+2021,"Vallvidrera, El Tibidabo I Les Planes",120.7,Q5,5
+2022,"Vallvidrera, El Tibidabo I Les Planes",120.4,Q5,5
+2023,"Vallvidrera, El Tibidabo I Les Planes",119.9,Q5,5
+2024,"Vallvidrera, El Tibidabo I Les Planes",119.4,Q5,5
+2015,Verdun,86.0,Q1,1
+2016,Verdun,85.9,Q1,1
+2017,Verdun,85.3,Q1,1
+2018,Verdun,84.9,Q1,1
+2019,Verdun,84.6,Q1,1
+2020,Verdun,84.1,Q1,1
+2021,Verdun,83.8,Q1,1
+2022,Verdun,84.2,Q1,1
+2023,Verdun,84.5,Q1,1
+2024,Verdun,85.3,Q1,1
+2015,Vilapicina I La Torre Llobeta,105.7,Q3,3
+2016,Vilapicina I La Torre Llobeta,105.1,Q3,3
+2017,Vilapicina I La Torre Llobeta,104.8,Q3,3
+2018,Vilapicina I La Torre Llobeta,104.7,Q3,3
+2019,Vilapicina I La Torre Llobeta,104.3,Q3,3
+2020,Vilapicina I La Torre Llobeta,104.1,Q3,3
+2021,Vilapicina I La Torre Llobeta,104.4,Q3,3
+2022,Vilapicina I La Torre Llobeta,104.0,Q3,3
+2023,Vilapicina I La Torre Llobeta,103.8,Q3,3
+2024,Vilapicina I La Torre Llobeta,103.5,Q3,3
