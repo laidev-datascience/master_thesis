@@ -1,0 +1,2377 @@
+year,neighbourhood,indicator,value
+2018,El Raval,socioeconomic territorial index,77.7
+2018,El Barri Gòtic,socioeconomic territorial index,90.0
+2018,La Barceloneta,socioeconomic territorial index,95.7
+2018,"Sant Pere, Santa Caterina I La Ribera",socioeconomic territorial index,101.1
+2018,El Fort Pienc,socioeconomic territorial index,112.9
+2018,La Sagrada Família,socioeconomic territorial index,112.5
+2018,La Dreta De L'Eixample,socioeconomic territorial index,123.1
+2018,L'Antiga Esquerra De L'Eixample,socioeconomic territorial index,119.4
+2018,La Nova Esquerra De L'Eixample,socioeconomic territorial index,117.1
+2018,Sant Antoni,socioeconomic territorial index,111.0
+2018,El Poble Sec,socioeconomic territorial index,94.7
+2018,La Marina Del Port,socioeconomic territorial index,95.4
+2018,La Font De La Guatlla,socioeconomic territorial index,107.5
+2018,Hostafrancs,socioeconomic territorial index,104.3
+2018,La Bordeta,socioeconomic territorial index,107.2
+2018,Sants-Badal,socioeconomic territorial index,104.3
+2018,Sants,socioeconomic territorial index,109.6
+2018,Les Corts,socioeconomic territorial index,122.9
+2018,La Maternitat I Sant Ramón,socioeconomic territorial index,118.7
+2018,Pedralbes,socioeconomic territorial index,130.3
+2018,Sarrià,socioeconomic territorial index,130.5
+2018,Les Tres Torres,socioeconomic territorial index,137.1
+2018,Sant Gervasi-La Bonanova,socioeconomic territorial index,130.8
+2018,Sant Gervasi-Galvany,socioeconomic territorial index,132.4
+2018,El Putxet I El Farró,socioeconomic territorial index,126.9
+2018,Vallcarca I Els Penitents,socioeconomic territorial index,119.7
+2018,El Coll,socioeconomic territorial index,110.5
+2018,La Salut,socioeconomic territorial index,118.6
+2018,La Vila De Gràcia,socioeconomic territorial index,117.2
+2018,El Camp D'En Grassot I Gràcia Nova,socioeconomic territorial index,118.9
+2018,El Baix Guinardó,socioeconomic territorial index,113.0
+2018,Can Baró,socioeconomic territorial index,107.6
+2018,El Guinardó,socioeconomic territorial index,110.5
+2018,La Font D'En Fargues,socioeconomic territorial index,119.8
+2018,El Carmel,socioeconomic territorial index,93.3
+2018,La Teixonera,socioeconomic territorial index,100.4
+2018,Sant Genís Dels Agudells,socioeconomic territorial index,101.2
+2018,Montbau,socioeconomic territorial index,106.7
+2018,La Vall D'Hebron,socioeconomic territorial index,116.3
+2018,Horta,socioeconomic territorial index,106.4
+2018,Vilapicina I La Torre Llobeta,socioeconomic territorial index,104.7
+2018,Porta,socioeconomic territorial index,96.4
+2018,El Turó De La Peira,socioeconomic territorial index,85.5
+2018,La Guineueta,socioeconomic territorial index,104.9
+2018,Canyelles,socioeconomic territorial index,98.4
+2018,Les Roquetes,socioeconomic territorial index,78.0
+2018,Verdun,socioeconomic territorial index,84.9
+2018,La Prosperitat,socioeconomic territorial index,91.7
+2018,La Trinitat Nova,socioeconomic territorial index,76.0
+2018,Ciutat Meridiana,socioeconomic territorial index,66.5
+2018,La Trinitat Vella,socioeconomic territorial index,73.1
+2018,El Bon Pastor,socioeconomic territorial index,88.9
+2018,Sant Andreu,socioeconomic territorial index,112.9
+2018,La Sagrera,socioeconomic territorial index,107.7
+2018,El Congrés I Els Indians,socioeconomic territorial index,107.3
+2018,Navas,socioeconomic territorial index,108.9
+2018,El Camp De L'Arpa Del Clot,socioeconomic territorial index,110.7
+2018,El Clot,socioeconomic territorial index,110.5
+2018,El Parc I La Llacuna Del Poblenou,socioeconomic territorial index,110.7
+2018,La Vila Olímpica Del Poblenou,socioeconomic territorial index,127.5
+2018,El Poblenou,socioeconomic territorial index,113.6
+2018,Diagonal Mar I El Front Marítim Del Poblenou,socioeconomic territorial index,116.3
+2018,El Besós I El Maresme,socioeconomic territorial index,76.6
+2018,Provençals Del Poblenou,socioeconomic territorial index,107.5
+2018,Sant Martí De Provençals,socioeconomic territorial index,103.2
+2018,La Verneda I La Pau,socioeconomic territorial index,96.2
+2019,El Raval,socioeconomic territorial index,78.3
+2019,El Barri Gòtic,socioeconomic territorial index,84.2
+2019,La Barceloneta,socioeconomic territorial index,96.1
+2019,"Sant Pere, Santa Caterina I La Ribera",socioeconomic territorial index,101.7
+2019,El Fort Pienc,socioeconomic territorial index,112.2
+2019,La Sagrada Família,socioeconomic territorial index,112.5
+2019,La Dreta De L'Eixample,socioeconomic territorial index,122.4
+2019,L'Antiga Esquerra De L'Eixample,socioeconomic territorial index,118.5
+2019,La Nova Esquerra De L'Eixample,socioeconomic territorial index,116.8
+2019,Sant Antoni,socioeconomic territorial index,111.4
+2019,El Poble Sec,socioeconomic territorial index,95.1
+2019,La Marina Del Port,socioeconomic territorial index,95.3
+2019,La Font De La Guatlla,socioeconomic territorial index,107.6
+2019,Hostafrancs,socioeconomic territorial index,104.2
+2019,La Bordeta,socioeconomic territorial index,106.9
+2019,Sants-Badal,socioeconomic territorial index,103.7
+2019,Sants,socioeconomic territorial index,107.5
+2019,Les Corts,socioeconomic territorial index,122.4
+2019,La Maternitat I Sant Ramón,socioeconomic territorial index,118.4
+2019,Pedralbes,socioeconomic territorial index,129.7
+2019,Sarrià,socioeconomic territorial index,130.1
+2019,Les Tres Torres,socioeconomic territorial index,136.5
+2019,Sant Gervasi-La Bonanova,socioeconomic territorial index,130.5
+2019,Sant Gervasi-Galvany,socioeconomic territorial index,131.4
+2019,El Putxet I El Farró,socioeconomic territorial index,126.9
+2019,Vallcarca I Els Penitents,socioeconomic territorial index,119.3
+2019,El Coll,socioeconomic territorial index,110.6
+2019,La Salut,socioeconomic territorial index,118.8
+2019,La Vila De Gràcia,socioeconomic territorial index,117.7
+2019,El Camp D'En Grassot I Gràcia Nova,socioeconomic territorial index,118.6
+2019,El Baix Guinardó,socioeconomic territorial index,113.3
+2019,Can Baró,socioeconomic territorial index,107.6
+2019,El Guinardó,socioeconomic territorial index,110.6
+2019,La Font D'En Fargues,socioeconomic territorial index,119.5
+2019,El Carmel,socioeconomic territorial index,93.4
+2019,La Teixonera,socioeconomic territorial index,100.0
+2019,Sant Genís Dels Agudells,socioeconomic territorial index,100.1
+2019,Montbau,socioeconomic territorial index,107.9
+2019,La Vall D'Hebron,socioeconomic territorial index,115.6
+2019,Horta,socioeconomic territorial index,105.1
+2019,Vilapicina I La Torre Llobeta,socioeconomic territorial index,104.3
+2019,Porta,socioeconomic territorial index,93.3
+2019,El Turó De La Peira,socioeconomic territorial index,86.3
+2019,La Guineueta,socioeconomic territorial index,104.1
+2019,Canyelles,socioeconomic territorial index,97.9
+2019,Les Roquetes,socioeconomic territorial index,77.7
+2019,Verdun,socioeconomic territorial index,84.6
+2019,La Prosperitat,socioeconomic territorial index,92.2
+2019,La Trinitat Nova,socioeconomic territorial index,76.3
+2019,Ciutat Meridiana,socioeconomic territorial index,66.6
+2019,La Trinitat Vella,socioeconomic territorial index,73.3
+2019,El Bon Pastor,socioeconomic territorial index,87.5
+2019,Sant Andreu,socioeconomic territorial index,112.8
+2019,La Sagrera,socioeconomic territorial index,107.5
+2019,El Congrés I Els Indians,socioeconomic territorial index,107.0
+2019,Navas,socioeconomic territorial index,108.9
+2019,El Camp De L'Arpa Del Clot,socioeconomic territorial index,110.3
+2019,El Clot,socioeconomic territorial index,110.2
+2019,El Parc I La Llacuna Del Poblenou,socioeconomic territorial index,111.1
+2019,La Vila Olímpica Del Poblenou,socioeconomic territorial index,127.2
+2019,El Poblenou,socioeconomic territorial index,114.3
+2019,Diagonal Mar I El Front Marítim Del Poblenou,socioeconomic territorial index,116.5
+2019,El Besós I El Maresme,socioeconomic territorial index,74.9
+2019,Provençals Del Poblenou,socioeconomic territorial index,107.5
+2019,Sant Martí De Provençals,socioeconomic territorial index,103.2
+2019,La Verneda I La Pau,socioeconomic territorial index,96.0
+2020,El Raval,socioeconomic territorial index,78.2
+2020,El Barri Gòtic,socioeconomic territorial index,75.6
+2020,La Barceloneta,socioeconomic territorial index,95.8
+2020,"Sant Pere, Santa Caterina I La Ribera",socioeconomic territorial index,100.8
+2020,El Fort Pienc,socioeconomic territorial index,111.0
+2020,La Sagrada Família,socioeconomic territorial index,111.8
+2020,La Dreta De L'Eixample,socioeconomic territorial index,120.9
+2020,L'Antiga Esquerra De L'Eixample,socioeconomic territorial index,117.9
+2020,La Nova Esquerra De L'Eixample,socioeconomic territorial index,116.7
+2020,Sant Antoni,socioeconomic territorial index,110.6
+2020,El Poble Sec,socioeconomic territorial index,95.7
+2020,La Marina Del Port,socioeconomic territorial index,95.3
+2020,La Font De La Guatlla,socioeconomic territorial index,107.2
+2020,Hostafrancs,socioeconomic territorial index,104.1
+2020,La Bordeta,socioeconomic territorial index,106.9
+2020,Sants-Badal,socioeconomic territorial index,102.4
+2020,Sants,socioeconomic territorial index,104.8
+2020,Les Corts,socioeconomic territorial index,121.7
+2020,La Maternitat I Sant Ramón,socioeconomic territorial index,118.0
+2020,Pedralbes,socioeconomic territorial index,129.6
+2020,Sarrià,socioeconomic territorial index,129.4
+2020,Les Tres Torres,socioeconomic territorial index,135.9
+2020,Sant Gervasi-La Bonanova,socioeconomic territorial index,129.5
+2020,Sant Gervasi-Galvany,socioeconomic territorial index,131.3
+2020,El Putxet I El Farró,socioeconomic territorial index,125.1
+2020,Vallcarca I Els Penitents,socioeconomic territorial index,118.6
+2020,El Coll,socioeconomic territorial index,108.9
+2020,La Salut,socioeconomic territorial index,118.1
+2020,La Vila De Gràcia,socioeconomic territorial index,117.4
+2020,El Camp D'En Grassot I Gràcia Nova,socioeconomic territorial index,117.7
+2020,El Baix Guinardó,socioeconomic territorial index,112.6
+2020,Can Baró,socioeconomic territorial index,107.4
+2020,El Guinardó,socioeconomic territorial index,110.3
+2020,La Font D'En Fargues,socioeconomic territorial index,118.7
+2020,El Carmel,socioeconomic territorial index,92.6
+2020,La Teixonera,socioeconomic territorial index,99.1
+2020,Sant Genís Dels Agudells,socioeconomic territorial index,100.0
+2020,Montbau,socioeconomic territorial index,106.9
+2020,La Vall D'Hebron,socioeconomic territorial index,115.2
+2020,Horta,socioeconomic territorial index,102.9
+2020,Vilapicina I La Torre Llobeta,socioeconomic territorial index,104.1
+2020,Porta,socioeconomic territorial index,89.6
+2020,El Turó De La Peira,socioeconomic territorial index,85.1
+2020,La Guineueta,socioeconomic territorial index,104.0
+2020,Canyelles,socioeconomic territorial index,97.3
+2020,Les Roquetes,socioeconomic territorial index,76.9
+2020,Verdun,socioeconomic territorial index,84.1
+2020,La Prosperitat,socioeconomic territorial index,91.8
+2020,La Trinitat Nova,socioeconomic territorial index,76.5
+2020,Ciutat Meridiana,socioeconomic territorial index,66.1
+2020,La Trinitat Vella,socioeconomic territorial index,73.0
+2020,El Bon Pastor,socioeconomic territorial index,84.7
+2020,Sant Andreu,socioeconomic territorial index,112.3
+2020,La Sagrera,socioeconomic territorial index,107.7
+2020,El Congrés I Els Indians,socioeconomic territorial index,106.7
+2020,Navas,socioeconomic territorial index,109.0
+2020,El Camp De L'Arpa Del Clot,socioeconomic territorial index,109.9
+2020,El Clot,socioeconomic territorial index,109.8
+2020,El Parc I La Llacuna Del Poblenou,socioeconomic territorial index,111.4
+2020,La Vila Olímpica Del Poblenou,socioeconomic territorial index,126.1
+2020,El Poblenou,socioeconomic territorial index,114.2
+2020,Diagonal Mar I El Front Marítim Del Poblenou,socioeconomic territorial index,116.6
+2020,El Besós I El Maresme,socioeconomic territorial index,72.4
+2020,Provençals Del Poblenou,socioeconomic territorial index,107.0
+2020,Sant Martí De Provençals,socioeconomic territorial index,102.9
+2020,La Verneda I La Pau,socioeconomic territorial index,96.0
+2021,El Raval,socioeconomic territorial index,76.5
+2021,El Barri Gòtic,socioeconomic territorial index,79.0
+2021,La Barceloneta,socioeconomic territorial index,95.6
+2021,"Sant Pere, Santa Caterina I La Ribera",socioeconomic territorial index,101.6
+2021,El Fort Pienc,socioeconomic territorial index,111.4
+2021,La Sagrada Família,socioeconomic territorial index,111.7
+2021,La Dreta De L'Eixample,socioeconomic territorial index,121.1
+2021,L'Antiga Esquerra De L'Eixample,socioeconomic territorial index,118.5
+2021,La Nova Esquerra De L'Eixample,socioeconomic territorial index,116.9
+2021,Sant Antoni,socioeconomic territorial index,111.1
+2021,El Poble Sec,socioeconomic territorial index,95.9
+2021,La Marina Del Port,socioeconomic territorial index,95.8
+2021,La Font De La Guatlla,socioeconomic territorial index,106.3
+2021,Hostafrancs,socioeconomic territorial index,103.4
+2021,La Bordeta,socioeconomic territorial index,107.7
+2021,Sants-Badal,socioeconomic territorial index,102.7
+2021,Sants,socioeconomic territorial index,106.1
+2021,Les Corts,socioeconomic territorial index,122.1
+2021,La Maternitat I Sant Ramón,socioeconomic territorial index,117.7
+2021,Pedralbes,socioeconomic territorial index,128.4
+2021,Sarrià,socioeconomic territorial index,129.2
+2021,Les Tres Torres,socioeconomic territorial index,134.4
+2021,Sant Gervasi-La Bonanova,socioeconomic territorial index,128.9
+2021,Sant Gervasi-Galvany,socioeconomic territorial index,130.6
+2021,El Putxet I El Farró,socioeconomic territorial index,125.5
+2021,Vallcarca I Els Penitents,socioeconomic territorial index,118.0
+2021,El Coll,socioeconomic territorial index,108.4
+2021,La Salut,socioeconomic territorial index,119.0
+2021,La Vila De Gràcia,socioeconomic territorial index,117.4
+2021,El Camp D'En Grassot I Gràcia Nova,socioeconomic territorial index,117.8
+2021,El Baix Guinardó,socioeconomic territorial index,112.5
+2021,Can Baró,socioeconomic territorial index,107.7
+2021,El Guinardó,socioeconomic territorial index,110.1
+2021,La Font D'En Fargues,socioeconomic territorial index,118.1
+2021,El Carmel,socioeconomic territorial index,92.4
+2021,La Teixonera,socioeconomic territorial index,99.1
+2021,Sant Genís Dels Agudells,socioeconomic territorial index,100.4
+2021,Montbau,socioeconomic territorial index,106.2
+2021,La Vall D'Hebron,socioeconomic territorial index,114.2
+2021,Horta,socioeconomic territorial index,104.0
+2021,Vilapicina I La Torre Llobeta,socioeconomic territorial index,104.4
+2021,Porta,socioeconomic territorial index,90.7
+2021,El Turó De La Peira,socioeconomic territorial index,85.4
+2021,La Guineueta,socioeconomic territorial index,104.4
+2021,Canyelles,socioeconomic territorial index,98.4
+2021,Les Roquetes,socioeconomic territorial index,77.4
+2021,Verdun,socioeconomic territorial index,83.8
+2021,La Prosperitat,socioeconomic territorial index,91.4
+2021,La Trinitat Nova,socioeconomic territorial index,76.7
+2021,Ciutat Meridiana,socioeconomic territorial index,65.6
+2021,La Trinitat Vella,socioeconomic territorial index,73.6
+2021,El Bon Pastor,socioeconomic territorial index,86.1
+2021,Sant Andreu,socioeconomic territorial index,112.3
+2021,La Sagrera,socioeconomic territorial index,107.2
+2021,El Congrés I Els Indians,socioeconomic territorial index,106.7
+2021,Navas,socioeconomic territorial index,109.3
+2021,El Camp De L'Arpa Del Clot,socioeconomic territorial index,110.1
+2021,El Clot,socioeconomic territorial index,111.0
+2021,El Parc I La Llacuna Del Poblenou,socioeconomic territorial index,112.1
+2021,La Vila Olímpica Del Poblenou,socioeconomic territorial index,125.7
+2021,El Poblenou,socioeconomic territorial index,114.6
+2021,Diagonal Mar I El Front Marítim Del Poblenou,socioeconomic territorial index,116.3
+2021,El Besós I El Maresme,socioeconomic territorial index,74.0
+2021,Provençals Del Poblenou,socioeconomic territorial index,107.5
+2021,Sant Martí De Provençals,socioeconomic territorial index,103.2
+2021,La Verneda I La Pau,socioeconomic territorial index,96.6
+2022,El Raval,socioeconomic territorial index,78.3
+2022,El Barri Gòtic,socioeconomic territorial index,79.3
+2022,La Barceloneta,socioeconomic territorial index,96.3
+2022,"Sant Pere, Santa Caterina I La Ribera",socioeconomic territorial index,102.5
+2022,El Fort Pienc,socioeconomic territorial index,110.8
+2022,La Sagrada Família,socioeconomic territorial index,112.1
+2022,La Dreta De L'Eixample,socioeconomic territorial index,120.9
+2022,L'Antiga Esquerra De L'Eixample,socioeconomic territorial index,118.8
+2022,La Nova Esquerra De L'Eixample,socioeconomic territorial index,116.9
+2022,Sant Antoni,socioeconomic territorial index,111.2
+2022,El Poble Sec,socioeconomic territorial index,97.2
+2022,La Marina Del Port,socioeconomic territorial index,96.1
+2022,La Font De La Guatlla,socioeconomic territorial index,104.6
+2022,Hostafrancs,socioeconomic territorial index,104.1
+2022,La Bordeta,socioeconomic territorial index,108.0
+2022,Sants-Badal,socioeconomic territorial index,103.6
+2022,Sants,socioeconomic territorial index,108.5
+2022,Les Corts,socioeconomic territorial index,121.7
+2022,La Maternitat I Sant Ramón,socioeconomic territorial index,116.7
+2022,Pedralbes,socioeconomic territorial index,128.4
+2022,Sarrià,socioeconomic territorial index,129.0
+2022,Les Tres Torres,socioeconomic territorial index,134.3
+2022,Sant Gervasi-La Bonanova,socioeconomic territorial index,128.8
+2022,Sant Gervasi-Galvany,socioeconomic territorial index,130.1
+2022,El Putxet I El Farró,socioeconomic territorial index,125.2
+2022,Vallcarca I Els Penitents,socioeconomic territorial index,118.2
+2022,El Coll,socioeconomic territorial index,109.7
+2022,La Salut,socioeconomic territorial index,118.7
+2022,La Vila De Gràcia,socioeconomic territorial index,117.4
+2022,El Camp D'En Grassot I Gràcia Nova,socioeconomic territorial index,117.7
+2022,El Baix Guinardó,socioeconomic territorial index,112.4
+2022,Can Baró,socioeconomic territorial index,108.1
+2022,El Guinardó,socioeconomic territorial index,110.2
+2022,La Font D'En Fargues,socioeconomic territorial index,119.8
+2022,El Carmel,socioeconomic territorial index,93.3
+2022,La Teixonera,socioeconomic territorial index,99.4
+2022,Sant Genís Dels Agudells,socioeconomic territorial index,99.4
+2022,Montbau,socioeconomic territorial index,106.0
+2022,La Vall D'Hebron,socioeconomic territorial index,114.2
+2022,Horta,socioeconomic territorial index,102.8
+2022,Vilapicina I La Torre Llobeta,socioeconomic territorial index,104.0
+2022,Porta,socioeconomic territorial index,91.2
+2022,El Turó De La Peira,socioeconomic territorial index,86.5
+2022,La Guineueta,socioeconomic territorial index,104.8
+2022,Canyelles,socioeconomic territorial index,98.2
+2022,Les Roquetes,socioeconomic territorial index,78.1
+2022,Verdun,socioeconomic territorial index,84.2
+2022,La Prosperitat,socioeconomic territorial index,92.2
+2022,La Trinitat Nova,socioeconomic territorial index,77.5
+2022,Ciutat Meridiana,socioeconomic territorial index,66.5
+2022,La Trinitat Vella,socioeconomic territorial index,74.5
+2022,El Bon Pastor,socioeconomic territorial index,86.1
+2022,Sant Andreu,socioeconomic territorial index,110.4
+2022,La Sagrera,socioeconomic territorial index,106.7
+2022,El Congrés I Els Indians,socioeconomic territorial index,107.6
+2022,Navas,socioeconomic territorial index,109.9
+2022,El Camp De L'Arpa Del Clot,socioeconomic territorial index,110.9
+2022,El Clot,socioeconomic territorial index,111.5
+2022,El Parc I La Llacuna Del Poblenou,socioeconomic territorial index,112.4
+2022,La Vila Olímpica Del Poblenou,socioeconomic territorial index,125.8
+2022,El Poblenou,socioeconomic territorial index,115.1
+2022,Diagonal Mar I El Front Marítim Del Poblenou,socioeconomic territorial index,115.8
+2022,El Besós I El Maresme,socioeconomic territorial index,73.6
+2022,Provençals Del Poblenou,socioeconomic territorial index,107.6
+2022,Sant Martí De Provençals,socioeconomic territorial index,103.3
+2022,La Verneda I La Pau,socioeconomic territorial index,96.5
+2023,El Raval,socioeconomic territorial index,79.5
+2023,El Barri Gòtic,socioeconomic territorial index,75.8
+2023,La Barceloneta,socioeconomic territorial index,96.9
+2023,"Sant Pere, Santa Caterina I La Ribera",socioeconomic territorial index,102.4
+2023,El Fort Pienc,socioeconomic territorial index,109.4
+2023,La Sagrada Família,socioeconomic territorial index,111.4
+2023,La Dreta De L'Eixample,socioeconomic territorial index,120.8
+2023,L'Antiga Esquerra De L'Eixample,socioeconomic territorial index,118.0
+2023,La Nova Esquerra De L'Eixample,socioeconomic territorial index,116.4
+2023,Sant Antoni,socioeconomic territorial index,111.1
+2023,El Poble Sec,socioeconomic territorial index,97.8
+2023,La Marina Del Port,socioeconomic territorial index,96.0
+2023,La Font De La Guatlla,socioeconomic territorial index,104.1
+2023,Hostafrancs,socioeconomic territorial index,104.1
+2023,La Bordeta,socioeconomic territorial index,107.4
+2023,Sants-Badal,socioeconomic territorial index,103.3
+2023,Sants,socioeconomic territorial index,106.0
+2023,Les Corts,socioeconomic territorial index,120.9
+2023,La Maternitat I Sant Ramón,socioeconomic territorial index,116.1
+2023,Pedralbes,socioeconomic territorial index,127.6
+2023,Sarrià,socioeconomic territorial index,128.7
+2023,Les Tres Torres,socioeconomic territorial index,133.7
+2023,Sant Gervasi-La Bonanova,socioeconomic territorial index,128.4
+2023,Sant Gervasi-Galvany,socioeconomic territorial index,129.8
+2023,El Putxet I El Farró,socioeconomic territorial index,125.0
+2023,Vallcarca I Els Penitents,socioeconomic territorial index,118.0
+2023,El Coll,socioeconomic territorial index,107.9
+2023,La Salut,socioeconomic territorial index,117.7
+2023,La Vila De Gràcia,socioeconomic territorial index,117.2
+2023,El Camp D'En Grassot I Gràcia Nova,socioeconomic territorial index,116.8
+2023,El Baix Guinardó,socioeconomic territorial index,112.5
+2023,Can Baró,socioeconomic territorial index,107.3
+2023,El Guinardó,socioeconomic territorial index,109.6
+2023,La Font D'En Fargues,socioeconomic territorial index,119.4
+2023,El Carmel,socioeconomic territorial index,92.7
+2023,La Teixonera,socioeconomic territorial index,99.3
+2023,Sant Genís Dels Agudells,socioeconomic territorial index,99.0
+2023,Montbau,socioeconomic territorial index,106.1
+2023,La Vall D'Hebron,socioeconomic territorial index,113.9
+2023,Horta,socioeconomic territorial index,101.3
+2023,Vilapicina I La Torre Llobeta,socioeconomic territorial index,103.8
+2023,Porta,socioeconomic territorial index,89.9
+2023,El Turó De La Peira,socioeconomic territorial index,86.6
+2023,La Guineueta,socioeconomic territorial index,104.7
+2023,Canyelles,socioeconomic territorial index,98.8
+2023,Les Roquetes,socioeconomic territorial index,78.0
+2023,Verdun,socioeconomic territorial index,84.5
+2023,La Prosperitat,socioeconomic territorial index,92.0
+2023,La Trinitat Nova,socioeconomic territorial index,77.5
+2023,Ciutat Meridiana,socioeconomic territorial index,68.3
+2023,La Trinitat Vella,socioeconomic territorial index,75.3
+2023,El Bon Pastor,socioeconomic territorial index,84.6
+2023,Sant Andreu,socioeconomic territorial index,111.8
+2023,La Sagrera,socioeconomic territorial index,106.2
+2023,El Congrés I Els Indians,socioeconomic territorial index,107.4
+2023,Navas,socioeconomic territorial index,109.8
+2023,El Camp De L'Arpa Del Clot,socioeconomic territorial index,110.5
+2023,El Clot,socioeconomic territorial index,111.3
+2023,El Parc I La Llacuna Del Poblenou,socioeconomic territorial index,112.1
+2023,La Vila Olímpica Del Poblenou,socioeconomic territorial index,125.6
+2023,El Poblenou,socioeconomic territorial index,115.2
+2023,Diagonal Mar I El Front Marítim Del Poblenou,socioeconomic territorial index,115.1
+2023,El Besós I El Maresme,socioeconomic territorial index,73.4
+2023,Provençals Del Poblenou,socioeconomic territorial index,107.5
+2023,Sant Martí De Provençals,socioeconomic territorial index,103.3
+2023,La Verneda I La Pau,socioeconomic territorial index,95.8
+2018,El Raval,birth rate (‰),8.89
+2019,El Raval,birth rate (‰),8.4
+2020,El Raval,birth rate (‰),9.89
+2021,El Raval,birth rate (‰),7.9
+2022,El Raval,birth rate (‰),9.77
+2023,El Raval,birth rate (‰),8.12
+2018,El Barri Gòtic,birth rate (‰),6.0
+2019,El Barri Gòtic,birth rate (‰),4.2
+2020,El Barri Gòtic,birth rate (‰),4.53
+2021,El Barri Gòtic,birth rate (‰),3.41
+2022,El Barri Gòtic,birth rate (‰),4.94
+2023,El Barri Gòtic,birth rate (‰),3.88
+2018,La Barceloneta,birth rate (‰),5.62
+2019,La Barceloneta,birth rate (‰),5.15
+2020,La Barceloneta,birth rate (‰),6.03
+2021,La Barceloneta,birth rate (‰),4.86
+2022,La Barceloneta,birth rate (‰),5.7
+2023,La Barceloneta,birth rate (‰),5.98
+2018,"Sant Pere, Santa Caterina I La Ribera",birth rate (‰),5.91
+2019,"Sant Pere, Santa Caterina I La Ribera",birth rate (‰),5.52
+2020,"Sant Pere, Santa Caterina I La Ribera",birth rate (‰),5.32
+2021,"Sant Pere, Santa Caterina I La Ribera",birth rate (‰),6.09
+2022,"Sant Pere, Santa Caterina I La Ribera",birth rate (‰),5.48
+2023,"Sant Pere, Santa Caterina I La Ribera",birth rate (‰),4.87
+2018,El Fort Pienc,birth rate (‰),8.22
+2019,El Fort Pienc,birth rate (‰),6.14
+2020,El Fort Pienc,birth rate (‰),5.48
+2021,El Fort Pienc,birth rate (‰),5.84
+2022,El Fort Pienc,birth rate (‰),5.89
+2023,El Fort Pienc,birth rate (‰),4.64
+2018,La Sagrada Família,birth rate (‰),7.22
+2019,La Sagrada Família,birth rate (‰),7.05
+2020,La Sagrada Família,birth rate (‰),6.28
+2021,La Sagrada Família,birth rate (‰),6.01
+2022,La Sagrada Família,birth rate (‰),6.52
+2023,La Sagrada Família,birth rate (‰),6.13
+2018,La Dreta De L'Eixample,birth rate (‰),7.91
+2019,La Dreta De L'Eixample,birth rate (‰),7.46
+2020,La Dreta De L'Eixample,birth rate (‰),6.0
+2021,La Dreta De L'Eixample,birth rate (‰),7.35
+2022,La Dreta De L'Eixample,birth rate (‰),6.46
+2023,La Dreta De L'Eixample,birth rate (‰),6.09
+2018,L'Antiga Esquerra De L'Eixample,birth rate (‰),7.44
+2019,L'Antiga Esquerra De L'Eixample,birth rate (‰),6.89
+2020,L'Antiga Esquerra De L'Eixample,birth rate (‰),7.24
+2021,L'Antiga Esquerra De L'Eixample,birth rate (‰),6.24
+2022,L'Antiga Esquerra De L'Eixample,birth rate (‰),6.3
+2023,L'Antiga Esquerra De L'Eixample,birth rate (‰),6.5
+2018,La Nova Esquerra De L'Eixample,birth rate (‰),7.42
+2019,La Nova Esquerra De L'Eixample,birth rate (‰),7.13
+2020,La Nova Esquerra De L'Eixample,birth rate (‰),6.63
+2021,La Nova Esquerra De L'Eixample,birth rate (‰),7.17
+2022,La Nova Esquerra De L'Eixample,birth rate (‰),6.73
+2023,La Nova Esquerra De L'Eixample,birth rate (‰),6.42
+2018,Sant Antoni,birth rate (‰),8.78
+2019,Sant Antoni,birth rate (‰),7.61
+2020,Sant Antoni,birth rate (‰),6.8
+2021,Sant Antoni,birth rate (‰),6.59
+2022,Sant Antoni,birth rate (‰),7.34
+2023,Sant Antoni,birth rate (‰),6.47
+2018,El Poble Sec,birth rate (‰),8.4
+2019,El Poble Sec,birth rate (‰),7.05
+2020,El Poble Sec,birth rate (‰),7.46
+2021,El Poble Sec,birth rate (‰),7.2
+2022,El Poble Sec,birth rate (‰),6.53
+2023,El Poble Sec,birth rate (‰),6.24
+2018,La Marina Del Port,birth rate (‰),6.69
+2019,La Marina Del Port,birth rate (‰),7.54
+2020,La Marina Del Port,birth rate (‰),6.67
+2021,La Marina Del Port,birth rate (‰),5.98
+2022,La Marina Del Port,birth rate (‰),6.19
+2023,La Marina Del Port,birth rate (‰),6.39
+2018,La Font De La Guatlla,birth rate (‰),5.71
+2019,La Font De La Guatlla,birth rate (‰),5.7
+2020,La Font De La Guatlla,birth rate (‰),5.93
+2021,La Font De La Guatlla,birth rate (‰),6.45
+2022,La Font De La Guatlla,birth rate (‰),7.19
+2023,La Font De La Guatlla,birth rate (‰),4.28
+2018,Hostafrancs,birth rate (‰),8.23
+2019,Hostafrancs,birth rate (‰),7.28
+2020,Hostafrancs,birth rate (‰),7.42
+2021,Hostafrancs,birth rate (‰),7.2
+2022,Hostafrancs,birth rate (‰),7.62
+2023,Hostafrancs,birth rate (‰),8.56
+2018,La Bordeta,birth rate (‰),7.87
+2019,La Bordeta,birth rate (‰),7.76
+2020,La Bordeta,birth rate (‰),7.17
+2021,La Bordeta,birth rate (‰),6.5
+2022,La Bordeta,birth rate (‰),7.66
+2023,La Bordeta,birth rate (‰),7.62
+2018,Sants-Badal,birth rate (‰),8.3
+2019,Sants-Badal,birth rate (‰),7.63
+2020,Sants-Badal,birth rate (‰),7.14
+2021,Sants-Badal,birth rate (‰),6.33
+2022,Sants-Badal,birth rate (‰),6.47
+2023,Sants-Badal,birth rate (‰),7.63
+2018,Sants,birth rate (‰),8.11
+2019,Sants,birth rate (‰),7.82
+2020,Sants,birth rate (‰),7.18
+2021,Sants,birth rate (‰),6.55
+2022,Sants,birth rate (‰),6.6
+2023,Sants,birth rate (‰),5.68
+2018,Les Corts,birth rate (‰),7.4
+2019,Les Corts,birth rate (‰),6.82
+2020,Les Corts,birth rate (‰),7.03
+2021,Les Corts,birth rate (‰),7.06
+2022,Les Corts,birth rate (‰),6.42
+2023,Les Corts,birth rate (‰),6.1
+2018,La Maternitat I Sant Ramón,birth rate (‰),7.38
+2019,La Maternitat I Sant Ramón,birth rate (‰),6.53
+2020,La Maternitat I Sant Ramón,birth rate (‰),6.84
+2021,La Maternitat I Sant Ramón,birth rate (‰),5.43
+2022,La Maternitat I Sant Ramón,birth rate (‰),6.24
+2023,La Maternitat I Sant Ramón,birth rate (‰),6.57
+2018,Pedralbes,birth rate (‰),6.8
+2019,Pedralbes,birth rate (‰),5.44
+2020,Pedralbes,birth rate (‰),7.57
+2021,Pedralbes,birth rate (‰),7.03
+2022,Pedralbes,birth rate (‰),6.72
+2023,Pedralbes,birth rate (‰),5.51
+2018,Sarrià,birth rate (‰),7.73
+2019,Sarrià,birth rate (‰),6.86
+2020,Sarrià,birth rate (‰),7.54
+2021,Sarrià,birth rate (‰),7.73
+2022,Sarrià,birth rate (‰),7.24
+2023,Sarrià,birth rate (‰),6.88
+2018,Les Tres Torres,birth rate (‰),6.52
+2019,Les Tres Torres,birth rate (‰),7.45
+2020,Les Tres Torres,birth rate (‰),7.09
+2021,Les Tres Torres,birth rate (‰),6.77
+2022,Les Tres Torres,birth rate (‰),6.5
+2023,Les Tres Torres,birth rate (‰),5.86
+2018,Sant Gervasi-La Bonanova,birth rate (‰),6.87
+2019,Sant Gervasi-La Bonanova,birth rate (‰),6.86
+2020,Sant Gervasi-La Bonanova,birth rate (‰),6.5
+2021,Sant Gervasi-La Bonanova,birth rate (‰),6.11
+2022,Sant Gervasi-La Bonanova,birth rate (‰),6.79
+2023,Sant Gervasi-La Bonanova,birth rate (‰),6.82
+2018,Sant Gervasi-Galvany,birth rate (‰),8.18
+2019,Sant Gervasi-Galvany,birth rate (‰),8.27
+2020,Sant Gervasi-Galvany,birth rate (‰),7.95
+2021,Sant Gervasi-Galvany,birth rate (‰),8.58
+2022,Sant Gervasi-Galvany,birth rate (‰),9.52
+2023,Sant Gervasi-Galvany,birth rate (‰),7.22
+2018,El Putxet I El Farró,birth rate (‰),8.35
+2019,El Putxet I El Farró,birth rate (‰),8.54
+2020,El Putxet I El Farró,birth rate (‰),7.9
+2021,El Putxet I El Farró,birth rate (‰),9.15
+2022,El Putxet I El Farró,birth rate (‰),7.52
+2023,El Putxet I El Farró,birth rate (‰),7.47
+2018,Vallcarca I Els Penitents,birth rate (‰),8.16
+2019,Vallcarca I Els Penitents,birth rate (‰),6.25
+2020,Vallcarca I Els Penitents,birth rate (‰),6.67
+2021,Vallcarca I Els Penitents,birth rate (‰),7.81
+2022,Vallcarca I Els Penitents,birth rate (‰),6.32
+2023,Vallcarca I Els Penitents,birth rate (‰),6.81
+2018,El Coll,birth rate (‰),6.67
+2019,El Coll,birth rate (‰),6.53
+2020,El Coll,birth rate (‰),6.7
+2021,El Coll,birth rate (‰),6.06
+2022,El Coll,birth rate (‰),6.1
+2023,El Coll,birth rate (‰),5.46
+2018,La Salut,birth rate (‰),7.87
+2019,La Salut,birth rate (‰),6.4
+2020,La Salut,birth rate (‰),7.84
+2021,La Salut,birth rate (‰),6.85
+2022,La Salut,birth rate (‰),7.47
+2023,La Salut,birth rate (‰),6.76
+2018,La Vila De Gràcia,birth rate (‰),9.96
+2019,La Vila De Gràcia,birth rate (‰),8.62
+2020,La Vila De Gràcia,birth rate (‰),8.9
+2021,La Vila De Gràcia,birth rate (‰),8.26
+2022,La Vila De Gràcia,birth rate (‰),7.46
+2023,La Vila De Gràcia,birth rate (‰),6.35
+2018,El Camp D'En Grassot I Gràcia Nova,birth rate (‰),7.63
+2019,El Camp D'En Grassot I Gràcia Nova,birth rate (‰),7.15
+2020,El Camp D'En Grassot I Gràcia Nova,birth rate (‰),8.8
+2021,El Camp D'En Grassot I Gràcia Nova,birth rate (‰),6.54
+2022,El Camp D'En Grassot I Gràcia Nova,birth rate (‰),6.2
+2023,El Camp D'En Grassot I Gràcia Nova,birth rate (‰),5.6
+2018,El Baix Guinardó,birth rate (‰),7.26
+2019,El Baix Guinardó,birth rate (‰),6.59
+2020,El Baix Guinardó,birth rate (‰),6.79
+2021,El Baix Guinardó,birth rate (‰),6.84
+2022,El Baix Guinardó,birth rate (‰),6.7
+2023,El Baix Guinardó,birth rate (‰),5.46
+2018,Can Baró,birth rate (‰),8.64
+2019,Can Baró,birth rate (‰),7.89
+2020,Can Baró,birth rate (‰),7.04
+2021,Can Baró,birth rate (‰),8.32
+2022,Can Baró,birth rate (‰),6.53
+2023,Can Baró,birth rate (‰),6.92
+2018,El Guinardó,birth rate (‰),7.76
+2019,El Guinardó,birth rate (‰),7.34
+2020,El Guinardó,birth rate (‰),6.31
+2021,El Guinardó,birth rate (‰),7.39
+2022,El Guinardó,birth rate (‰),7.07
+2023,El Guinardó,birth rate (‰),6.41
+2018,La Font D'En Fargues,birth rate (‰),7.25
+2019,La Font D'En Fargues,birth rate (‰),6.77
+2020,La Font D'En Fargues,birth rate (‰),6.44
+2021,La Font D'En Fargues,birth rate (‰),6.78
+2022,La Font D'En Fargues,birth rate (‰),6.1
+2023,La Font D'En Fargues,birth rate (‰),8.46
+2018,El Carmel,birth rate (‰),7.67
+2019,El Carmel,birth rate (‰),6.69
+2020,El Carmel,birth rate (‰),7.22
+2021,El Carmel,birth rate (‰),6.12
+2022,El Carmel,birth rate (‰),7.23
+2023,El Carmel,birth rate (‰),6.39
+2018,La Teixonera,birth rate (‰),7.16
+2019,La Teixonera,birth rate (‰),5.92
+2020,La Teixonera,birth rate (‰),6.94
+2021,La Teixonera,birth rate (‰),7.66
+2022,La Teixonera,birth rate (‰),7.1
+2023,La Teixonera,birth rate (‰),7.63
+2018,Sant Genís Dels Agudells,birth rate (‰),7.1
+2019,Sant Genís Dels Agudells,birth rate (‰),8.18
+2020,Sant Genís Dels Agudells,birth rate (‰),8.55
+2021,Sant Genís Dels Agudells,birth rate (‰),6.1
+2022,Sant Genís Dels Agudells,birth rate (‰),6.78
+2023,Sant Genís Dels Agudells,birth rate (‰),6.44
+2018,Montbau,birth rate (‰),6.83
+2019,Montbau,birth rate (‰),7.32
+2020,Montbau,birth rate (‰),5.91
+2021,Montbau,birth rate (‰),7.12
+2022,Montbau,birth rate (‰),9.01
+2023,Montbau,birth rate (‰),4.57
+2018,La Vall D'Hebron,birth rate (‰),9.85
+2019,La Vall D'Hebron,birth rate (‰),7.83
+2020,La Vall D'Hebron,birth rate (‰),4.78
+2021,La Vall D'Hebron,birth rate (‰),5.61
+2022,La Vall D'Hebron,birth rate (‰),5.99
+2023,La Vall D'Hebron,birth rate (‰),5.41
+2018,Horta,birth rate (‰),7.16
+2019,Horta,birth rate (‰),5.84
+2020,Horta,birth rate (‰),5.71
+2021,Horta,birth rate (‰),7.11
+2022,Horta,birth rate (‰),6.84
+2023,Horta,birth rate (‰),5.74
+2018,Vilapicina I La Torre Llobeta,birth rate (‰),6.26
+2019,Vilapicina I La Torre Llobeta,birth rate (‰),5.52
+2020,Vilapicina I La Torre Llobeta,birth rate (‰),6.31
+2021,Vilapicina I La Torre Llobeta,birth rate (‰),6.45
+2022,Vilapicina I La Torre Llobeta,birth rate (‰),6.35
+2023,Vilapicina I La Torre Llobeta,birth rate (‰),6.36
+2018,Porta,birth rate (‰),7.0
+2019,Porta,birth rate (‰),6.58
+2020,Porta,birth rate (‰),5.96
+2021,Porta,birth rate (‰),5.45
+2022,Porta,birth rate (‰),6.23
+2023,Porta,birth rate (‰),6.89
+2018,El Turó De La Peira,birth rate (‰),9.4
+2019,El Turó De La Peira,birth rate (‰),9.6
+2020,El Turó De La Peira,birth rate (‰),8.92
+2021,El Turó De La Peira,birth rate (‰),8.63
+2022,El Turó De La Peira,birth rate (‰),8.5
+2023,El Turó De La Peira,birth rate (‰),8.55
+2018,La Guineueta,birth rate (‰),5.14
+2019,La Guineueta,birth rate (‰),6.27
+2020,La Guineueta,birth rate (‰),5.03
+2021,La Guineueta,birth rate (‰),5.86
+2022,La Guineueta,birth rate (‰),6.29
+2023,La Guineueta,birth rate (‰),4.74
+2018,Canyelles,birth rate (‰),4.34
+2019,Canyelles,birth rate (‰),4.79
+2020,Canyelles,birth rate (‰),5.15
+2021,Canyelles,birth rate (‰),5.0
+2022,Canyelles,birth rate (‰),4.4
+2023,Canyelles,birth rate (‰),4.98
+2018,Les Roquetes,birth rate (‰),10.34
+2019,Les Roquetes,birth rate (‰),8.19
+2020,Les Roquetes,birth rate (‰),10.02
+2021,Les Roquetes,birth rate (‰),7.52
+2022,Les Roquetes,birth rate (‰),8.72
+2023,Les Roquetes,birth rate (‰),8.83
+2018,Verdun,birth rate (‰),8.54
+2019,Verdun,birth rate (‰),7.43
+2020,Verdun,birth rate (‰),9.43
+2021,Verdun,birth rate (‰),6.63
+2022,Verdun,birth rate (‰),6.08
+2023,Verdun,birth rate (‰),7.39
+2018,La Prosperitat,birth rate (‰),6.51
+2019,La Prosperitat,birth rate (‰),7.11
+2020,La Prosperitat,birth rate (‰),6.39
+2021,La Prosperitat,birth rate (‰),5.87
+2022,La Prosperitat,birth rate (‰),6.77
+2023,La Prosperitat,birth rate (‰),6.25
+2018,La Trinitat Nova,birth rate (‰),8.42
+2019,La Trinitat Nova,birth rate (‰),8.21
+2020,La Trinitat Nova,birth rate (‰),6.92
+2021,La Trinitat Nova,birth rate (‰),8.23
+2022,La Trinitat Nova,birth rate (‰),7.75
+2023,La Trinitat Nova,birth rate (‰),9.5
+2018,Ciutat Meridiana,birth rate (‰),9.17
+2019,Ciutat Meridiana,birth rate (‰),12.4
+2020,Ciutat Meridiana,birth rate (‰),10.84
+2021,Ciutat Meridiana,birth rate (‰),7.77
+2022,Ciutat Meridiana,birth rate (‰),7.18
+2023,Ciutat Meridiana,birth rate (‰),9.59
+2018,La Trinitat Vella,birth rate (‰),12.08
+2019,La Trinitat Vella,birth rate (‰),9.9
+2020,La Trinitat Vella,birth rate (‰),11.0
+2021,La Trinitat Vella,birth rate (‰),9.35
+2022,La Trinitat Vella,birth rate (‰),12.14
+2023,La Trinitat Vella,birth rate (‰),9.25
+2018,El Bon Pastor,birth rate (‰),9.21
+2019,El Bon Pastor,birth rate (‰),6.71
+2020,El Bon Pastor,birth rate (‰),8.77
+2021,El Bon Pastor,birth rate (‰),5.43
+2022,El Bon Pastor,birth rate (‰),7.42
+2023,El Bon Pastor,birth rate (‰),7.05
+2018,Sant Andreu,birth rate (‰),8.0
+2019,Sant Andreu,birth rate (‰),6.88
+2020,Sant Andreu,birth rate (‰),7.13
+2021,Sant Andreu,birth rate (‰),6.17
+2022,Sant Andreu,birth rate (‰),6.8
+2023,Sant Andreu,birth rate (‰),6.36
+2018,La Sagrera,birth rate (‰),6.02
+2019,La Sagrera,birth rate (‰),7.29
+2020,La Sagrera,birth rate (‰),6.33
+2021,La Sagrera,birth rate (‰),5.38
+2022,La Sagrera,birth rate (‰),6.46
+2023,La Sagrera,birth rate (‰),5.62
+2018,El Congrés I Els Indians,birth rate (‰),6.07
+2019,El Congrés I Els Indians,birth rate (‰),6.89
+2020,El Congrés I Els Indians,birth rate (‰),7.22
+2021,El Congrés I Els Indians,birth rate (‰),6.45
+2022,El Congrés I Els Indians,birth rate (‰),7.69
+2023,El Congrés I Els Indians,birth rate (‰),5.97
+2018,Navas,birth rate (‰),6.39
+2019,Navas,birth rate (‰),7.64
+2020,Navas,birth rate (‰),7.12
+2021,Navas,birth rate (‰),6.78
+2022,Navas,birth rate (‰),6.41
+2023,Navas,birth rate (‰),5.46
+2018,El Camp De L'Arpa Del Clot,birth rate (‰),7.84
+2019,El Camp De L'Arpa Del Clot,birth rate (‰),5.84
+2020,El Camp De L'Arpa Del Clot,birth rate (‰),6.53
+2021,El Camp De L'Arpa Del Clot,birth rate (‰),7.09
+2022,El Camp De L'Arpa Del Clot,birth rate (‰),6.55
+2023,El Camp De L'Arpa Del Clot,birth rate (‰),6.56
+2018,El Clot,birth rate (‰),6.7
+2019,El Clot,birth rate (‰),6.23
+2020,El Clot,birth rate (‰),5.63
+2021,El Clot,birth rate (‰),5.92
+2022,El Clot,birth rate (‰),5.68
+2023,El Clot,birth rate (‰),6.2
+2018,El Parc I La Llacuna Del Poblenou,birth rate (‰),9.97
+2019,El Parc I La Llacuna Del Poblenou,birth rate (‰),7.6
+2020,El Parc I La Llacuna Del Poblenou,birth rate (‰),8.51
+2021,El Parc I La Llacuna Del Poblenou,birth rate (‰),7.35
+2022,El Parc I La Llacuna Del Poblenou,birth rate (‰),6.29
+2023,El Parc I La Llacuna Del Poblenou,birth rate (‰),6.1
+2018,La Vila Olímpica Del Poblenou,birth rate (‰),6.94
+2019,La Vila Olímpica Del Poblenou,birth rate (‰),6.99
+2020,La Vila Olímpica Del Poblenou,birth rate (‰),6.2
+2021,La Vila Olímpica Del Poblenou,birth rate (‰),6.25
+2022,La Vila Olímpica Del Poblenou,birth rate (‰),5.58
+2023,La Vila Olímpica Del Poblenou,birth rate (‰),6.09
+2018,El Poblenou,birth rate (‰),8.39
+2019,El Poblenou,birth rate (‰),7.35
+2020,El Poblenou,birth rate (‰),7.56
+2021,El Poblenou,birth rate (‰),7.33
+2022,El Poblenou,birth rate (‰),7.18
+2023,El Poblenou,birth rate (‰),6.37
+2018,Diagonal Mar I El Front Marítim Del Poblenou,birth rate (‰),11.41
+2019,Diagonal Mar I El Front Marítim Del Poblenou,birth rate (‰),11.57
+2020,Diagonal Mar I El Front Marítim Del Poblenou,birth rate (‰),8.79
+2021,Diagonal Mar I El Front Marítim Del Poblenou,birth rate (‰),7.98
+2022,Diagonal Mar I El Front Marítim Del Poblenou,birth rate (‰),7.74
+2023,Diagonal Mar I El Front Marítim Del Poblenou,birth rate (‰),6.27
+2018,El Besós I El Maresme,birth rate (‰),8.88
+2019,El Besós I El Maresme,birth rate (‰),8.14
+2020,El Besós I El Maresme,birth rate (‰),7.13
+2021,El Besós I El Maresme,birth rate (‰),7.08
+2022,El Besós I El Maresme,birth rate (‰),8.6
+2023,El Besós I El Maresme,birth rate (‰),6.47
+2018,Provençals Del Poblenou,birth rate (‰),9.6
+2019,Provençals Del Poblenou,birth rate (‰),8.95
+2020,Provençals Del Poblenou,birth rate (‰),7.74
+2021,Provençals Del Poblenou,birth rate (‰),7.71
+2022,Provençals Del Poblenou,birth rate (‰),7.07
+2023,Provençals Del Poblenou,birth rate (‰),6.4
+2018,Sant Martí De Provençals,birth rate (‰),5.78
+2019,Sant Martí De Provençals,birth rate (‰),6.64
+2020,Sant Martí De Provençals,birth rate (‰),5.71
+2021,Sant Martí De Provençals,birth rate (‰),5.74
+2022,Sant Martí De Provençals,birth rate (‰),6.17
+2023,Sant Martí De Provençals,birth rate (‰),5.47
+2018,La Verneda I La Pau,birth rate (‰),6.27
+2019,La Verneda I La Pau,birth rate (‰),5.81
+2020,La Verneda I La Pau,birth rate (‰),6.19
+2021,La Verneda I La Pau,birth rate (‰),5.49
+2022,La Verneda I La Pau,birth rate (‰),5.96
+2023,La Verneda I La Pau,birth rate (‰),5.09
+2018,El Raval,registered population,47.514
+2019,El Raval,registered population,48.21
+2020,El Raval,registered population,48.18
+2021,El Raval,registered population,48.688
+2022,El Raval,registered population,46.52
+2023,El Raval,registered population,45.671
+2018,El Barri Gòtic,registered population,17.035
+2019,El Barri Gòtic,registered population,19.18
+2020,El Barri Gòtic,registered population,21.715
+2021,El Barri Gòtic,registered population,22.85
+2022,El Barri Gòtic,registered population,22.748
+2023,El Barri Gòtic,registered population,24.46
+2018,La Barceloneta,registered population,14.893
+2019,La Barceloneta,registered population,15.173
+2020,La Barceloneta,registered population,15.112
+2021,La Barceloneta,registered population,15.125
+2022,La Barceloneta,registered population,14.342
+2023,La Barceloneta,registered population,14.274
+2018,"Sant Pere, Santa Caterina I La Ribera",registered population,22.605
+2019,"Sant Pere, Santa Caterina I La Ribera",registered population,23.17
+2020,"Sant Pere, Santa Caterina I La Ribera",registered population,23.241
+2021,"Sant Pere, Santa Caterina I La Ribera",registered population,23.009
+2022,"Sant Pere, Santa Caterina I La Ribera",registered population,22.418
+2023,"Sant Pere, Santa Caterina I La Ribera",registered population,22.041
+2018,El Fort Pienc,registered population,32.17
+2019,El Fort Pienc,registered population,32.738
+2020,El Fort Pienc,registered population,33.473
+2021,El Fort Pienc,registered population,33.445
+2022,El Fort Pienc,registered population,33.445
+2023,El Fort Pienc,registered population,34.403
+2018,La Sagrada Família,registered population,51.661
+2019,La Sagrada Família,registered population,51.917
+2020,La Sagrada Família,registered population,52.252
+2021,La Sagrada Família,registered population,52.164
+2022,La Sagrada Família,registered population,51.402
+2023,La Sagrada Família,registered population,51.712
+2018,La Dreta De L'Eixample,registered population,43.853
+2019,La Dreta De L'Eixample,registered population,44.189
+2020,La Dreta De L'Eixample,registered population,44.298
+2021,La Dreta De L'Eixample,registered population,44.088
+2022,La Dreta De L'Eixample,registered population,44.156
+2023,La Dreta De L'Eixample,registered population,44.105
+2018,L'Antiga Esquerra De L'Eixample,registered population,42.534
+2019,L'Antiga Esquerra De L'Eixample,registered population,43.039
+2020,L'Antiga Esquerra De L'Eixample,registered population,43.143
+2021,L'Antiga Esquerra De L'Eixample,registered population,43.046
+2022,L'Antiga Esquerra De L'Eixample,registered population,42.365
+2023,L'Antiga Esquerra De L'Eixample,registered population,42.751
+2018,La Nova Esquerra De L'Eixample,registered population,58.265
+2019,La Nova Esquerra De L'Eixample,registered population,58.668
+2020,La Nova Esquerra De L'Eixample,registered population,58.648
+2021,La Nova Esquerra De L'Eixample,registered population,57.906
+2022,La Nova Esquerra De L'Eixample,registered population,57.314
+2023,La Nova Esquerra De L'Eixample,registered population,57.584
+2018,Sant Antoni,registered population,38.356
+2019,Sant Antoni,registered population,38.622
+2020,Sant Antoni,registered population,38.958
+2021,Sant Antoni,registered population,38.7
+2022,Sant Antoni,registered population,38.175
+2023,Sant Antoni,registered population,38.269
+2018,El Poble Sec,registered population,39.801
+2019,El Poble Sec,registered population,40.44
+2020,El Poble Sec,registered population,40.188
+2021,El Poble Sec,registered population,40.204
+2022,El Poble Sec,registered population,39.143
+2023,El Poble Sec,registered population,38.778
+2018,La Marina Del Port,registered population,30.751
+2019,La Marina Del Port,registered population,31.087
+2020,La Marina Del Port,registered population,31.352
+2021,La Marina Del Port,registered population,31.092
+2022,La Marina Del Port,registered population,30.428
+2023,La Marina Del Port,registered population,30.437
+2018,La Font De La Guatlla,registered population,10.307
+2019,La Font De La Guatlla,registered population,10.373
+2020,La Font De La Guatlla,registered population,10.377
+2021,La Font De La Guatlla,registered population,10.239
+2022,La Font De La Guatlla,registered population,10.359
+2023,La Font De La Guatlla,registered population,10.499
+2018,Hostafrancs,registered population,15.969
+2019,Hostafrancs,registered population,16.155
+2020,Hostafrancs,registered population,16.203
+2021,Hostafrancs,registered population,16.102
+2022,Hostafrancs,registered population,15.859
+2023,Hostafrancs,registered population,15.969
+2018,La Bordeta,registered population,18.833
+2019,La Bordeta,registered population,19.443
+2020,La Bordeta,registered population,19.567
+2021,La Bordeta,registered population,19.451
+2022,La Bordeta,registered population,19.227
+2023,La Bordeta,registered population,19.728
+2018,Sants-Badal,registered population,24.018
+2019,Sants-Badal,registered population,24.474
+2020,Sants-Badal,registered population,24.938
+2021,Sants-Badal,registered population,24.903
+2022,Sants-Badal,registered population,24.208
+2023,Sants-Badal,registered population,24.366
+2018,Sants,registered population,41.37
+2019,Sants,registered population,42.31
+2020,Sants,registered population,43.763
+2021,Sants,registered population,43.679
+2022,Sants,registered population,43.029
+2023,Sants,registered population,44.508
+2018,Les Corts,registered population,46.152
+2019,Les Corts,registered population,46.599
+2020,Les Corts,registered population,46.731
+2021,Les Corts,registered population,45.943
+2022,Les Corts,registered population,45.66
+2023,Les Corts,registered population,45.965
+2018,La Maternitat I Sant Ramón,registered population,23.984
+2019,La Maternitat I Sant Ramón,registered population,23.992
+2020,La Maternitat I Sant Ramón,registered population,23.968
+2021,La Maternitat I Sant Ramón,registered population,23.825
+2022,La Maternitat I Sant Ramón,registered population,23.684
+2023,La Maternitat I Sant Ramón,registered population,24.059
+2018,Pedralbes,registered population,12.046
+2019,Pedralbes,registered population,12.0
+2020,Pedralbes,registered population,11.936
+2021,Pedralbes,registered population,11.808
+2022,Pedralbes,registered population,11.73
+2023,Pedralbes,registered population,12.13
+2018,Sarrià,registered population,25.116
+2019,Sarrià,registered population,25.137
+2020,Sarrià,registered population,25.242
+2021,Sarrià,registered population,24.769
+2022,Sarrià,registered population,24.632
+2023,Sarrià,registered population,24.858
+2018,Les Tres Torres,registered population,16.713
+2019,Les Tres Torres,registered population,16.695
+2020,Les Tres Torres,registered population,16.644
+2021,Les Tres Torres,registered population,16.356
+2022,Les Tres Torres,registered population,16.108
+2023,Les Tres Torres,registered population,16.276
+2018,Sant Gervasi-La Bonanova,registered population,25.889
+2019,Sant Gervasi-La Bonanova,registered population,26.108
+2020,Sant Gervasi-La Bonanova,registered population,26.245
+2021,Sant Gervasi-La Bonanova,registered population,25.984
+2022,Sant Gervasi-La Bonanova,registered population,25.692
+2023,Sant Gervasi-La Bonanova,registered population,26.135
+2018,Sant Gervasi-Galvany,registered population,47.819
+2019,Sant Gervasi-Galvany,registered population,47.993
+2020,Sant Gervasi-Galvany,registered population,47.976
+2021,Sant Gervasi-Galvany,registered population,47.346
+2022,Sant Gervasi-Galvany,registered population,47.181
+2023,Sant Gervasi-Galvany,registered population,47.674
+2018,El Putxet I El Farró,registered population,29.59
+2019,El Putxet I El Farró,registered population,29.786
+2020,El Putxet I El Farró,registered population,30.34
+2021,El Putxet I El Farró,registered population,29.986
+2022,El Putxet I El Farró,registered population,29.783
+2023,El Putxet I El Farró,registered population,30.03
+2018,Vallcarca I Els Penitents,registered population,15.985
+2019,Vallcarca I Els Penitents,registered population,16.109
+2020,Vallcarca I Els Penitents,registered population,16.348
+2021,Vallcarca I Els Penitents,registered population,16.325
+2022,Vallcarca I Els Penitents,registered population,16.082
+2023,Vallcarca I Els Penitents,registered population,16.33
+2018,El Coll,registered population,7.46
+2019,El Coll,registered population,7.518
+2020,El Coll,registered population,7.617
+2021,El Coll,registered population,7.688
+2022,El Coll,registered population,7.611
+2023,El Coll,registered population,7.74
+2018,La Salut,registered population,13.26
+2019,La Salut,registered population,13.431
+2020,La Salut,registered population,13.478
+2021,La Salut,registered population,13.455
+2022,La Salut,registered population,13.337
+2023,La Salut,registered population,13.491
+2018,La Vila De Gràcia,registered population,50.421
+2019,La Vila De Gràcia,registered population,50.803
+2020,La Vila De Gràcia,registered population,50.926
+2021,La Vila De Gràcia,registered population,50.456
+2022,La Vila De Gràcia,registered population,49.852
+2023,La Vila De Gràcia,registered population,50.048
+2018,El Camp D'En Grassot I Gràcia Nova,registered population,34.663
+2019,El Camp D'En Grassot I Gràcia Nova,registered population,35.199
+2020,El Camp D'En Grassot I Gràcia Nova,registered population,35.483
+2021,El Camp D'En Grassot I Gràcia Nova,registered population,35.352
+2022,El Camp D'En Grassot I Gràcia Nova,registered population,35.033
+2023,El Camp D'En Grassot I Gràcia Nova,registered population,35.319
+2018,El Baix Guinardó,registered population,25.793
+2019,El Baix Guinardó,registered population,25.99
+2020,El Baix Guinardó,registered population,26.18
+2021,El Baix Guinardó,registered population,25.842
+2022,El Baix Guinardó,registered population,25.591
+2023,El Baix Guinardó,registered population,25.719
+2018,Can Baró,registered population,9.071
+2019,Can Baró,registered population,9.247
+2020,Can Baró,registered population,9.331
+2021,Can Baró,registered population,9.32
+2022,Can Baró,registered population,9.271
+2023,Can Baró,registered population,9.421
+2018,El Guinardó,registered population,36.89
+2019,El Guinardó,registered population,37.216
+2020,El Guinardó,registered population,37.584
+2021,El Guinardó,registered population,37.325
+2022,El Guinardó,registered population,36.994
+2023,El Guinardó,registered population,37.575
+2018,La Font D'En Fargues,registered population,9.446
+2019,La Font D'En Fargues,registered population,9.506
+2020,La Font D'En Fargues,registered population,9.544
+2021,La Font D'En Fargues,registered population,9.505
+2022,La Font D'En Fargues,registered population,9.527
+2023,La Font D'En Fargues,registered population,9.709
+2018,El Carmel,registered population,31.832
+2019,El Carmel,registered population,32.175
+2020,El Carmel,registered population,32.512
+2021,El Carmel,registered population,32.724
+2022,El Carmel,registered population,32.119
+2023,El Carmel,registered population,32.512
+2018,La Teixonera,registered population,11.65
+2019,La Teixonera,registered population,11.789
+2020,La Teixonera,registered population,11.927
+2021,La Teixonera,registered population,12.044
+2022,La Teixonera,registered population,11.918
+2023,La Teixonera,registered population,12.087
+2018,Sant Genís Dels Agudells,registered population,7.011
+2019,Sant Genís Dels Agudells,registered population,7.246
+2020,Sant Genís Dels Agudells,registered population,7.39
+2021,Sant Genís Dels Agudells,registered population,7.385
+2022,Sant Genís Dels Agudells,registered population,7.262
+2023,Sant Genís Dels Agudells,registered population,7.385
+2018,Montbau,registered population,5.099
+2019,Montbau,registered population,5.126
+2020,Montbau,registered population,5.172
+2021,Montbau,registered population,5.114
+2022,Montbau,registered population,5.014
+2023,Montbau,registered population,5.174
+2018,La Vall D'Hebron,registered population,5.737
+2019,La Vall D'Hebron,registered population,5.803
+2020,La Vall D'Hebron,registered population,5.886
+2021,La Vall D'Hebron,registered population,5.932
+2022,La Vall D'Hebron,registered population,5.869
+2023,La Vall D'Hebron,registered population,5.874
+2018,Horta,registered population,26.867
+2019,Horta,registered population,27.482
+2020,Horta,registered population,28.363
+2021,Horta,registered population,28.055
+2022,Horta,registered population,27.875
+2023,Horta,registered population,29.395
+2018,Vilapicina I La Torre Llobeta,registered population,25.675
+2019,Vilapicina I La Torre Llobeta,registered population,25.895
+2020,Vilapicina I La Torre Llobeta,registered population,26.083
+2021,Vilapicina I La Torre Llobeta,registered population,25.875
+2022,Vilapicina I La Torre Llobeta,registered population,25.667
+2023,Vilapicina I La Torre Llobeta,registered population,25.919
+2018,Porta,registered population,25.568
+2019,Porta,registered population,26.557
+2020,Porta,registered population,27.813
+2021,Porta,registered population,27.796
+2022,Porta,registered population,27.397
+2023,Porta,registered population,28.978
+2018,El Turó De La Peira,registered population,15.575
+2019,El Turó De La Peira,registered population,15.783
+2020,El Turó De La Peira,registered population,16.229
+2021,El Turó De La Peira,registered population,16.186
+2022,El Turó De La Peira,registered population,16.025
+2023,El Turó De La Peira,registered population,16.295
+2018,La Guineueta,registered population,15.293
+2019,La Guineueta,registered population,15.398
+2020,La Guineueta,registered population,15.42
+2021,La Guineueta,registered population,15.267
+2022,La Guineueta,registered population,15.056
+2023,La Guineueta,registered population,15.265
+2018,Canyelles,registered population,6.885
+2019,Canyelles,registered population,6.884
+2020,Canyelles,registered population,6.869
+2021,Canyelles,registered population,6.813
+2022,Canyelles,registered population,6.787
+2023,Canyelles,registered population,6.786
+2018,Les Roquetes,registered population,15.764
+2019,Les Roquetes,registered population,16.229
+2020,Les Roquetes,registered population,16.394
+2021,Les Roquetes,registered population,16.563
+2022,Les Roquetes,registered population,16.156
+2023,Les Roquetes,registered population,16.523
+2018,Verdun,registered population,12.445
+2019,Verdun,registered population,12.578
+2020,Verdun,registered population,12.798
+2021,Verdun,registered population,12.865
+2022,Verdun,registered population,12.558
+2023,Verdun,registered population,12.774
+2018,La Prosperitat,registered population,26.572
+2019,La Prosperitat,registered population,26.855
+2020,La Prosperitat,registered population,27.026
+2021,La Prosperitat,registered population,26.868
+2022,La Prosperitat,registered population,26.346
+2023,La Prosperitat,registered population,26.664
+2018,La Trinitat Nova,registered population,7.365
+2019,La Trinitat Nova,registered population,7.62
+2020,La Trinitat Nova,registered population,7.669
+2021,La Trinitat Nova,registered population,7.628
+2022,La Trinitat Nova,registered population,7.421
+2023,La Trinitat Nova,registered population,7.624
+2018,Ciutat Meridiana,registered population,10.622
+2019,Ciutat Meridiana,registered population,10.864
+2020,Ciutat Meridiana,registered population,11.091
+2021,Ciutat Meridiana,registered population,11.152
+2022,Ciutat Meridiana,registered population,10.808
+2023,Ciutat Meridiana,registered population,10.857
+2018,La Trinitat Vella,registered population,10.071
+2019,La Trinitat Vella,registered population,10.337
+2020,La Trinitat Vella,registered population,10.487
+2021,La Trinitat Vella,registered population,10.513
+2022,La Trinitat Vella,registered population,10.358
+2023,La Trinitat Vella,registered population,10.286
+2018,El Bon Pastor,registered population,12.74
+2019,El Bon Pastor,registered population,13.126
+2020,El Bon Pastor,registered population,13.652
+2021,El Bon Pastor,registered population,13.73
+2022,El Bon Pastor,registered population,13.553
+2023,El Bon Pastor,registered population,14.434
+2018,Sant Andreu,registered population,57.662
+2019,Sant Andreu,registered population,57.961
+2020,Sant Andreu,registered population,58.508
+2021,Sant Andreu,registered population,58.225
+2022,Sant Andreu,registered population,57.605
+2023,Sant Andreu,registered population,57.902
+2018,La Sagrera,registered population,29.29
+2019,La Sagrera,registered population,29.489
+2020,La Sagrera,registered population,29.608
+2021,La Sagrera,registered population,29.568
+2022,La Sagrera,registered population,29.441
+2023,La Sagrera,registered population,29.908
+2018,El Congrés I Els Indians,registered population,14.196
+2019,El Congrés I Els Indians,registered population,14.557
+2020,El Congrés I Els Indians,registered population,14.726
+2021,El Congrés I Els Indians,registered population,14.549
+2022,El Congrés I Els Indians,registered population,14.319
+2023,El Congrés I Els Indians,registered population,14.623
+2018,Navas,registered population,22.159
+2019,Navas,registered population,22.279
+2020,Navas,registered population,22.457
+2021,Navas,registered population,22.299
+2022,Navas,registered population,21.947
+2023,Navas,registered population,22.064
+2018,El Camp De L'Arpa Del Clot,registered population,38.327
+2019,El Camp De L'Arpa Del Clot,registered population,38.912
+2020,El Camp De L'Arpa Del Clot,registered population,39.136
+2021,El Camp De L'Arpa Del Clot,registered population,38.838
+2022,El Camp De L'Arpa Del Clot,registered population,38.207
+2023,El Camp De L'Arpa Del Clot,registered population,38.343
+2018,El Clot,registered population,27.05
+2019,El Clot,registered population,27.183
+2020,El Clot,registered population,27.082
+2021,El Clot,registered population,26.759
+2022,El Clot,registered population,26.38
+2023,El Clot,registered population,26.47
+2018,El Parc I La Llacuna Del Poblenou,registered population,15.425
+2019,El Parc I La Llacuna Del Poblenou,registered population,15.713
+2020,El Parc I La Llacuna Del Poblenou,registered population,15.943
+2021,El Parc I La Llacuna Del Poblenou,registered population,15.914
+2022,El Parc I La Llacuna Del Poblenou,registered population,15.961
+2023,El Parc I La Llacuna Del Poblenou,registered population,16.413
+2018,La Vila Olímpica Del Poblenou,registered population,9.312
+2019,La Vila Olímpica Del Poblenou,registered population,9.348
+2020,La Vila Olímpica Del Poblenou,registered population,9.385
+2021,La Vila Olímpica Del Poblenou,registered population,9.395
+2022,La Vila Olímpica Del Poblenou,registered population,9.376
+2023,La Vila Olímpica Del Poblenou,registered population,9.338
+2018,El Poblenou,registered population,33.986
+2019,El Poblenou,registered population,34.17
+2020,El Poblenou,registered population,34.436
+2021,El Poblenou,registered population,34.411
+2022,El Poblenou,registered population,34.103
+2023,El Poblenou,registered population,34.151
+2018,Diagonal Mar I El Front Marítim Del Poblenou,registered population,13.644
+2019,Diagonal Mar I El Front Marítim Del Poblenou,registered population,13.625
+2020,Diagonal Mar I El Front Marítim Del Poblenou,registered population,13.526
+2021,Diagonal Mar I El Front Marítim Del Poblenou,registered population,13.536
+2022,Diagonal Mar I El Front Marítim Del Poblenou,registered population,13.391
+2023,Diagonal Mar I El Front Marítim Del Poblenou,registered population,13.453
+2018,El Besós I El Maresme,registered population,23.721
+2019,El Besós I El Maresme,registered population,24.847
+2020,El Besós I El Maresme,registered population,25.705
+2021,El Besós I El Maresme,registered population,26.116
+2022,El Besós I El Maresme,registered population,26.349
+2023,El Besós I El Maresme,registered population,27.892
+2018,Provençals Del Poblenou,registered population,20.628
+2019,Provençals Del Poblenou,registered population,21.116
+2020,Provençals Del Poblenou,registered population,21.319
+2021,Provençals Del Poblenou,registered population,21.185
+2022,Provençals Del Poblenou,registered population,21.092
+2023,Provençals Del Poblenou,registered population,21.273
+2018,Sant Martí De Provençals,registered population,26.092
+2019,Sant Martí De Provençals,registered population,26.168
+2020,Sant Martí De Provençals,registered population,26.168
+2021,Sant Martí De Provençals,registered population,26.229
+2022,Sant Martí De Provençals,registered population,25.852
+2023,Sant Martí De Provençals,registered population,26.169
+2018,La Verneda I La Pau,registered population,28.814
+2019,La Verneda I La Pau,registered population,28.883
+2020,La Verneda I La Pau,registered population,28.878
+2021,La Verneda I La Pau,registered population,28.798
+2022,La Verneda I La Pau,registered population,28.754
+2023,La Verneda I La Pau,registered population,29.25
+2018,El Raval,first_births,170.0
+2018,El Barri Gòtic,first_births,51.0
+2018,La Barceloneta,first_births,42.0
+2018,"Sant Pere, Santa Caterina I La Ribera",first_births,59.0
+2018,El Fort Pienc,first_births,147.0
+2018,La Sagrada Família,first_births,196.0
+2018,La Dreta De L'Eixample,first_births,202.0
+2018,L'Antiga Esquerra De L'Eixample,first_births,189.0
+2018,La Nova Esquerra De L'Eixample,first_births,228.0
+2018,Sant Antoni,first_births,180.0
+2018,El Poble Sec,first_births,159.0
+2018,La Marina Del Port,first_births,86.0
+2018,La Font De La Guatlla,first_births,30.0
+2018,Hostafrancs,first_births,70.0
+2018,La Bordeta,first_births,76.0
+2018,Sants-Badal,first_births,102.0
+2018,Sants,first_births,163.0
+2018,Les Corts,first_births,176.0
+2018,La Maternitat I Sant Ramón,first_births,86.0
+2018,Pedralbes,first_births,37.0
+2018,Sarrià,first_births,79.0
+2018,Les Tres Torres,first_births,43.0
+2018,Sant Gervasi-La Bonanova,first_births,90.0
+2018,Sant Gervasi-Galvany,first_births,180.0
+2018,El Putxet I El Farró,first_births,119.0
+2018,Vallcarca I Els Penitents,first_births,74.0
+2018,El Coll,first_births,29.0
+2018,La Salut,first_births,57.0
+2018,La Vila De Gràcia,first_births,274.0
+2018,El Camp D'En Grassot I Gràcia Nova,first_births,133.0
+2018,El Baix Guinardó,first_births,94.0
+2018,Can Baró,first_births,44.0
+2018,El Guinardó,first_births,132.0
+2018,La Font D'En Fargues,first_births,39.0
+2018,El Carmel,first_births,105.0
+2018,La Teixonera,first_births,37.0
+2018,Sant Genís Dels Agudells,first_births,21.0
+2018,Montbau,first_births,24.0
+2018,La Vall D'Hebron,first_births,31.0
+2018,Horta,first_births,96.0
+2018,Vilapicina I La Torre Llobeta,first_births,77.0
+2018,Porta,first_births,87.0
+2018,El Turó De La Peira,first_births,59.0
+2018,La Guineueta,first_births,40.0
+2018,Canyelles,first_births,14.0
+2018,Les Roquetes,first_births,65.0
+2018,Verdun,first_births,53.0
+2018,La Prosperitat,first_births,87.0
+2018,La Trinitat Nova,first_births,27.0
+2018,Ciutat Meridiana,first_births,31.0
+2018,La Trinitat Vella,first_births,52.0
+2018,El Bon Pastor,first_births,52.0
+2018,Sant Andreu,first_births,255.0
+2018,La Sagrera,first_births,85.0
+2018,El Congrés I Els Indians,first_births,47.0
+2018,Navas,first_births,71.0
+2018,El Camp De L'Arpa Del Clot,first_births,146.0
+2018,El Clot,first_births,90.0
+2018,El Parc I La Llacuna Del Poblenou,first_births,79.0
+2018,La Vila Olímpica Del Poblenou,first_births,32.0
+2018,El Poblenou,first_births,139.0
+2018,Diagonal Mar I El Front Marítim Del Poblenou,first_births,76.0
+2018,El Besós I El Maresme,first_births,72.0
+2018,Provençals Del Poblenou,first_births,104.0
+2018,Sant Martí De Provençals,first_births,63.0
+2018,La Verneda I La Pau,first_births,84.0
+2019,El Raval,first_births,147.0
+2019,El Barri Gòtic,first_births,49.0
+2019,La Barceloneta,first_births,44.0
+2019,"Sant Pere, Santa Caterina I La Ribera",first_births,65.0
+2019,El Fort Pienc,first_births,109.0
+2019,La Sagrada Família,first_births,210.0
+2019,La Dreta De L'Eixample,first_births,193.0
+2019,L'Antiga Esquerra De L'Eixample,first_births,163.0
+2019,La Nova Esquerra De L'Eixample,first_births,233.0
+2019,Sant Antoni,first_births,166.0
+2019,El Poble Sec,first_births,133.0
+2019,La Marina Del Port,first_births,109.0
+2019,La Font De La Guatlla,first_births,35.0
+2019,Hostafrancs,first_births,67.0
+2019,La Bordeta,first_births,78.0
+2019,Sants-Badal,first_births,100.0
+2019,Sants,first_births,175.0
+2019,Les Corts,first_births,165.0
+2019,La Maternitat I Sant Ramón,first_births,88.0
+2019,Pedralbes,first_births,28.0
+2019,Sarrià,first_births,74.0
+2019,Les Tres Torres,first_births,53.0
+2019,Sant Gervasi-La Bonanova,first_births,74.0
+2019,Sant Gervasi-Galvany,first_births,189.0
+2019,El Putxet I El Farró,first_births,133.0
+2019,Vallcarca I Els Penitents,first_births,53.0
+2019,El Coll,first_births,31.0
+2019,La Salut,first_births,38.0
+2019,La Vila De Gràcia,first_births,261.0
+2019,El Camp D'En Grassot I Gràcia Nova,first_births,142.0
+2019,El Baix Guinardó,first_births,103.0
+2019,Can Baró,first_births,36.0
+2019,El Guinardó,first_births,134.0
+2019,La Font D'En Fargues,first_births,34.0
+2019,El Carmel,first_births,97.0
+2019,La Teixonera,first_births,29.0
+2019,Sant Genís Dels Agudells,first_births,30.0
+2019,Montbau,first_births,22.0
+2019,La Vall D'Hebron,first_births,23.0
+2019,Horta,first_births,89.0
+2019,Vilapicina I La Torre Llobeta,first_births,77.0
+2019,Porta,first_births,88.0
+2019,El Turó De La Peira,first_births,58.0
+2019,La Guineueta,first_births,48.0
+2019,Canyelles,first_births,20.0
+2019,Les Roquetes,first_births,59.0
+2019,Verdun,first_births,41.0
+2019,La Prosperitat,first_births,90.0
+2019,La Trinitat Nova,first_births,23.0
+2019,Ciutat Meridiana,first_births,49.0
+2019,La Trinitat Vella,first_births,39.0
+2019,El Bon Pastor,first_births,34.0
+2019,Sant Andreu,first_births,218.0
+2019,La Sagrera,first_births,107.0
+2019,El Congrés I Els Indians,first_births,55.0
+2019,Navas,first_births,95.0
+2019,El Camp De L'Arpa Del Clot,first_births,128.0
+2019,El Clot,first_births,86.0
+2019,El Parc I La Llacuna Del Poblenou,first_births,68.0
+2019,La Vila Olímpica Del Poblenou,first_births,35.0
+2019,El Poblenou,first_births,139.0
+2019,Diagonal Mar I El Front Marítim Del Poblenou,first_births,79.0
+2019,El Besós I El Maresme,first_births,68.0
+2019,Provençals Del Poblenou,first_births,92.0
+2019,Sant Martí De Provençals,first_births,85.0
+2019,La Verneda I La Pau,first_births,73.0
+2020,El Raval,first_births,153.0
+2020,El Barri Gòtic,first_births,41.0
+2020,La Barceloneta,first_births,47.0
+2020,"Sant Pere, Santa Caterina I La Ribera",first_births,55.0
+2020,El Fort Pienc,first_births,90.0
+2020,La Sagrada Família,first_births,172.0
+2020,La Dreta De L'Eixample,first_births,143.0
+2020,L'Antiga Esquerra De L'Eixample,first_births,164.0
+2020,La Nova Esquerra De L'Eixample,first_births,185.0
+2020,Sant Antoni,first_births,122.0
+2020,El Poble Sec,first_births,141.0
+2020,La Marina Del Port,first_births,87.0
+2020,La Font De La Guatlla,first_births,25.0
+2020,Hostafrancs,first_births,56.0
+2020,La Bordeta,first_births,78.0
+2020,Sants-Badal,first_births,91.0
+2020,Sants,first_births,147.0
+2020,Les Corts,first_births,151.0
+2020,La Maternitat I Sant Ramón,first_births,82.0
+2020,Pedralbes,first_births,38.0
+2020,Sarrià,first_births,66.0
+2020,Les Tres Torres,first_births,37.0
+2020,Sant Gervasi-La Bonanova,first_births,69.0
+2020,Sant Gervasi-Galvany,first_births,157.0
+2020,El Putxet I El Farró,first_births,98.0
+2020,Vallcarca I Els Penitents,first_births,44.0
+2020,El Coll,first_births,25.0
+2020,La Salut,first_births,47.0
+2020,La Vila De Gràcia,first_births,225.0
+2020,El Camp D'En Grassot I Gràcia Nova,first_births,159.0
+2020,El Baix Guinardó,first_births,91.0
+2020,Can Baró,first_births,34.0
+2020,El Guinardó,first_births,115.0
+2020,La Font D'En Fargues,first_births,32.0
+2020,El Carmel,first_births,109.0
+2020,La Teixonera,first_births,44.0
+2020,Sant Genís Dels Agudells,first_births,30.0
+2020,Montbau,first_births,13.0
+2020,La Vall D'Hebron,first_births,14.0
+2020,Horta,first_births,67.0
+2020,Vilapicina I La Torre Llobeta,first_births,79.0
+2020,Porta,first_births,65.0
+2020,El Turó De La Peira,first_births,60.0
+2020,La Guineueta,first_births,32.0
+2020,Canyelles,first_births,18.0
+2020,Les Roquetes,first_births,65.0
+2020,Verdun,first_births,52.0
+2020,La Prosperitat,first_births,60.0
+2020,La Trinitat Nova,first_births,18.0
+2020,Ciutat Meridiana,first_births,36.0
+2020,La Trinitat Vella,first_births,41.0
+2020,El Bon Pastor,first_births,37.0
+2020,Sant Andreu,first_births,187.0
+2020,La Sagrera,first_births,93.0
+2020,El Congrés I Els Indians,first_births,61.0
+2020,Navas,first_births,88.0
+2020,El Camp De L'Arpa Del Clot,first_births,136.0
+2020,El Clot,first_births,72.0
+2020,El Parc I La Llacuna Del Poblenou,first_births,64.0
+2020,La Vila Olímpica Del Poblenou,first_births,25.0
+2020,El Poblenou,first_births,126.0
+2020,Diagonal Mar I El Front Marítim Del Poblenou,first_births,37.0
+2020,El Besós I El Maresme,first_births,60.0
+2020,Provençals Del Poblenou,first_births,76.0
+2020,Sant Martí De Provençals,first_births,66.0
+2020,La Verneda I La Pau,first_births,67.0
+2021,El Raval,first_births,121.0
+2021,El Barri Gòtic,first_births,28.0
+2021,La Barceloneta,first_births,32.0
+2021,"Sant Pere, Santa Caterina I La Ribera",first_births,60.0
+2021,El Fort Pienc,first_births,99.0
+2021,La Sagrada Família,first_births,157.0
+2021,La Dreta De L'Eixample,first_births,158.0
+2021,L'Antiga Esquerra De L'Eixample,first_births,131.0
+2021,La Nova Esquerra De L'Eixample,first_births,205.0
+2021,Sant Antoni,first_births,127.0
+2021,El Poble Sec,first_births,135.0
+2021,La Marina Del Port,first_births,68.0
+2021,La Font De La Guatlla,first_births,37.0
+2021,Hostafrancs,first_births,59.0
+2021,La Bordeta,first_births,60.0
+2021,Sants-Badal,first_births,79.0
+2021,Sants,first_births,139.0
+2021,Les Corts,first_births,164.0
+2021,La Maternitat I Sant Ramón,first_births,64.0
+2021,Pedralbes,first_births,32.0
+2021,Sarrià,first_births,78.0
+2021,Les Tres Torres,first_births,42.0
+2021,Sant Gervasi-La Bonanova,first_births,70.0
+2021,Sant Gervasi-Galvany,first_births,164.0
+2021,El Putxet I El Farró,first_births,127.0
+2021,Vallcarca I Els Penitents,first_births,70.0
+2021,El Coll,first_births,26.0
+2021,La Salut,first_births,40.0
+2021,La Vila De Gràcia,first_births,224.0
+2021,El Camp D'En Grassot I Gràcia Nova,first_births,125.0
+2021,El Baix Guinardó,first_births,79.0
+2021,Can Baró,first_births,32.0
+2021,El Guinardó,first_births,133.0
+2021,La Font D'En Fargues,first_births,36.0
+2021,El Carmel,first_births,87.0
+2021,La Teixonera,first_births,42.0
+2021,Sant Genís Dels Agudells,first_births,18.0
+2021,Montbau,first_births,15.0
+2021,La Vall D'Hebron,first_births,17.0
+2021,Horta,first_births,90.0
+2021,Vilapicina I La Torre Llobeta,first_births,76.0
+2021,Porta,first_births,60.0
+2021,El Turó De La Peira,first_births,62.0
+2021,La Guineueta,first_births,40.0
+2021,Canyelles,first_births,17.0
+2021,Les Roquetes,first_births,53.0
+2021,Verdun,first_births,31.0
+2021,La Prosperitat,first_births,54.0
+2021,La Trinitat Nova,first_births,23.0
+2021,Ciutat Meridiana,first_births,28.0
+2021,La Trinitat Vella,first_births,31.0
+2021,El Bon Pastor,first_births,37.0
+2021,Sant Andreu,first_births,177.0
+2021,La Sagrera,first_births,75.0
+2021,El Congrés I Els Indians,first_births,51.0
+2021,Navas,first_births,65.0
+2021,El Camp De L'Arpa Del Clot,first_births,138.0
+2021,El Clot,first_births,68.0
+2021,El Parc I La Llacuna Del Poblenou,first_births,49.0
+2021,La Vila Olímpica Del Poblenou,first_births,27.0
+2021,El Poblenou,first_births,111.0
+2021,Diagonal Mar I El Front Marítim Del Poblenou,first_births,53.0
+2021,El Besós I El Maresme,first_births,59.0
+2021,Provençals Del Poblenou,first_births,77.0
+2021,Sant Martí De Provençals,first_births,71.0
+2021,La Verneda I La Pau,first_births,71.0
+2022,El Raval,first_births,158.0
+2022,El Barri Gòtic,first_births,53.0
+2022,La Barceloneta,first_births,47.0
+2022,"Sant Pere, Santa Caterina I La Ribera",first_births,59.0
+2022,El Fort Pienc,first_births,108.0
+2022,La Sagrada Família,first_births,194.0
+2022,La Dreta De L'Eixample,first_births,145.0
+2022,L'Antiga Esquerra De L'Eixample,first_births,148.0
+2022,La Nova Esquerra De L'Eixample,first_births,200.0
+2022,Sant Antoni,first_births,153.0
+2022,El Poble Sec,first_births,111.0
+2022,La Marina Del Port,first_births,85.0
+2022,La Font De La Guatlla,first_births,43.0
+2022,Hostafrancs,first_births,61.0
+2022,La Bordeta,first_births,71.0
+2022,Sants-Badal,first_births,77.0
+2022,Sants,first_births,156.0
+2022,Les Corts,first_births,158.0
+2022,La Maternitat I Sant Ramón,first_births,74.0
+2022,Pedralbes,first_births,26.0
+2022,Sarrià,first_births,72.0
+2022,Les Tres Torres,first_births,45.0
+2022,Sant Gervasi-La Bonanova,first_births,72.0
+2022,Sant Gervasi-Galvany,first_births,206.0
+2022,El Putxet I El Farró,first_births,113.0
+2022,Vallcarca I Els Penitents,first_births,53.0
+2022,El Coll,first_births,19.0
+2022,La Salut,first_births,54.0
+2022,La Vila De Gràcia,first_births,198.0
+2022,El Camp D'En Grassot I Gràcia Nova,first_births,122.0
+2022,El Baix Guinardó,first_births,110.0
+2022,Can Baró,first_births,32.0
+2022,El Guinardó,first_births,152.0
+2022,La Font D'En Fargues,first_births,24.0
+2022,El Carmel,first_births,97.0
+2022,La Teixonera,first_births,40.0
+2022,Sant Genís Dels Agudells,first_births,22.0
+2022,Montbau,first_births,24.0
+2022,La Vall D'Hebron,first_births,14.0
+2022,Horta,first_births,95.0
+2022,Vilapicina I La Torre Llobeta,first_births,95.0
+2022,Porta,first_births,80.0
+2022,El Turó De La Peira,first_births,60.0
+2022,La Guineueta,first_births,39.0
+2022,Canyelles,first_births,18.0
+2022,Les Roquetes,first_births,55.0
+2022,Verdun,first_births,31.0
+2022,La Prosperitat,first_births,85.0
+2022,La Trinitat Nova,first_births,24.0
+2022,Ciutat Meridiana,first_births,27.0
+2022,La Trinitat Vella,first_births,43.0
+2022,El Bon Pastor,first_births,45.0
+2022,Sant Andreu,first_births,200.0
+2022,La Sagrera,first_births,89.0
+2022,El Congrés I Els Indians,first_births,61.0
+2022,Navas,first_births,61.0
+2022,El Camp De L'Arpa Del Clot,first_births,133.0
+2022,El Clot,first_births,75.0
+2022,El Parc I La Llacuna Del Poblenou,first_births,40.0
+2022,La Vila Olímpica Del Poblenou,first_births,27.0
+2022,El Poblenou,first_births,134.0
+2022,Diagonal Mar I El Front Marítim Del Poblenou,first_births,51.0
+2022,El Besós I El Maresme,first_births,84.0
+2022,Provençals Del Poblenou,first_births,71.0
+2022,Sant Martí De Provençals,first_births,77.0
+2022,La Verneda I La Pau,first_births,78.0
+2023,El Raval,first_births,138.0
+2023,El Barri Gòtic,first_births,50.0
+2023,La Barceloneta,first_births,47.0
+2023,"Sant Pere, Santa Caterina I La Ribera",first_births,58.0
+2023,El Fort Pienc,first_births,99.0
+2023,La Sagrada Família,first_births,193.0
+2023,La Dreta De L'Eixample,first_births,150.0
+2023,L'Antiga Esquerra De L'Eixample,first_births,169.0
+2023,La Nova Esquerra De L'Eixample,first_births,215.0
+2023,Sant Antoni,first_births,131.0
+2023,El Poble Sec,first_births,111.0
+2023,La Marina Del Port,first_births,94.0
+2023,La Font De La Guatlla,first_births,25.0
+2023,Hostafrancs,first_births,77.0
+2023,La Bordeta,first_births,80.0
+2023,Sants-Badal,first_births,98.0
+2023,Sants,first_births,154.0
+2023,Les Corts,first_births,151.0
+2023,La Maternitat I Sant Ramón,first_births,92.0
+2023,Pedralbes,first_births,27.0
+2023,Sarrià,first_births,77.0
+2023,Les Tres Torres,first_births,42.0
+2023,Sant Gervasi-La Bonanova,first_births,82.0
+2023,Sant Gervasi-Galvany,first_births,186.0
+2023,El Putxet I El Farró,first_births,112.0
+2023,Vallcarca I Els Penitents,first_births,53.0
+2023,El Coll,first_births,24.0
+2023,La Salut,first_births,51.0
+2023,La Vila De Gràcia,first_births,197.0
+2023,El Camp D'En Grassot I Gràcia Nova,first_births,123.0
+2023,El Baix Guinardó,first_births,61.0
+2023,Can Baró,first_births,29.0
+2023,El Guinardó,first_births,142.0
+2023,La Font D'En Fargues,first_births,44.0
+2023,El Carmel,first_births,117.0
+2023,La Teixonera,first_births,47.0
+2023,Sant Genís Dels Agudells,first_births,29.0
+2023,Montbau,first_births,12.0
+2023,La Vall D'Hebron,first_births,16.0
+2023,Horta,first_births,82.0
+2023,Vilapicina I La Torre Llobeta,first_births,79.0
+2023,Porta,first_births,107.0
+2023,El Turó De La Peira,first_births,56.0
+2023,La Guineueta,first_births,44.0
+2023,Canyelles,first_births,18.0
+2023,Les Roquetes,first_births,62.0
+2023,Verdun,first_births,37.0
+2023,La Prosperitat,first_births,84.0
+2023,La Trinitat Nova,first_births,36.0
+2023,Ciutat Meridiana,first_births,38.0
+2023,La Trinitat Vella,first_births,30.0
+2023,El Bon Pastor,first_births,47.0
+2023,Sant Andreu,first_births,195.0
+2023,La Sagrera,first_births,93.0
+2023,El Congrés I Els Indians,first_births,52.0
+2023,Navas,first_births,59.0
+2023,El Camp De L'Arpa Del Clot,first_births,155.0
+2023,El Clot,first_births,94.0
+2023,El Parc I La Llacuna Del Poblenou,first_births,56.0
+2023,La Vila Olímpica Del Poblenou,first_births,31.0
+2023,El Poblenou,first_births,114.0
+2023,Diagonal Mar I El Front Marítim Del Poblenou,first_births,53.0
+2023,El Besós I El Maresme,first_births,75.0
+2023,Provençals Del Poblenou,first_births,71.0
+2023,Sant Martí De Provençals,first_births,81.0
+2023,La Verneda I La Pau,first_births,83.0
+2018,El Raval,mafm,30.4294117647059
+2018,El Barri Gòtic,mafm,33.2254901960784
+2018,La Barceloneta,mafm,34.2857142857143
+2018,"Sant Pere, Santa Caterina I La Ribera",mafm,35.0423728813559
+2018,El Fort Pienc,mafm,34.3027210884354
+2018,La Sagrada Família,mafm,33.25
+2018,La Dreta De L'Eixample,mafm,34.8712871287129
+2018,L'Antiga Esquerra De L'Eixample,mafm,34.3412698412698
+2018,La Nova Esquerra De L'Eixample,mafm,33.8815789473684
+2018,Sant Antoni,mafm,34.8055555555556
+2018,El Poble Sec,mafm,32.8584905660377
+2018,La Marina Del Port,mafm,30.2441860465116
+2018,La Font De La Guatlla,mafm,32.5
+2018,Hostafrancs,mafm,32.8714285714286
+2018,La Bordeta,mafm,34.0131578947368
+2018,Sants-Badal,mafm,32.6470588235294
+2018,Sants,mafm,34.6288343558282
+2018,Les Corts,mafm,34.3011363636364
+2018,La Maternitat I Sant Ramón,mafm,33.3372093023256
+2018,Pedralbes,mafm,33.7972972972973
+2018,Sarrià,mafm,33.2974683544304
+2018,Les Tres Torres,mafm,34.0116279069767
+2018,Sant Gervasi-La Bonanova,mafm,33.6333333333333
+2018,Sant Gervasi-Galvany,mafm,34.2055555555556
+2018,El Putxet I El Farró,mafm,34.2058823529412
+2018,Vallcarca I Els Penitents,mafm,35.2567567567568
+2018,El Coll,mafm,34.6724137931034
+2018,La Salut,mafm,34.0964912280702
+2018,La Vila De Gràcia,mafm,35.3430656934307
+2018,El Camp D'En Grassot I Gràcia Nova,mafm,35.2443609022556
+2018,El Baix Guinardó,mafm,34.5212765957447
+2018,Can Baró,mafm,34.5454545454545
+2018,El Guinardó,mafm,34.3712121212121
+2018,La Font D'En Fargues,mafm,34.3461538461538
+2018,El Carmel,mafm,32.2809523809524
+2018,La Teixonera,mafm,32.8783783783784
+2018,Sant Genís Dels Agudells,mafm,32.6904761904762
+2018,Montbau,mafm,31.5833333333333
+2018,La Vall D'Hebron,mafm,35.0806451612903
+2018,Horta,mafm,33.5104166666667
+2018,Vilapicina I La Torre Llobeta,mafm,34.1493506493507
+2018,Porta,mafm,32.3965517241379
+2018,El Turó De La Peira,mafm,32.3813559322034
+2018,La Guineueta,mafm,32.95
+2018,Canyelles,mafm,32.7857142857143
+2018,Les Roquetes,mafm,28.2846153846154
+2018,Verdun,mafm,30.8962264150943
+2018,La Prosperitat,mafm,31.3505747126437
+2018,La Trinitat Nova,mafm,30.6481481481481
+2018,Ciutat Meridiana,mafm,27.0161290322581
+2018,La Trinitat Vella,mafm,28.5192307692308
+2018,El Bon Pastor,mafm,29.9230769230769
+2018,Sant Andreu,mafm,34.6490196078431
+2018,La Sagrera,mafm,33.0764705882353
+2018,El Congrés I Els Indians,mafm,33.436170212766
+2018,Navas,mafm,34.556338028169
+2018,El Camp De L'Arpa Del Clot,mafm,34.0
+2018,El Clot,mafm,34.3888888888889
+2018,El Parc I La Llacuna Del Poblenou,mafm,33.2088607594937
+2018,La Vila Olímpica Del Poblenou,mafm,35.5625
+2018,El Poblenou,mafm,34.4280575539568
+2018,Diagonal Mar I El Front Marítim Del Poblenou,mafm,34.9605263157895
+2018,El Besós I El Maresme,mafm,31.375
+2018,Provençals Del Poblenou,mafm,34.2115384615385
+2018,Sant Martí De Provençals,mafm,34.0238095238095
+2018,La Verneda I La Pau,mafm,31.4166666666667
+2019,El Raval,mafm,30.2551020408163
+2019,El Barri Gòtic,mafm,32.0510204081633
+2019,La Barceloneta,mafm,31.9090909090909
+2019,"Sant Pere, Santa Caterina I La Ribera",mafm,32.2692307692308
+2019,El Fort Pienc,mafm,35.5917431192661
+2019,La Sagrada Família,mafm,34.252380952381
+2019,La Dreta De L'Eixample,mafm,34.5362694300518
+2019,L'Antiga Esquerra De L'Eixample,mafm,34.6656441717791
+2019,La Nova Esquerra De L'Eixample,mafm,34.4570815450644
+2019,Sant Antoni,mafm,34.5060240963855
+2019,El Poble Sec,mafm,33.2368421052632
+2019,La Marina Del Port,mafm,31.5917431192661
+2019,La Font De La Guatlla,mafm,34.8714285714286
+2019,Hostafrancs,mafm,32.6791044776119
+2019,La Bordeta,mafm,33.7564102564103
+2019,Sants-Badal,mafm,33.33
+2019,Sants,mafm,33.98
+2019,Les Corts,mafm,34.4636363636364
+2019,La Maternitat I Sant Ramón,mafm,33.8863636363636
+2019,Pedralbes,mafm,34.7142857142857
+2019,Sarrià,mafm,33.5135135135135
+2019,Les Tres Torres,mafm,33.1037735849057
+2019,Sant Gervasi-La Bonanova,mafm,34.9864864864865
+2019,Sant Gervasi-Galvany,mafm,33.7592592592593
+2019,El Putxet I El Farró,mafm,34.8834586466165
+2019,Vallcarca I Els Penitents,mafm,34.1037735849057
+2019,El Coll,mafm,35.4032258064516
+2019,La Salut,mafm,33.8947368421053
+2019,La Vila De Gràcia,mafm,35.2624521072797
+2019,El Camp D'En Grassot I Gràcia Nova,mafm,35.6549295774648
+2019,El Baix Guinardó,mafm,34.2378640776699
+2019,Can Baró,mafm,34.1666666666667
+2019,El Guinardó,mafm,33.9701492537313
+2019,La Font D'En Fargues,mafm,35.2941176470588
+2019,El Carmel,mafm,32.2628865979381
+2019,La Teixonera,mafm,31.7413793103448
+2019,Sant Genís Dels Agudells,mafm,33.1333333333333
+2019,Montbau,mafm,32.3636363636364
+2019,La Vall D'Hebron,mafm,33.9347826086956
+2019,Horta,mafm,32.8820224719101
+2019,Vilapicina I La Torre Llobeta,mafm,33.538961038961
+2019,Porta,mafm,32.5227272727273
+2019,El Turó De La Peira,mafm,29.0689655172414
+2019,La Guineueta,mafm,33.8333333333333
+2019,Canyelles,mafm,33.85
+2019,Les Roquetes,mafm,30.6694915254237
+2019,Verdun,mafm,31.109756097561
+2019,La Prosperitat,mafm,32.5777777777778
+2019,La Trinitat Nova,mafm,28.0652173913043
+2019,Ciutat Meridiana,mafm,29.3775510204082
+2019,La Trinitat Vella,mafm,29.7051282051282
+2019,El Bon Pastor,mafm,30.3529411764706
+2019,Sant Andreu,mafm,34.2522935779817
+2019,La Sagrera,mafm,34.5560747663551
+2019,El Congrés I Els Indians,mafm,34.1
+2019,Navas,mafm,33.7947368421053
+2019,El Camp De L'Arpa Del Clot,mafm,33.3203125
+2019,El Clot,mafm,34.1511627906977
+2019,El Parc I La Llacuna Del Poblenou,mafm,34.3823529411765
+2019,La Vila Olímpica Del Poblenou,mafm,36.3285714285714
+2019,El Poblenou,mafm,34.5575539568345
+2019,Diagonal Mar I El Front Marítim Del Poblenou,mafm,35.4746835443038
+2019,El Besós I El Maresme,mafm,30.9117647058824
+2019,Provençals Del Poblenou,mafm,33.9891304347826
+2019,Sant Martí De Provençals,mafm,33.0647058823529
+2019,La Verneda I La Pau,mafm,32.8698630136986
+2020,El Raval,mafm,29.8725490196078
+2020,El Barri Gòtic,mafm,33.5243902439024
+2020,La Barceloneta,mafm,32.2872340425532
+2020,"Sant Pere, Santa Caterina I La Ribera",mafm,33.8272727272727
+2020,El Fort Pienc,mafm,34.4888888888889
+2020,La Sagrada Família,mafm,34.5755813953488
+2020,La Dreta De L'Eixample,mafm,35.3461538461538
+2020,L'Antiga Esquerra De L'Eixample,mafm,34.5670731707317
+2020,La Nova Esquerra De L'Eixample,mafm,34.2621621621622
+2020,Sant Antoni,mafm,33.5
+2020,El Poble Sec,mafm,32.8617021276596
+2020,La Marina Del Port,mafm,31.4770114942529
+2020,La Font De La Guatlla,mafm,33.34
+2020,Hostafrancs,mafm,32.5535714285714
+2020,La Bordeta,mafm,34.4487179487179
+2020,Sants-Badal,mafm,33.7637362637363
+2020,Sants,mafm,34.1122448979592
+2020,Les Corts,mafm,34.8774834437086
+2020,La Maternitat I Sant Ramón,mafm,34.8414634146341
+2020,Pedralbes,mafm,33.0789473684211
+2020,Sarrià,mafm,33.7575757575758
+2020,Les Tres Torres,mafm,33.7162162162162
+2020,Sant Gervasi-La Bonanova,mafm,33.9202898550725
+2020,Sant Gervasi-Galvany,mafm,34.0987261146497
+2020,El Putxet I El Farró,mafm,34.3877551020408
+2020,Vallcarca I Els Penitents,mafm,33.8181818181818
+2020,El Coll,mafm,34.54
+2020,La Salut,mafm,34.6276595744681
+2020,La Vila De Gràcia,mafm,34.9
+2020,El Camp D'En Grassot I Gràcia Nova,mafm,34.7264150943396
+2020,El Baix Guinardó,mafm,33.9945054945055
+2020,Can Baró,mafm,32.6764705882353
+2020,El Guinardó,mafm,34.1695652173913
+2020,La Font D'En Fargues,mafm,34.25
+2020,El Carmel,mafm,31.3532110091743
+2020,La Teixonera,mafm,32.3636363636364
+2020,Sant Genís Dels Agudells,mafm,33.0333333333333
+2020,Montbau,mafm,33.4230769230769
+2020,La Vall D'Hebron,mafm,33.0
+2020,Horta,mafm,33.6044776119403
+2020,Vilapicina I La Torre Llobeta,mafm,32.9303797468354
+2020,Porta,mafm,30.1461538461538
+2020,El Turó De La Peira,mafm,30.8833333333333
+2020,La Guineueta,mafm,33.65625
+2020,Canyelles,mafm,33.6111111111111
+2020,Les Roquetes,mafm,28.3
+2020,Verdun,mafm,29.75
+2020,La Prosperitat,mafm,31.4833333333333
+2020,La Trinitat Nova,mafm,29.6666666666667
+2020,Ciutat Meridiana,mafm,28.1388888888889
+2020,La Trinitat Vella,mafm,28.1585365853659
+2020,El Bon Pastor,mafm,29.8783783783784
+2020,Sant Andreu,mafm,34.3449197860963
+2020,La Sagrera,mafm,33.2311827956989
+2020,El Congrés I Els Indians,mafm,33.3032786885246
+2020,Navas,mafm,33.5
+2020,El Camp De L'Arpa Del Clot,mafm,33.5882352941176
+2020,El Clot,mafm,34.875
+2020,El Parc I La Llacuna Del Poblenou,mafm,35.328125
+2020,La Vila Olímpica Del Poblenou,mafm,36.3
+2020,El Poblenou,mafm,35.3412698412698
+2020,Diagonal Mar I El Front Marítim Del Poblenou,mafm,35.3108108108108
+2020,El Besós I El Maresme,mafm,29.95
+2020,Provençals Del Poblenou,mafm,33.0131578947368
+2020,Sant Martí De Provençals,mafm,33.1363636363636
+2020,La Verneda I La Pau,mafm,32.0820895522388
+2021,El Raval,mafm,30.0867768595041
+2021,El Barri Gòtic,mafm,34.0357142857143
+2021,La Barceloneta,mafm,34.125
+2021,"Sant Pere, Santa Caterina I La Ribera",mafm,33.8333333333333
+2021,El Fort Pienc,mafm,34.9848484848485
+2021,La Sagrada Família,mafm,34.9585987261147
+2021,La Dreta De L'Eixample,mafm,34.8227848101266
+2021,L'Antiga Esquerra De L'Eixample,mafm,34.5458015267176
+2021,La Nova Esquerra De L'Eixample,mafm,34.6853658536585
+2021,Sant Antoni,mafm,34.2874015748031
+2021,El Poble Sec,mafm,32.6851851851852
+2021,La Marina Del Port,mafm,31.2794117647059
+2021,La Font De La Guatlla,mafm,34.0945945945946
+2021,Hostafrancs,mafm,34.4830508474576
+2021,La Bordeta,mafm,34.4166666666667
+2021,Sants-Badal,mafm,32.3481012658228
+2021,Sants,mafm,34.6798561151079
+2021,Les Corts,mafm,35.0609756097561
+2021,La Maternitat I Sant Ramón,mafm,33.9375
+2021,Pedralbes,mafm,33.9375
+2021,Sarrià,mafm,33.8205128205128
+2021,Les Tres Torres,mafm,33.1190476190476
+2021,Sant Gervasi-La Bonanova,mafm,33.1571428571429
+2021,Sant Gervasi-Galvany,mafm,34.3109756097561
+2021,El Putxet I El Farró,mafm,33.5551181102362
+2021,Vallcarca I Els Penitents,mafm,34.0142857142857
+2021,El Coll,mafm,33.9230769230769
+2021,La Salut,mafm,34.675
+2021,La Vila De Gràcia,mafm,35.4330357142857
+2021,El Camp D'En Grassot I Gràcia Nova,mafm,35.22
+2021,El Baix Guinardó,mafm,33.0443037974684
+2021,Can Baró,mafm,33.96875
+2021,El Guinardó,mafm,34.3421052631579
+2021,La Font D'En Fargues,mafm,33.0277777777778
+2021,El Carmel,mafm,30.9942528735632
+2021,La Teixonera,mafm,32.0714285714286
+2021,Sant Genís Dels Agudells,mafm,31.1666666666667
+2021,Montbau,mafm,30.4333333333333
+2021,La Vall D'Hebron,mafm,33.2058823529412
+2021,Horta,mafm,34.1444444444444
+2021,Vilapicina I La Torre Llobeta,mafm,33.9473684210526
+2021,Porta,mafm,31.2833333333333
+2021,El Turó De La Peira,mafm,31.4516129032258
+2021,La Guineueta,mafm,31.5
+2021,Canyelles,mafm,32.0294117647059
+2021,Les Roquetes,mafm,28.3867924528302
+2021,Verdun,mafm,30.4354838709677
+2021,La Prosperitat,mafm,30.9074074074074
+2021,La Trinitat Nova,mafm,27.6304347826087
+2021,Ciutat Meridiana,mafm,29.8214285714286
+2021,La Trinitat Vella,mafm,29.5
+2021,El Bon Pastor,mafm,29.4459459459459
+2021,Sant Andreu,mafm,34.590395480226
+2021,La Sagrera,mafm,33.2733333333333
+2021,El Congrés I Els Indians,mafm,35.0882352941176
+2021,Navas,mafm,33.7769230769231
+2021,El Camp De L'Arpa Del Clot,mafm,34.2971014492754
+2021,El Clot,mafm,33.8823529411765
+2021,El Parc I La Llacuna Del Poblenou,mafm,35.4591836734694
+2021,La Vila Olímpica Del Poblenou,mafm,35.2777777777778
+2021,El Poblenou,mafm,35.5630630630631
+2021,Diagonal Mar I El Front Marítim Del Poblenou,mafm,36.1037735849057
+2021,El Besós I El Maresme,mafm,31.9576271186441
+2021,Provençals Del Poblenou,mafm,34.3311688311688
+2021,Sant Martí De Provençals,mafm,33.8802816901408
+2021,La Verneda I La Pau,mafm,31.7253521126761
+2022,El Raval,mafm,30.5
+2022,El Barri Gòtic,mafm,32.5377358490566
+2022,La Barceloneta,mafm,34.2446808510638
+2022,"Sant Pere, Santa Caterina I La Ribera",mafm,34.6525423728814
+2022,El Fort Pienc,mafm,34.9722222222222
+2022,La Sagrada Família,mafm,34.0
+2022,La Dreta De L'Eixample,mafm,35.348275862069
+2022,L'Antiga Esquerra De L'Eixample,mafm,35.1148648648649
+2022,La Nova Esquerra De L'Eixample,mafm,35.37
+2022,Sant Antoni,mafm,33.8267973856209
+2022,El Poble Sec,mafm,33.9594594594595
+2022,La Marina Del Port,mafm,31.4882352941176
+2022,La Font De La Guatlla,mafm,33.2441860465116
+2022,Hostafrancs,mafm,34.3852459016393
+2022,La Bordeta,mafm,34.1619718309859
+2022,Sants-Badal,mafm,32.9675324675325
+2022,Sants,mafm,33.6025641025641
+2022,Les Corts,mafm,34.8101265822785
+2022,La Maternitat I Sant Ramón,mafm,35.0135135135135
+2022,Pedralbes,mafm,34.1538461538462
+2022,Sarrià,mafm,32.5555555555556
+2022,Les Tres Torres,mafm,34.2777777777778
+2022,Sant Gervasi-La Bonanova,mafm,33.5
+2022,Sant Gervasi-Galvany,mafm,34.0679611650485
+2022,El Putxet I El Farró,mafm,34.1371681415929
+2022,Vallcarca I Els Penitents,mafm,34.3301886792453
+2022,El Coll,mafm,33.5526315789474
+2022,La Salut,mafm,34.5185185185185
+2022,La Vila De Gràcia,mafm,35.1666666666667
+2022,El Camp D'En Grassot I Gràcia Nova,mafm,35.6967213114754
+2022,El Baix Guinardó,mafm,34.3818181818182
+2022,Can Baró,mafm,33.84375
+2022,El Guinardó,mafm,33.1842105263158
+2022,La Font D'En Fargues,mafm,34.7083333333333
+2022,El Carmel,mafm,31.3041237113402
+2022,La Teixonera,mafm,32.1
+2022,Sant Genís Dels Agudells,mafm,34.4545454545455
+2022,Montbau,mafm,33.0833333333333
+2022,La Vall D'Hebron,mafm,34.2857142857143
+2022,Horta,mafm,32.6157894736842
+2022,Vilapicina I La Torre Llobeta,mafm,33.1210526315789
+2022,Porta,mafm,32.1875
+2022,El Turó De La Peira,mafm,30.9166666666667
+2022,La Guineueta,mafm,33.3205128205128
+2022,Canyelles,mafm,34.0
+2022,Les Roquetes,mafm,27.4090909090909
+2022,Verdun,mafm,33.0483870967742
+2022,La Prosperitat,mafm,31.3117647058824
+2022,La Trinitat Nova,mafm,29.7916666666667
+2022,Ciutat Meridiana,mafm,26.5740740740741
+2022,La Trinitat Vella,mafm,29.2674418604651
+2022,El Bon Pastor,mafm,31.3
+2022,Sant Andreu,mafm,34.4
+2022,La Sagrera,mafm,33.8932584269663
+2022,El Congrés I Els Indians,mafm,33.2540983606557
+2022,Navas,mafm,33.9098360655738
+2022,El Camp De L'Arpa Del Clot,mafm,34.718045112782
+2022,El Clot,mafm,32.6866666666667
+2022,El Parc I La Llacuna Del Poblenou,mafm,34.85
+2022,La Vila Olímpica Del Poblenou,mafm,34.1666666666667
+2022,El Poblenou,mafm,35.544776119403
+2022,Diagonal Mar I El Front Marítim Del Poblenou,mafm,34.5588235294118
+2022,El Besós I El Maresme,mafm,30.6428571428571
+2022,Provençals Del Poblenou,mafm,34.3028169014084
+2022,Sant Martí De Provençals,mafm,31.9545454545455
+2022,La Verneda I La Pau,mafm,31.974358974359
+2023,El Raval,mafm,30.9565217391304
+2023,El Barri Gòtic,mafm,32.7
+2023,La Barceloneta,mafm,32.436170212766
+2023,"Sant Pere, Santa Caterina I La Ribera",mafm,34.2758620689655
+2023,El Fort Pienc,mafm,35.1767676767677
+2023,La Sagrada Família,mafm,34.3238341968912
+2023,La Dreta De L'Eixample,mafm,34.5466666666667
+2023,L'Antiga Esquerra De L'Eixample,mafm,34.4112426035503
+2023,La Nova Esquerra De L'Eixample,mafm,34.6953488372093
+2023,Sant Antoni,mafm,34.7977099236641
+2023,El Poble Sec,mafm,33.2747747747748
+2023,La Marina Del Port,mafm,32.0957446808511
+2023,La Font De La Guatlla,mafm,35.9
+2023,Hostafrancs,mafm,33.6428571428571
+2023,La Bordeta,mafm,34.525
+2023,Sants-Badal,mafm,34.0
+2023,Sants,mafm,33.8441558441558
+2023,Les Corts,mafm,35.2019867549669
+2023,La Maternitat I Sant Ramón,mafm,33.5760869565217
+2023,Pedralbes,mafm,32.3148148148148
+2023,Sarrià,mafm,32.9155844155844
+2023,Les Tres Torres,mafm,33.7380952380952
+2023,Sant Gervasi-La Bonanova,mafm,33.1585365853659
+2023,Sant Gervasi-Galvany,mafm,33.7204301075269
+2023,El Putxet I El Farró,mafm,33.9642857142857
+2023,Vallcarca I Els Penitents,mafm,36.1037735849057
+2023,El Coll,mafm,32.9583333333333
+2023,La Salut,mafm,34.3039215686275
+2023,La Vila De Gràcia,mafm,34.1446700507614
+2023,El Camp D'En Grassot I Gràcia Nova,mafm,35.4268292682927
+2023,El Baix Guinardó,mafm,33.827868852459
+2023,Can Baró,mafm,33.6034482758621
+2023,El Guinardó,mafm,33.6338028169014
+2023,La Font D'En Fargues,mafm,34.4090909090909
+2023,El Carmel,mafm,31.534188034188
+2023,La Teixonera,mafm,32.9893617021277
+2023,Sant Genís Dels Agudells,mafm,31.948275862069
+2023,Montbau,mafm,32.6666666666667
+2023,La Vall D'Hebron,mafm,33.9375
+2023,Horta,mafm,32.3292682926829
+2023,Vilapicina I La Torre Llobeta,mafm,32.0949367088608
+2023,Porta,mafm,32.0140186915888
+2023,El Turó De La Peira,mafm,30.8571428571429
+2023,La Guineueta,mafm,32.0227272727273
+2023,Canyelles,mafm,33.3333333333333
+2023,Les Roquetes,mafm,30.8709677419355
+2023,Verdun,mafm,29.0405405405405
+2023,La Prosperitat,mafm,31.9404761904762
+2023,La Trinitat Nova,mafm,30.75
+2023,Ciutat Meridiana,mafm,29.6578947368421
+2023,La Trinitat Vella,mafm,27.4666666666667
+2023,El Bon Pastor,mafm,30.7553191489362
+2023,Sant Andreu,mafm,34.7307692307692
+2023,La Sagrera,mafm,32.8548387096774
+2023,El Congrés I Els Indians,mafm,34.7884615384615
+2023,Navas,mafm,33.9576271186441
+2023,El Camp De L'Arpa Del Clot,mafm,34.0870967741935
+2023,El Clot,mafm,33.9574468085106
+2023,El Parc I La Llacuna Del Poblenou,mafm,35.6964285714286
+2023,La Vila Olímpica Del Poblenou,mafm,36.2096774193548
+2023,El Poblenou,mafm,35.2105263157895
+2023,Diagonal Mar I El Front Marítim Del Poblenou,mafm,35.0849056603774
+2023,El Besós I El Maresme,mafm,29.9933333333333
+2023,Provençals Del Poblenou,mafm,33.3450704225352
+2023,Sant Martí De Provençals,mafm,33.4876543209877
+2023,La Verneda I La Pau,mafm,31.4879518072289
+2018,Can Baró,births,79.0
+2018,Canyelles,births,26.0
+2018,Ciutat Meridiana,births,101.0
+2018,Diagonal Mar I El Front Marítim Del Poblenou,births,160.0
+2018,Horta,births,196.0
+2018,Hostafrancs,births,143.0
+2018,Montbau,births,30.0
+2018,Navas,births,136.0
+2018,Pedralbes,births,75.0
+2018,Porta,births,195.0
+2018,Provençals Del Poblenou,births,201.0
+2018,Sant Andreu,births,466.0
+2018,Sant Antoni,births,338.0
+2018,Sant Genís Dels Agudells,births,54.0
+2018,Sant Gervasi-Galvany,births,380.0
+2018,Sant Gervasi-La Bonanova,births,179.0
+2018,Sant Martí De Provençals,births,152.0
+2018,"Sant Pere, Santa Caterina I La Ribera",births,146.0
+2018,Sants,births,340.0
+2018,Sants-Badal,births,206.0
+2018,Sarrià,births,201.0
+2018,Vallcarca I Els Penitents,births,128.0
+2018,Verdun,births,107.0
+2018,Vilapicina I La Torre Llobeta,births,177.0
+2018,El Baix Guinardó,births,192.0
+2018,El Barri Gòtic,births,127.0
+2018,El Besós I El Maresme,births,249.0
+2018,El Bon Pastor,births,132.0
+2018,El Camp D'En Grassot I Gràcia Nova,births,261.0
+2018,El Camp De L'Arpa Del Clot,births,304.0
+2018,El Carmel,births,255.0
+2018,El Clot,births,183.0
+2018,El Coll,births,49.0
+2018,El Congrés I Els Indians,births,90.0
+2018,El Fort Pienc,births,268.0
+2018,El Guinardó,births,305.0
+2018,El Parc I La Llacuna Del Poblenou,births,140.0
+2018,El Poble Sec,births,333.0
+2018,El Poblenou,births,288.0
+2018,El Putxet I El Farró,births,251.0
+2018,El Raval,births,438.0
+2018,El Turó De La Peira,births,150.0
+2018,L'Antiga Esquerra De L'Eixample,births,324.0
+2018,La Barceloneta,births,78.0
+2018,La Bordeta,births,145.0
+2018,La Dreta De L'Eixample,births,337.0
+2018,La Font D'En Fargues,births,67.0
+2018,La Font De La Guatlla,births,57.0
+2018,La Guineueta,births,73.0
+2018,La Marina Del Port,births,211.0
+2018,La Maternitat I Sant Ramón,births,177.0
+2018,La Nova Esquerra De L'Eixample,births,416.0
+2018,La Prosperitat,births,165.0
+2018,La Sagrada Família,births,380.0
+2018,La Sagrera,births,174.0
+2018,La Salut,births,105.0
+2018,La Teixonera,births,82.0
+2018,La Trinitat Nova,births,69.0
+2018,La Trinitat Vella,births,125.0
+2018,La Vall D'Hebron,births,57.0
+2018,La Verneda I La Pau,births,185.0
+2018,La Vila Olímpica Del Poblenou,births,66.0
+2018,La Vila De Gràcia,births,507.0
+2018,Les Corts,births,354.0
+2018,Les Roquetes,births,162.0
+2018,Les Tres Torres,births,110.0
+2019,Can Baró,births,79.0
+2019,Canyelles,births,31.0
+2019,Ciutat Meridiana,births,144.0
+2019,Diagonal Mar I El Front Marítim Del Poblenou,births,163.0
+2019,Horta,births,192.0
+2019,Hostafrancs,births,117.0
+2019,Montbau,births,42.0
+2019,Navas,births,183.0
+2019,Pedralbes,births,66.0
+2019,Porta,births,199.0
+2019,Provençals Del Poblenou,births,188.0
+2019,Sant Andreu,births,392.0
+2019,Sant Antoni,births,290.0
+2019,Sant Genís Dels Agudells,births,62.0
+2019,Sant Gervasi-Galvany,births,401.0
+2019,Sant Gervasi-La Bonanova,births,184.0
+2019,Sant Martí De Provençals,births,175.0
+2019,"Sant Pere, Santa Caterina I La Ribera",births,133.0
+2019,Sants,births,363.0
+2019,Sants-Badal,births,199.0
+2019,Sarrià,births,190.0
+2019,Vallcarca I Els Penitents,births,105.0
+2019,Verdun,births,96.0
+2019,Vilapicina I La Torre Llobeta,births,153.0
+2019,El Baix Guinardó,births,169.0
+2019,El Barri Gòtic,births,113.0
+2019,El Besós I El Maresme,births,234.0
+2019,El Bon Pastor,births,108.0
+2019,El Camp D'En Grassot I Gràcia Nova,births,262.0
+2019,El Camp De L'Arpa Del Clot,births,239.0
+2019,El Carmel,births,215.0
+2019,El Clot,births,178.0
+2019,El Coll,births,48.0
+2019,El Congrés I Els Indians,births,115.0
+2019,El Fort Pienc,births,203.0
+2019,El Guinardó,births,283.0
+2019,El Parc I La Llacuna Del Poblenou,births,122.0
+2019,El Poble Sec,births,296.0
+2019,El Poblenou,births,274.0
+2019,El Putxet I El Farró,births,253.0
+2019,El Raval,births,428.0
+2019,El Turó De La Peira,births,153.0
+2019,L'Antiga Esquerra De L'Eixample,births,295.0
+2019,La Barceloneta,births,77.0
+2019,La Bordeta,births,159.0
+2019,La Dreta De L'Eixample,births,315.0
+2019,La Font D'En Fargues,births,59.0
+2019,La Font De La Guatlla,births,68.0
+2019,La Guineueta,births,100.0
+2019,La Marina Del Port,births,244.0
+2019,La Maternitat I Sant Ramón,births,154.0
+2019,La Nova Esquerra De L'Eixample,births,416.0
+2019,La Prosperitat,births,182.0
+2019,La Sagrada Família,births,355.0
+2019,La Sagrera,births,210.0
+2019,La Salut,births,86.0
+2019,La Teixonera,births,71.0
+2019,La Trinitat Nova,births,62.0
+2019,La Trinitat Vella,births,113.0
+2019,La Vall D'Hebron,births,40.0
+2019,La Verneda I La Pau,births,167.0
+2019,La Vila Olímpica Del Poblenou,births,61.0
+2019,La Vila De Gràcia,births,444.0
+2019,Les Corts,births,332.0
+2019,Les Roquetes,births,143.0
+2019,Les Tres Torres,births,128.0
+2020,Can Baró,births,65.0
+2020,Canyelles,births,25.0
+2020,Ciutat Meridiana,births,119.0
+2020,Diagonal Mar I El Front Marítim Del Poblenou,births,116.0
+2020,Horta,births,159.0
+2020,Hostafrancs,births,117.0
+2020,Montbau,births,33.0
+2020,Navas,births,156.0
+2020,Pedralbes,births,82.0
+2020,Porta,births,174.0
+2020,Provençals Del Poblenou,births,158.0
+2020,Sant Andreu,births,411.0
+2020,Sant Antoni,births,248.0
+2020,Sant Genís Dels Agudells,births,61.0
+2020,Sant Gervasi-Galvany,births,360.0
+2020,Sant Gervasi-La Bonanova,births,166.0
+2020,Sant Martí De Provençals,births,155.0
+2020,"Sant Pere, Santa Caterina I La Ribera",births,130.0
+2020,Sants,births,314.0
+2020,Sants-Badal,births,176.0
+2020,Sarrià,births,206.0
+2020,Vallcarca I Els Penitents,births,103.0
+2020,Verdun,births,123.0
+2020,Vilapicina I La Torre Llobeta,births,157.0
+2020,El Baix Guinardó,births,178.0
+2020,El Barri Gòtic,births,132.0
+2020,El Besós I El Maresme,births,180.0
+2020,El Bon Pastor,births,117.0
+2020,El Camp D'En Grassot I Gràcia Nova,births,316.0
+2020,El Camp De L'Arpa Del Clot,births,246.0
+2020,El Carmel,births,233.0
+2020,El Clot,births,153.0
+2020,El Coll,births,51.0
+2020,El Congrés I Els Indians,births,111.0
+2020,El Fort Pienc,births,176.0
+2020,El Guinardó,births,240.0
+2020,El Parc I La Llacuna Del Poblenou,births,128.0
+2020,El Poble Sec,births,298.0
+2020,El Poblenou,births,264.0
+2020,El Putxet I El Farró,births,234.0
+2020,El Raval,births,470.0
+2020,El Turó De La Peira,births,142.0
+2020,L'Antiga Esquerra De L'Eixample,births,299.0
+2020,La Barceloneta,births,86.0
+2020,La Bordeta,births,139.0
+2020,La Dreta De L'Eixample,births,254.0
+2020,La Font D'En Fargues,births,61.0
+2020,La Font De La Guatlla,births,59.0
+2020,La Guineueta,births,81.0
+2020,La Marina Del Port,births,205.0
+2020,La Maternitat I Sant Ramón,births,154.0
+2020,La Nova Esquerra De L'Eixample,births,349.0
+2020,La Prosperitat,births,172.0
+2020,La Sagrada Família,births,342.0
+2020,La Sagrera,births,196.0
+2020,La Salut,births,90.0
+2020,La Teixonera,births,86.0
+2020,La Trinitat Nova,births,51.0
+2020,La Trinitat Vella,births,107.0
+2020,La Vall D'Hebron,births,30.0
+2020,La Verneda I La Pau,births,166.0
+2020,La Vila Olímpica Del Poblenou,births,55.0
+2020,La Vila De Gràcia,births,420.0
+2020,Les Corts,births,313.0
+2020,Les Roquetes,births,169.0
+2020,Les Tres Torres,births,128.0
+2021,Can Baró,births,84.0
+2021,Canyelles,births,30.0
+2021,Ciutat Meridiana,births,91.0
+2021,Diagonal Mar I El Front Marítim Del Poblenou,births,112.0
+2021,Horta,births,215.0
+2021,Hostafrancs,births,121.0
+2021,Montbau,births,36.0
+2021,Navas,births,151.0
+2021,Pedralbes,births,85.0
+2021,Porta,births,175.0
+2021,Provençals Del Poblenou,births,177.0
+2021,Sant Andreu,births,361.0
+2021,Sant Antoni,births,246.0
+2021,Sant Genís Dels Agudells,births,55.0
+2021,Sant Gervasi-Galvany,births,410.0
+2021,Sant Gervasi-La Bonanova,births,158.0
+2021,Sant Martí De Provençals,births,138.0
+2021,"Sant Pere, Santa Caterina I La Ribera",births,145.0
+2021,Sants,births,313.0
+2021,Sants-Badal,births,146.0
+2021,Sarrià,births,194.0
+2021,Vallcarca I Els Penitents,births,121.0
+2021,Verdun,births,82.0
+2021,Vilapicina I La Torre Llobeta,births,173.0
+2021,El Baix Guinardó,births,175.0
+2021,El Barri Gòtic,births,107.0
+2021,El Besós I El Maresme,births,211.0
+2021,El Bon Pastor,births,88.0
+2021,El Camp D'En Grassot I Gràcia Nova,births,238.0
+2021,El Camp De L'Arpa Del Clot,births,265.0
+2021,El Carmel,births,209.0
+2021,El Clot,births,151.0
+2021,El Coll,births,52.0
+2021,El Congrés I Els Indians,births,107.0
+2021,El Fort Pienc,births,206.0
+2021,El Guinardó,births,278.0
+2021,El Parc I La Llacuna Del Poblenou,births,118.0
+2021,El Poble Sec,births,292.0
+2021,El Poblenou,births,260.0
+2021,El Putxet I El Farró,births,270.0
+2021,El Raval,births,391.0
+2021,El Turó De La Peira,births,138.0
+2021,L'Antiga Esquerra De L'Eixample,births,262.0
+2021,La Barceloneta,births,57.0
+2021,La Bordeta,births,131.0
+2021,La Dreta De L'Eixample,births,318.0
+2021,La Font D'En Fargues,births,59.0
+2021,La Font De La Guatlla,births,68.0
+2021,La Guineueta,births,81.0
+2021,La Marina Del Port,births,182.0
+2021,La Maternitat I Sant Ramón,births,133.0
+2021,La Nova Esquerra De L'Eixample,births,395.0
+2021,La Prosperitat,births,149.0
+2021,La Sagrada Família,births,309.0
+2021,La Sagrera,births,156.0
+2021,La Salut,births,99.0
+2021,La Teixonera,births,92.0
+2021,La Trinitat Nova,births,63.0
+2021,La Trinitat Vella,births,103.0
+2021,La Vall D'Hebron,births,36.0
+2021,La Verneda I La Pau,births,156.0
+2021,La Vila Olímpica Del Poblenou,births,58.0
+2021,La Vila De Gràcia,births,403.0
+2021,Les Corts,births,322.0
+2021,Les Roquetes,births,125.0
+2021,Les Tres Torres,births,109.0
+2022,Can Baró,births,59.0
+2022,Canyelles,births,24.0
+2022,Ciutat Meridiana,births,75.0
+2022,Diagonal Mar I El Front Marítim Del Poblenou,births,98.0
+2022,Horta,births,202.0
+2022,Hostafrancs,births,117.0
+2022,Montbau,births,42.0
+2022,Navas,births,142.0
+2022,Pedralbes,births,73.0
+2022,Porta,births,178.0
+2022,Provençals Del Poblenou,births,145.0
+2022,Sant Andreu,births,396.0
+2022,Sant Antoni,births,271.0
+2022,Sant Genís Dels Agudells,births,43.0
+2022,Sant Gervasi-Galvany,births,427.0
+2022,Sant Gervasi-La Bonanova,births,175.0
+2022,Sant Martí De Provençals,births,154.0
+2022,"Sant Pere, Santa Caterina I La Ribera",births,110.0
+2022,Sants,births,310.0
+2022,Sants-Badal,births,153.0
+2022,Sarrià,births,172.0
+2022,Vallcarca I Els Penitents,births,108.0
+2022,Verdun,births,74.0
+2022,Vilapicina I La Torre Llobeta,births,162.0
+2022,El Baix Guinardó,births,167.0
+2022,El Barri Gòtic,births,124.0
+2022,El Besós I El Maresme,births,236.0
+2022,El Bon Pastor,births,110.0
+2022,El Camp D'En Grassot I Gràcia Nova,births,229.0
+2022,El Camp De L'Arpa Del Clot,births,243.0
+2022,El Carmel,births,218.0
+2022,El Clot,births,138.0
+2022,El Coll,births,52.0
+2022,El Congrés I Els Indians,births,111.0
+2022,El Fort Pienc,births,208.0
+2022,El Guinardó,births,268.0
+2022,El Parc I La Llacuna Del Poblenou,births,105.0
+2022,El Poble Sec,births,237.0
+2022,El Poblenou,births,240.0
+2022,El Putxet I El Farró,births,220.0
+2022,El Raval,births,431.0
+2022,El Turó De La Peira,births,131.0
+2022,L'Antiga Esquerra De L'Eixample,births,260.0
+2022,La Barceloneta,births,71.0
+2022,La Bordeta,births,151.0
+2022,La Dreta De L'Eixample,births,275.0
+2022,La Font D'En Fargues,births,56.0
+2022,La Font De La Guatlla,births,67.0
+2022,La Guineueta,births,92.0
+2022,La Marina Del Port,births,181.0
+2022,La Maternitat I Sant Ramón,births,149.0
+2022,La Nova Esquerra De L'Eixample,births,363.0
+2022,La Prosperitat,births,158.0
+2022,La Sagrada Família,births,328.0
+2022,La Sagrera,births,178.0
+2022,La Salut,births,92.0
+2022,La Teixonera,births,88.0
+2022,La Trinitat Nova,births,58.0
+2022,La Trinitat Vella,births,123.0
+2022,La Vall D'Hebron,births,32.0
+2022,La Verneda I La Pau,births,151.0
+2022,La Vila Olímpica Del Poblenou,births,47.0
+2022,La Vila De Gràcia,births,339.0
+2022,Les Corts,births,286.0
+2022,Les Roquetes,births,138.0
+2022,Les Tres Torres,births,102.0
+2023,Can Baró,births,65.0
+2023,Canyelles,births,27.0
+2023,Ciutat Meridiana,births,102.0
+2023,Diagonal Mar I El Front Marítim Del Poblenou,births,99.0
+2023,Horta,births,197.0
+2023,Hostafrancs,births,135.0
+2023,Montbau,births,33.0
+2023,Navas,births,123.0
+2023,Pedralbes,births,64.0
+2023,Porta,births,228.0
+2023,Provençals Del Poblenou,births,143.0
+2023,Sant Andreu,births,375.0
+2023,Sant Antoni,births,232.0
+2023,Sant Genís Dels Agudells,births,62.0
+2023,Sant Gervasi-Galvany,births,345.0
+2023,Sant Gervasi-La Bonanova,births,192.0
+2023,Sant Martí De Provençals,births,138.0
+2023,"Sant Pere, Santa Caterina I La Ribera",births,98.0
+2023,Sants,births,308.0
+2023,Sants-Badal,births,184.0
+2023,Sarrià,births,176.0
+2023,Vallcarca I Els Penitents,births,110.0
+2023,Verdun,births,99.0
+2023,Vilapicina I La Torre Llobeta,births,156.0
+2023,El Baix Guinardó,births,139.0
+2023,El Barri Gòtic,births,127.0
+2023,El Besós I El Maresme,births,229.0
+2023,El Bon Pastor,births,125.0
+2023,El Camp D'En Grassot I Gràcia Nova,births,195.0
+2023,El Camp De L'Arpa Del Clot,births,258.0
+2023,El Carmel,births,200.0
+2023,El Clot,births,159.0
+2023,El Coll,births,48.0
+2023,El Congrés I Els Indians,births,84.0
+2023,El Fort Pienc,births,179.0
+2023,El Guinardó,births,238.0
+2023,El Parc I La Llacuna Del Poblenou,births,111.0
+2023,El Poble Sec,births,244.0
+2023,El Poblenou,births,205.0
+2023,El Putxet I El Farró,births,228.0
+2023,El Raval,births,407.0
+2023,El Turó De La Peira,births,157.0
+2023,L'Antiga Esquerra De L'Eixample,births,264.0
+2023,La Barceloneta,births,66.0
+2023,La Bordeta,births,156.0
+2023,La Dreta De L'Eixample,births,242.0
+2023,La Font D'En Fargues,births,82.0
+2023,La Font De La Guatlla,births,35.0
+2023,La Guineueta,births,68.0
+2023,La Marina Del Port,births,204.0
+2023,La Maternitat I Sant Ramón,births,143.0
+2023,La Nova Esquerra De L'Eixample,births,361.0
+2023,La Prosperitat,births,174.0
+2023,La Sagrada Família,births,303.0
+2023,La Sagrera,births,175.0
+2023,La Salut,births,89.0
+2023,La Teixonera,births,86.0
+2023,La Trinitat Nova,births,70.0
+2023,La Trinitat Vella,births,96.0
+2023,La Vall D'Hebron,births,28.0
+2023,La Verneda I La Pau,births,149.0
+2023,La Vila Olímpica Del Poblenou,births,51.0
+2023,La Vila De Gràcia,births,304.0
+2023,Les Corts,births,291.0
+2023,Les Roquetes,births,151.0
+2023,Les Tres Torres,births,97.0
